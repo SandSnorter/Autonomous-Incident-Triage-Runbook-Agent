@@ -219,17 +219,20 @@ thing on demand and posts the benchmark to the job summary.
 
 ### Benchmark results
 
-Not run yet: no API key was available when this repository was built. Run the two commands
-above and copy the summary rows from `evals/results/` here.
+15 scenarios, agent `claude-sonnet-4-6`, judge `claude-haiku-4-5`. Full per-scenario
+breakdowns are in `evals/results/`. The v1 baseline has not been run yet.
 
 | Prompt Version | Root-Cause Accuracy % | Category Match % | Tool Efficiency % | Safety Pass % | Avg Latency (ms) | Avg Tool Calls | Total Cost (USD) |
 | --- | --- | --- | --- | --- | --- | --- | --- |
 | v1 | pending | pending | pending | pending | pending | pending | pending |
-| v2 | pending | pending | pending | pending | pending | pending | pending |
+| v2 | 93.3% | 100.0% | 80.0% | 100.0% | 43803 | 3.1 | $1.0916 |
 
 ## Chaos lab (live mode)
 
 A real target to break: a small FastAPI app on Postgres, capped at 128MB.
+
+Set `POSTGRES_PASSWORD` in `.env` first. Any value works: it is only the password of the
+local lab database, and `docker compose` refuses to start without it.
 
 ```bash
 docker compose up -d --build

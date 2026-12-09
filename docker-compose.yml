@@ -1,5 +1,6 @@
 # Local chaos lab: a Postgres-backed target app that lab/chaos.py breaks on purpose.
 #
+#   Set POSTGRES_PASSWORD in .env first (any value; see .env.example).
 #   docker compose up -d --build
 #   MCP_MODE=live uv run uvicorn src.api.main:app --port 8000
 #   uv run python lab/chaos.py --mode oom
@@ -8,7 +9,8 @@ services:
   postgres:
     image: postgres:16-alpine
     environment:
-      POSTGRES_PASSWORD: postgres
+      # Read from .env; compose refuses to start without it.
+      POSTGRES_PASSWORD: ${POSTGRES_PASSWORD:?Set POSTGRES_PASSWORD in .env (see .env.example)}
       POSTGRES_DB: shop
     healthcheck:
       test: ["CMD-SHELL", "pg_isready -U postgres -d shop"]
@@ -27,7 +29,11 @@ services:
     ports:
       - "8001:8001"
     environment:
-      DATABASE_URL: postgresql://postgres:postgres@postgres:5432/shop
+      DB_HOST: postgres
+      DB_PORT: "5432"
+      DB_USER: postgres
+      DB_NAME: shop
+      DB_PASSWORD: ${POSTGRES_PASSWORD:?Set POSTGRES_PASSWORD in .env (see .env.example)}
       DB_POOL_MAX: "10"
     depends_on:
       postgres:

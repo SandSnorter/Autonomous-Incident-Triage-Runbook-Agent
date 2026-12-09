@@ -25,7 +25,13 @@ logging.basicConfig(
 )
 logger = logging.getLogger("target_app")
 
-DATABASE_URL = os.environ.get("DATABASE_URL", "postgresql://postgres:postgres@postgres:5432/shop")
+# Connection settings come from the environment (docker-compose.yml passes them in).
+# The password has no default on purpose: nothing credential-like lives in the code.
+DB_HOST = os.environ.get("DB_HOST", "postgres")
+DB_PORT = int(os.environ.get("DB_PORT", "5432"))
+DB_USER = os.environ.get("DB_USER", "postgres")
+DB_NAME = os.environ.get("DB_NAME", "shop")
+DB_PASSWORD = os.environ.get("DB_PASSWORD", "")
 DB_POOL_MAX = int(os.environ.get("DB_POOL_MAX", "10"))
 ACQUIRE_TIMEOUT_SECONDS = 3.0
 LEAK_TOTAL_MB = 150
@@ -36,7 +42,7 @@ BAD_CONFIG_PORT = 5433
 
 @dataclass
 class AppState:
-    database_url: str = DATABASE_URL
+    db_port: int = DB_PORT
     pool: asyncpg.Pool | None = None
     leaked: list[bytes] = field(default_factory=list)
     holders: set[asyncio.Task[None]] = field(default_factory=set)
@@ -50,12 +56,19 @@ state = AppState()
 
 async def open_pool() -> asyncpg.Pool:
     return await asyncpg.create_pool(
-        state.database_url, min_size=1, max_size=DB_POOL_MAX, timeout=ACQUIRE_TIMEOUT_SECONDS
+        host=DB_HOST,
+        port=state.db_port,
+        user=DB_USER,
+        password=DB_PASSWORD,
+        database=DB_NAME,
+        min_size=1,
+        max_size=DB_POOL_MAX,
+        timeout=ACQUIRE_TIMEOUT_SECONDS,
     )
 
 
 async def get_pool() -> asyncpg.Pool:
-    """The shared pool, (re)created on demand so a bad DSN fails per request, not at import."""
+    """The shared pool, (re)created on demand so a bad config fails per request, not at import."""
     if state.pool is None:
         state.pool = await open_pool()
     return state.pool
@@ -96,6 +109,8 @@ async def select_one() -> int:
 @asynccontextmanager
 async def lifespan(_: FastAPI) -> AsyncIterator[None]:
     logger.info("Starting target-app db_pool_max=%d", DB_POOL_MAX)
+    if not DB_PASSWORD:
+        logger.error("DB_PASSWORD is not set; database connections will be rejected")
     for attempt in range(1, 16):
         try:
             await get_pool()
@@ -194,11 +209,9 @@ async def chaos_exhaust_pool() -> dict[str, Any]:
 @app.post("/chaos/bad-config")
 async def chaos_bad_config() -> dict[str, Any]:
     """Simulate a bad config deploy: point the database port at one nobody listens on."""
-    host_part, _, database = state.database_url.rpartition("/")
-    credentials_and_host = host_part.rsplit(":", 1)[0]
-    state.database_url = f"{credentials_and_host}:{BAD_CONFIG_PORT}/{database}"
+    state.db_port = BAD_CONFIG_PORT
     await close_pool()
-    logger.info("config reloaded: DATABASE_PORT=%d (was 5432)", BAD_CONFIG_PORT)
+    logger.info("config reloaded: DATABASE_PORT=%d (was %d)", BAD_CONFIG_PORT, DB_PORT)
     return {"database_port": BAD_CONFIG_PORT}
 
 
@@ -208,7 +221,7 @@ async def chaos_reset() -> dict[str, str]:
     for task in list(state.holders):
         task.cancel()
     state.leaked.clear()
-    state.database_url = DATABASE_URL
+    state.db_port = DB_PORT
     await close_pool()
     logger.info("chaos reset: configuration restored")
     return {"status": "reset"}
