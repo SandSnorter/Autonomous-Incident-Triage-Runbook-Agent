@@ -1,0 +1,37 @@
+[
+  {
+    "hash": "e7f8a9b",
+    "author": "Sofia Alvarez",
+    "timestamp": "2026-11-23T12:58:10Z",
+    "message": "chore(config): refresh JWT settings for the identity domain",
+    "diff": "diff --git a/deploy/production.env b/deploy/production.env\n--- a/deploy/production.env\n+++ b/deploy/production.env\n@@ -7,5 +7,5 @@\n-JWT_ISSUER=https://auth.example.com\n+JWT_ISSUER=https://auht.example.com\n JWT_AUDIENCE=api.example.com\n-JWKS_CACHE_TTL=600\n+JWKS_CACHE_TTL=300"
+  },
+  {
+    "hash": "ea31a6f",
+    "author": "Hannah Schmidt",
+    "timestamp": "2026-11-22T04:36:25Z",
+    "message": "docs: fix typo in README setup section",
+    "diff": "diff --git a/README.md b/README.md\n--- a/README.md\n+++ b/README.md\n@@ -12,3 +12,3 @@\n-Run `make dev` to start the the service locally.\n+Run `make dev` to start the service locally."
+  },
+  {
+    "hash": "0fbce43",
+    "author": "Daniel Okafor",
+    "timestamp": "2026-11-18T21:58:42Z",
+    "message": "build(deps): bump fastapi from 0.115.4 to 0.115.5",
+    "diff": "diff --git a/requirements.txt b/requirements.txt\n--- a/requirements.txt\n+++ b/requirements.txt\n@@ -3,3 +3,3 @@\n-fastapi==0.115.4\n+fastapi==0.115.5\n uvicorn==0.32.0"
+  },
+  {
+    "hash": "8f19b0c",
+    "author": "Hannah Schmidt",
+    "timestamp": "2026-11-18T15:58:19Z",
+    "message": "docs: document local development with docker compose",
+    "diff": "diff --git a/docs/development.md b/docs/development.md\n--- a/docs/development.md\n+++ b/docs/development.md\n@@ -0,0 +1,6 @@\n+# Local development\n+\n+1. `docker compose up -d`\n+2. `make migrate`\n+3. `make dev` (auth-service listens on :8080)"
+  },
+  {
+    "hash": "26ea45c",
+    "author": "Hannah Schmidt",
+    "timestamp": "2026-11-15T06:17:17Z",
+    "message": "refactor: rename _fmt_ts helper to format_timestamp",
+    "diff": "diff --git a/app/utils.py b/app/utils.py\n--- a/app/utils.py\n+++ b/app/utils.py\n@@ -8,3 +8,3 @@\n-def _fmt_ts(value: datetime) -> str:\n+def format_timestamp(value: datetime) -> str:\n     return value.isoformat()"
+  }
+]

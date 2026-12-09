@@ -1,0 +1,28 @@
+{
+  "service": "checkout-api",
+  "window_minutes": 15,
+  "baseline": {
+    "cpu_pct": 34.0,
+    "memory_mb": 212,
+    "memory_limit_mb": 512,
+    "error_rate_pct": 0.2,
+    "p95_latency_ms": 118,
+    "db_pool_active": 6,
+    "db_pool_max": 20
+  },
+  "current": {
+    "cpu_pct": 87.5,
+    "memory_mb": 509,
+    "memory_limit_mb": 512,
+    "error_rate_pct": 14.6,
+    "p95_latency_ms": 2310,
+    "db_pool_active": 5,
+    "db_pool_max": 20
+  },
+  "container": {
+    "restart_count": 3,
+    "last_exit_code": 137,
+    "oom_killed": true
+  },
+  "memory_trend": "linear growth ~9MB/min after every restart since 11:07Z"
+}

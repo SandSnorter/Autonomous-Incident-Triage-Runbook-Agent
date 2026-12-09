@@ -1,0 +1,14 @@
+{
+  "incident_id": "inc-006",
+  "alert_name": "HighErrorRate",
+  "service": "billing-api",
+  "severity": "critical",
+  "summary": "billing-api 5xx error rate 37% (threshold 5%) for 5m",
+  "fired_at": "2026-11-22T08:25:00Z",
+  "labels": {
+    "env": "production",
+    "team": "billing",
+    "region": "us-east-1"
+  },
+  "scenario_id": "inc_006_db_pool_billing"
+}

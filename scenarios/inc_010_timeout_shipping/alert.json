@@ -1,0 +1,14 @@
+{
+  "incident_id": "inc-010",
+  "alert_name": "HighLatency",
+  "service": "shipping-service",
+  "severity": "critical",
+  "summary": "shipping-service p95 latency 5.0s on /shipping/quote (threshold 1s)",
+  "fired_at": "2026-11-26T15:30:00Z",
+  "labels": {
+    "env": "production",
+    "team": "logistics",
+    "region": "us-east-1"
+  },
+  "scenario_id": "inc_010_timeout_shipping"
+}

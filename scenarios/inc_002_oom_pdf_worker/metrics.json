@@ -1,0 +1,41 @@
+{
+  "service": "pdf-worker",
+  "window_minutes": 15,
+  "baseline": {
+    "cpu_pct": 22.0,
+    "memory_mb": 384,
+    "memory_limit_mb": 1024,
+    "error_rate_pct": 0.1,
+    "p95_latency_ms": 1900,
+    "db_pool_active": 2,
+    "db_pool_max": 10
+  },
+  "current": {
+    "cpu_pct": 96.0,
+    "memory_mb": 1019,
+    "memory_limit_mb": 1024,
+    "error_rate_pct": 31.0,
+    "p95_latency_ms": 48000,
+    "db_pool_active": 2,
+    "db_pool_max": 10
+  },
+  "container": {
+    "restart_count": 1,
+    "last_exit_code": 137,
+    "oom_killed": true
+  },
+  "workload": {
+    "queue_depth": {
+      "baseline": 3,
+      "current": 61
+    },
+    "avg_upload_size_mb": {
+      "baseline": 4,
+      "current": 187
+    },
+    "active_jobs": {
+      "baseline": 1,
+      "current": 6
+    }
+  }
+}

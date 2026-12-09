@@ -1,0 +1,30 @@
+[
+  {
+    "hash": "c3b9385",
+    "author": "Hannah Schmidt",
+    "timestamp": "2026-11-19T16:27:33Z",
+    "message": "refactor: rename _fmt_ts helper to format_timestamp",
+    "diff": "diff --git a/app/utils.py b/app/utils.py\n--- a/app/utils.py\n+++ b/app/utils.py\n@@ -8,3 +8,3 @@\n-def _fmt_ts(value: datetime) -> str:\n+def format_timestamp(value: datetime) -> str:\n     return value.isoformat()"
+  },
+  {
+    "hash": "948240f",
+    "author": "Daniel Okafor",
+    "timestamp": "2026-11-18T14:21:52Z",
+    "message": "style: tidy up type hints in response models",
+    "diff": "diff --git a/app/schemas.py b/app/schemas.py\n--- a/app/schemas.py\n+++ b/app/schemas.py\n@@ -14,3 +14,3 @@ class Page(BaseModel):\n-    items: List[Any]\n+    items: list[Any]\n     total: int"
+  },
+  {
+    "hash": "0ed6ebc",
+    "author": "Marcus Lee",
+    "timestamp": "2026-11-17T16:53:04Z",
+    "message": "docs: document local development with docker compose",
+    "diff": "diff --git a/docs/development.md b/docs/development.md\n--- a/docs/development.md\n+++ b/docs/development.md\n@@ -0,0 +1,6 @@\n+# Local development\n+\n+1. `docker compose up -d`\n+2. `make migrate`\n+3. `make dev` (search-api listens on :8080)"
+  },
+  {
+    "hash": "119505a",
+    "author": "Priya Nair",
+    "timestamp": "2026-11-10T22:38:41Z",
+    "message": "ci: cache dependency downloads between workflow runs",
+    "diff": "diff --git a/.github/workflows/ci.yml b/.github/workflows/ci.yml\n--- a/.github/workflows/ci.yml\n+++ b/.github/workflows/ci.yml\n@@ -18,2 +18,6 @@\n       - uses: actions/checkout@v4\n+      - uses: actions/cache@v4\n+        with:\n+          path: ~/.cache/uv\n+          key: uv-${{ hashFiles('uv.lock') }}"
+  }
+]

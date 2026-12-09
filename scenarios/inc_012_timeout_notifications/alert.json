@@ -1,0 +1,14 @@
+{
+  "incident_id": "inc-012",
+  "alert_name": "QueueBacklog",
+  "service": "notification-service",
+  "severity": "warning",
+  "summary": "notification-service webhook queue depth 318 (threshold 100); deliveries timing out",
+  "fired_at": "2026-11-28T06:50:00Z",
+  "labels": {
+    "env": "production",
+    "team": "messaging",
+    "region": "us-east-1"
+  },
+  "scenario_id": "inc_012_timeout_notifications"
+}

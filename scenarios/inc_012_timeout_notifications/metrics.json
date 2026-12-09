@@ -1,0 +1,38 @@
+{
+  "service": "notification-service",
+  "window_minutes": 15,
+  "baseline": {
+    "cpu_pct": 15.0,
+    "memory_mb": 220,
+    "memory_limit_mb": 512,
+    "error_rate_pct": 0.2,
+    "p95_latency_ms": 310,
+    "db_pool_active": 2,
+    "db_pool_max": 10
+  },
+  "current": {
+    "cpu_pct": 12.0,
+    "memory_mb": 226,
+    "memory_limit_mb": 512,
+    "error_rate_pct": 27.3,
+    "p95_latency_ms": 10004,
+    "db_pool_active": 2,
+    "db_pool_max": 10
+  },
+  "dns": {
+    "smtp_relay_resolution_p95_ms": {
+      "baseline": 14,
+      "current": 9800
+    },
+    "resolution_failure_rate_pct": {
+      "baseline": 0.0,
+      "current": 35.0
+    }
+  },
+  "queue": {
+    "webhook_queue_depth": {
+      "baseline": 4,
+      "current": 318
+    }
+  }
+}

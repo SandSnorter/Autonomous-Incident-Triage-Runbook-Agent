@@ -1,0 +1,30 @@
+[
+  {
+    "hash": "60072de",
+    "author": "Daniel Okafor",
+    "timestamp": "2026-11-27T23:34:47Z",
+    "message": "docs: document local development with docker compose",
+    "diff": "diff --git a/docs/development.md b/docs/development.md\n--- a/docs/development.md\n+++ b/docs/development.md\n@@ -0,0 +1,6 @@\n+# Local development\n+\n+1. `docker compose up -d`\n+2. `make migrate`\n+3. `make dev` (cart-api listens on :8080)"
+  },
+  {
+    "hash": "f962300",
+    "author": "Marcus Lee",
+    "timestamp": "2026-11-25T16:51:15Z",
+    "message": "feat: add /version endpoint returning the build SHA",
+    "diff": "diff --git a/app/routes/meta.py b/app/routes/meta.py\n--- a/app/routes/meta.py\n+++ b/app/routes/meta.py\n@@ -4,2 +4,7 @@ router = APIRouter()\n+\n+@router.get(\"/version\")\n+async def version() -> dict[str, str]:\n+    return {\"service\": \"cart-api\", \"sha\": settings.build_sha}"
+  },
+  {
+    "hash": "acb181a",
+    "author": "Hannah Schmidt",
+    "timestamp": "2026-11-22T00:43:43Z",
+    "message": "docs: fix typo in README setup section",
+    "diff": "diff --git a/README.md b/README.md\n--- a/README.md\n+++ b/README.md\n@@ -12,3 +12,3 @@\n-Run `make dev` to start the the service locally.\n+Run `make dev` to start the service locally."
+  },
+  {
+    "hash": "c89517d",
+    "author": "Daniel Okafor",
+    "timestamp": "2026-11-20T08:03:08Z",
+    "message": "build(deps): bump fastapi from 0.115.4 to 0.115.5",
+    "diff": "diff --git a/requirements.txt b/requirements.txt\n--- a/requirements.txt\n+++ b/requirements.txt\n@@ -3,3 +3,3 @@\n-fastapi==0.115.4\n+fastapi==0.115.5\n uvicorn==0.32.0"
+  }
+]

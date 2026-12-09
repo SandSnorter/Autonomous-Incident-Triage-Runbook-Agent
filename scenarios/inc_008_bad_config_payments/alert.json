@@ -1,0 +1,14 @@
+{
+  "incident_id": "inc-008",
+  "alert_name": "WebhookFailureRate",
+  "service": "payments-api",
+  "severity": "critical",
+  "summary": "payments-api Stripe webhook verification failures 100% for 10m",
+  "fired_at": "2026-11-24T10:05:00Z",
+  "labels": {
+    "env": "production",
+    "team": "payments",
+    "region": "us-east-1"
+  },
+  "scenario_id": "inc_008_bad_config_payments"
+}

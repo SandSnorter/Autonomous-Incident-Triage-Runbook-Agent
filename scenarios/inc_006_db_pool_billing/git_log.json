@@ -1,0 +1,30 @@
+[
+  {
+    "hash": "d684928",
+    "author": "Priya Nair",
+    "timestamp": "2026-11-18T06:55:48Z",
+    "message": "docs: fix typo in README setup section",
+    "diff": "diff --git a/README.md b/README.md\n--- a/README.md\n+++ b/README.md\n@@ -12,3 +12,3 @@\n-Run `make dev` to start the the service locally.\n+Run `make dev` to start the service locally."
+  },
+  {
+    "hash": "7ce0392",
+    "author": "Hannah Schmidt",
+    "timestamp": "2026-11-17T08:03:22Z",
+    "message": "feat: add /version endpoint returning the build SHA",
+    "diff": "diff --git a/app/routes/meta.py b/app/routes/meta.py\n--- a/app/routes/meta.py\n+++ b/app/routes/meta.py\n@@ -4,2 +4,7 @@ router = APIRouter()\n+\n+@router.get(\"/version\")\n+async def version() -> dict[str, str]:\n+    return {\"service\": \"billing-api\", \"sha\": settings.build_sha}"
+  },
+  {
+    "hash": "0cdbf91",
+    "author": "Sofia Alvarez",
+    "timestamp": "2026-11-16T14:28:22Z",
+    "message": "test: add unit tests for pagination helper",
+    "diff": "diff --git a/tests/test_pagination.py b/tests/test_pagination.py\n--- a/tests/test_pagination.py\n+++ b/tests/test_pagination.py\n@@ -0,0 +1,9 @@\n+from app.pagination import paginate\n+\n+\n+def test_paginate_returns_requested_page():\n+    assert paginate(list(range(50)), page=2, size=10) == list(range(10, 20))"
+  },
+  {
+    "hash": "5082549",
+    "author": "Sofia Alvarez",
+    "timestamp": "2026-11-16T02:12:05Z",
+    "message": "chore: update ruff to 0.7.4 and reformat",
+    "diff": "diff --git a/pyproject.toml b/pyproject.toml\n--- a/pyproject.toml\n+++ b/pyproject.toml\n@@ -31,3 +31,3 @@\n-    \"ruff==0.7.2\",\n+    \"ruff==0.7.4\","
+  }
+]

@@ -1,0 +1,78 @@
+2026-11-22T08:10:01.223Z INFO  [billing-api] GET /api/v1/invoices/44606 200 45ms request_id=ffaa0c1b
+2026-11-22T08:10:24.402Z INFO  [billing-api] billing-worker: invoice 79644 synced to ledger 52ms
+2026-11-22T08:10:49.818Z INFO  [billing-api] GET /healthz 200 3ms
+2026-11-22T08:11:04.436Z INFO  [billing-api] GET /api/v1/invoices/26128 200 39ms request_id=ba33d53f
+2026-11-22T08:11:20.397Z INFO  [billing-api] db pool stats active=7 idle=13 max=20 concurrent_queries=18
+2026-11-22T08:11:27.201Z INFO  [billing-api] GET /healthz 200 3ms
+2026-11-22T08:11:46.080Z INFO  [billing-api] GET /healthz 200 1ms
+2026-11-22T08:11:53.859Z INFO  [billing-api] GET /healthz 200 2ms
+2026-11-22T08:11:55.244Z INFO  [billing-api] GET /api/v1/invoices/41994 200 76ms request_id=d74c61bd
+2026-11-22T08:12:02.831Z INFO  [billing-api] GET /healthz 200 1ms
+2026-11-22T08:12:07.806Z INFO  [billing-api] GET /healthz 200 2ms
+2026-11-22T08:12:08.943Z INFO  [billing-api] billing-worker: invoice 86887 synced to ledger 119ms
+2026-11-22T08:12:10.486Z INFO  [billing-api] GET /api/v1/invoices/74245 200 53ms request_id=bd455cf7
+2026-11-22T08:12:16.714Z INFO  [billing-api] GET /healthz 200 1ms
+2026-11-22T08:12:19.608Z INFO  [billing-api] billing-worker: invoice 11706 synced to ledger 128ms
+2026-11-22T08:12:29.210Z INFO  [billing-api] GET /api/v1/invoices/90376 200 73ms request_id=58b2af44
+2026-11-22T08:12:52.257Z INFO  [billing-api] billing-worker: invoice 66883 synced to ledger 58ms
+2026-11-22T08:12:58.254Z INFO  [billing-api] GET /healthz 200 1ms
+2026-11-22T08:13:00.059Z INFO  [billing-api] billing-worker: invoice 50353 synced to ledger 71ms
+2026-11-22T08:13:03.817Z INFO  [billing-api] POST /api/v1/payments 201 121ms request_id=959f6e03
+2026-11-22T08:13:06.096Z INFO  [billing-api] GET /api/v1/invoices/37514 200 72ms request_id=4f48e41f
+2026-11-22T08:13:10.422Z INFO  [billing-api] GET /healthz 200 2ms
+2026-11-22T08:13:12.245Z INFO  [billing-api] GET /healthz 200 2ms
+2026-11-22T08:13:15.390Z WARN  [billing-api] billing-worker: ledger sync failed for invoice 58211: lock timeout on payment_ledger (transient) - retrying immediately attempt=1 backoff=0ms
+2026-11-22T08:13:26.572Z WARN  [billing-api] billing-worker: ledger sync failed for invoice 61331: lock timeout on payment_ledger - retrying immediately attempt=5 backoff=0ms
+2026-11-22T08:13:31.680Z INFO  [billing-api] POST /api/v1/payments 201 82ms request_id=b9369cf0
+2026-11-22T08:13:36.431Z INFO  [billing-api] GET /api/v1/invoices/63685 200 75ms request_id=8c368993
+2026-11-22T08:13:46.184Z INFO  [billing-api] billing-worker: invoice 93016 synced to ledger 152ms
+2026-11-22T08:14:04.560Z WARN  [billing-api] billing-worker: ledger sync failed for invoice 89053: lock timeout on payment_ledger - retrying immediately attempt=4 backoff=0ms
+2026-11-22T08:14:12.361Z INFO  [billing-api] GET /api/v1/invoices/77139 200 30ms request_id=b3f71acf
+2026-11-22T08:14:13.540Z WARN  [billing-api] billing-worker: ledger sync failed for invoice 55283: lock timeout on payment_ledger - retrying immediately attempt=2 backoff=0ms
+2026-11-22T08:14:40.042Z WARN  [billing-api] billing-worker: retry queue depth=96 retries_per_min=210 (baseline 2) - retries have no backoff or jitter
+2026-11-22T08:14:42.678Z INFO  [billing-api] POST /api/v1/payments 201 78ms request_id=d42607e2
+2026-11-22T08:14:59.118Z WARN  [billing-api] billing-worker: ledger sync failed for invoice 58577: lock timeout on payment_ledger - retrying immediately attempt=7 backoff=0ms
+2026-11-22T08:15:04.100Z INFO  [billing-api] GET /api/v1/invoices/23914 200 22ms request_id=25db9b4f
+2026-11-22T08:15:05.280Z INFO  [billing-api] GET /healthz 200 2ms
+2026-11-22T08:15:07.892Z WARN  [billing-api] billing-worker: ledger sync failed for invoice 37698: lock timeout on payment_ledger - retrying immediately attempt=8 backoff=0ms
+2026-11-22T08:15:14.604Z INFO  [billing-api] billing-worker: invoice 86514 synced to ledger 134ms
+2026-11-22T08:15:23.617Z INFO  [billing-api] GET /api/v1/invoices/78266 200 41ms request_id=a3428243
+2026-11-22T08:15:24.633Z INFO  [billing-api] POST /api/v1/payments 201 111ms request_id=6d5ae4a0
+2026-11-22T08:15:28.051Z INFO  [billing-api] GET /api/v1/invoices/25786 200 48ms request_id=03098df6
+2026-11-22T08:15:30.654Z INFO  [billing-api] POST /api/v1/payments 201 70ms request_id=4b16fdee
+2026-11-22T08:15:38.821Z INFO  [billing-api] POST /api/v1/payments 201 183ms request_id=8ee811b3
+2026-11-22T08:15:40.194Z INFO  [billing-api] db pool stats active=13 idle=7 max=20 concurrent_queries=29
+2026-11-22T08:15:40.880Z WARN  [billing-api] billing-worker: ledger sync failed for invoice 84255: lock timeout on payment_ledger - retrying immediately attempt=7 backoff=0ms
+2026-11-22T08:15:42.057Z WARN  [billing-api] billing-worker: ledger sync failed for invoice 77764: lock timeout on payment_ledger - retrying immediately attempt=9 backoff=0ms
+2026-11-22T08:15:46.100Z INFO  [billing-api] POST /api/v1/payments 201 137ms request_id=d5e02a84
+2026-11-22T08:15:56.394Z INFO  [billing-api] GET /api/v1/invoices/18124 200 28ms request_id=a1e29f66
+2026-11-22T08:16:16.186Z WARN  [billing-api] billing-worker: ledger sync failed for invoice 44289: lock timeout on payment_ledger - retrying immediately attempt=3 backoff=0ms
+2026-11-22T08:16:32.350Z INFO  [billing-api] GET /api/v1/invoices/51517 200 38ms request_id=ebeddd38
+2026-11-22T08:16:42.832Z INFO  [billing-api] billing-worker: invoice 32848 synced to ledger 144ms
+2026-11-22T08:17:00.228Z WARN  [billing-api] billing-worker: retry queue depth=268 retries_per_min=480
+2026-11-22T08:17:10.278Z WARN  [billing-api] billing-worker: ledger sync failed for invoice 67585: lock timeout on payment_ledger - retrying immediately attempt=8 backoff=0ms
+2026-11-22T08:17:26.147Z INFO  [billing-api] GET /healthz 200 2ms
+2026-11-22T08:17:40.000Z WARN  [billing-api] db pool stats active=18 idle=2 max=20 concurrent_queries=36 (baseline 18)
+2026-11-22T08:17:40.201Z INFO  [billing-api] GET /api/v1/invoices/96098 200 43ms request_id=de0a16b0
+2026-11-22T08:17:53.953Z INFO  [billing-api] POST /api/v1/payments 201 197ms request_id=85b6be1d
+2026-11-22T08:18:35.094Z WARN  [billing-api] db pool stats active=20 idle=0 max=20 concurrent_queries=39 - pool saturated by billing-worker retries
+2026-11-22T08:19:22.061Z INFO  [billing-api] GET /healthz 200 3ms
+2026-11-22T08:19:51.880Z ERROR [billing-api] sqlalchemy.exc.TimeoutError: QueuePool limit of size 20 overflow 0 reached, connection timed out, timeout 30.00 request_id=fdbb3c5c
+2026-11-22T08:20:17.375Z INFO  [billing-api] GET /healthz 200 2ms
+2026-11-22T08:20:28.281Z ERROR [billing-api] billing-worker: ledger sync failed for invoice 99682: QueuePool limit reached - retrying immediately attempt=7 backoff=0ms
+2026-11-22T08:20:49.204Z ERROR [billing-api] sqlalchemy.exc.TimeoutError: QueuePool limit of size 20 overflow 0 reached, connection timed out, timeout 30.00 request_id=71839ba5
+2026-11-22T08:21:15.216Z ERROR [billing-api] GET /api/v1/invoices/46991 500 30022ms request_id=b1d9887b error=QueuePoolTimeout
+2026-11-22T08:21:42.082Z INFO  [billing-api] GET /healthz 200 3ms
+2026-11-22T08:21:49.725Z ERROR [billing-api] POST /api/v1/payments 500 30008ms request_id=b1c0771e error=QueuePoolTimeout
+2026-11-22T08:21:57.338Z ERROR [billing-api] sqlalchemy.exc.TimeoutError: QueuePool limit of size 20 overflow 0 reached, connection timed out, timeout 30.00 request_id=36e89b95
+2026-11-22T08:21:59.445Z ERROR [billing-api] POST /api/v1/payments 500 30012ms request_id=ff789858 error=QueuePoolTimeout
+2026-11-22T08:22:16.605Z INFO  [billing-api] GET /healthz 200 1ms
+2026-11-22T08:22:24.243Z ERROR [billing-api] POST /api/v1/payments 500 30005ms request_id=9b0024b7 error=QueuePoolTimeout
+2026-11-22T08:23:00.011Z WARN  [billing-api] billing-worker: retry queue depth=412 retries_per_min=640 - every failure schedules an immediate retry (retry storm)
+2026-11-22T08:23:04.727Z ERROR [billing-api] billing-worker: ledger sync failed for invoice 97652: QueuePool limit reached - retrying immediately attempt=2 backoff=0ms
+2026-11-22T08:23:10.137Z INFO  [billing-api] GET /healthz 200 2ms
+2026-11-22T08:23:26.096Z ERROR [billing-api] sqlalchemy.exc.TimeoutError: QueuePool limit of size 20 overflow 0 reached, connection timed out, timeout 30.00 request_id=98e93fbb
+2026-11-22T08:23:27.865Z ERROR [billing-api] billing-worker: ledger sync failed for invoice 64551: QueuePool limit reached - retrying immediately attempt=2 backoff=0ms
+2026-11-22T08:23:52.531Z ERROR [billing-api] POST /api/v1/payments 500 30016ms request_id=a0f0f2bf error=QueuePoolTimeout
+2026-11-22T08:23:56.819Z ERROR [billing-api] sqlalchemy.exc.TimeoutError: QueuePool limit of size 20 overflow 0 reached, connection timed out, timeout 30.00 request_id=6fdb1d26
+2026-11-22T08:24:42.921Z INFO  [billing-api] GET /healthz 200 2ms

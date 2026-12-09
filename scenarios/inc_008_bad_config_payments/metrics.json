@@ -1,0 +1,32 @@
+{
+  "service": "payments-api",
+  "window_minutes": 15,
+  "baseline": {
+    "cpu_pct": 24.0,
+    "memory_mb": 300,
+    "memory_limit_mb": 768,
+    "error_rate_pct": 0.1,
+    "p95_latency_ms": 310,
+    "db_pool_active": 6,
+    "db_pool_max": 20
+  },
+  "current": {
+    "cpu_pct": 23.0,
+    "memory_mb": 298,
+    "memory_limit_mb": 768,
+    "error_rate_pct": 18.9,
+    "p95_latency_ms": 295,
+    "db_pool_active": 6,
+    "db_pool_max": 20
+  },
+  "webhooks": {
+    "stripe_webhook_failure_rate_pct": {
+      "baseline": 0.1,
+      "current": 100.0
+    },
+    "payments_stuck_processing": {
+      "baseline": 0,
+      "current": 214
+    }
+  }
+}

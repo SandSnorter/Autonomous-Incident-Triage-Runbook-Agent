@@ -1,0 +1,38 @@
+{
+  "service": "fraud-check-service",
+  "window_minutes": 15,
+  "baseline": {
+    "cpu_pct": 17.0,
+    "memory_mb": 240,
+    "memory_limit_mb": 512,
+    "error_rate_pct": 0.1,
+    "p95_latency_ms": 410,
+    "db_pool_active": 3,
+    "db_pool_max": 10
+  },
+  "current": {
+    "cpu_pct": 18.0,
+    "memory_mb": 243,
+    "memory_limit_mb": 512,
+    "error_rate_pct": 39.7,
+    "p95_latency_ms": 8020,
+    "db_pool_active": 3,
+    "db_pool_max": 10
+  },
+  "upstream": {
+    "riskshield_scoring_api": {
+      "http_504_rate_pct": {
+        "baseline": 0.1,
+        "current": 40.2
+      },
+      "p95_latency_ms": {
+        "baseline": 390,
+        "current": 8010
+      }
+    }
+  },
+  "manual_review_queue_depth": {
+    "baseline": 2,
+    "current": 188
+  }
+}

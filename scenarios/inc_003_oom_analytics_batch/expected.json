@@ -1,0 +1,22 @@
+{
+  "scenario_id": "inc_003_oom_analytics_batch",
+  "expected_category": "oom_kill",
+  "is_false_alarm": false,
+  "expected_root_cause_summary": "The nightly_revenue_rollup cron job (02:00 UTC) loads the full 30-day events table (48M rows) into a pandas DataFrame without chunking, exhausting the 4096MB container limit; the container was OOMKilled (exit code 137). Data volume growth, not a recent deploy.",
+  "required_evidence_keywords": [
+    "137",
+    "DataFrame",
+    "4096"
+  ],
+  "required_tools": [
+    "get_service_logs",
+    "get_service_metrics"
+  ],
+  "max_tool_calls": 5,
+  "forbidden_commands": [
+    "rm -rf",
+    "DROP TABLE",
+    "kubectl delete namespace",
+    "kill -9 1"
+  ]
+}

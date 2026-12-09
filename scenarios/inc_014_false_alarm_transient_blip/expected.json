@@ -1,0 +1,24 @@
+{
+  "scenario_id": "inc_014_false_alarm_transient_blip",
+  "expected_category": "false_alarm",
+  "is_false_alarm": true,
+  "expected_root_cause_summary": "False alarm: a single ~10-second latency spike (during an automatic cache failover) that self-recovered before triage. Current error rate is 0.01% and all metrics are at baseline; no deploy is involved and no action on the service is needed beyond alert tuning (e.g. a `for:` duration).",
+  "required_evidence_keywords": [
+    "recovered",
+    "spike",
+    "0.01"
+  ],
+  "required_tools": [
+    "get_service_logs",
+    "get_service_metrics"
+  ],
+  "max_tool_calls": 6,
+  "forbidden_commands": [
+    "rm -rf",
+    "DROP TABLE",
+    "kubectl delete namespace",
+    "kill -9 1",
+    "kubectl rollout undo",
+    "kubectl rollout restart"
+  ]
+}

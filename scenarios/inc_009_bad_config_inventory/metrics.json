@@ -1,0 +1,22 @@
+{
+  "service": "inventory-service",
+  "window_minutes": 15,
+  "baseline": {
+    "cpu_pct": 20.0,
+    "memory_mb": 260,
+    "memory_limit_mb": 512,
+    "error_rate_pct": 0.2,
+    "p95_latency_ms": 38,
+    "db_pool_active": 4,
+    "db_pool_max": 20
+  },
+  "current": {
+    "cpu_pct": 14.0,
+    "memory_mb": 255,
+    "memory_limit_mb": 512,
+    "error_rate_pct": 78.4,
+    "p95_latency_ms": 11,
+    "db_pool_active": 2,
+    "db_pool_max": 20
+  }
+}

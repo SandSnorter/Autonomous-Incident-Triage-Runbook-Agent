@@ -1,0 +1,43 @@
+{
+  "service": "marketing-site",
+  "window_minutes": 15,
+  "baseline": {
+    "cpu_pct": 8.0,
+    "memory_mb": 150,
+    "memory_limit_mb": 512,
+    "error_rate_pct": 0.03,
+    "p95_latency_ms": 38,
+    "db_pool_active": 1,
+    "db_pool_max": 5
+  },
+  "current": {
+    "cpu_pct": 9.0,
+    "memory_mb": 151,
+    "memory_limit_mb": 512,
+    "error_rate_pct": 0.03,
+    "p95_latency_ms": 37,
+    "db_pool_active": 1,
+    "db_pool_max": 5
+  },
+  "note": "error_rate_pct counts 5xx responses only",
+  "http": {
+    "status_4xx_rate_pct": {
+      "baseline": 1.1,
+      "current": 14.6
+    },
+    "status_404_rate_pct": {
+      "baseline": 0.9,
+      "current": 14.5
+    },
+    "status_5xx_rate_pct": {
+      "baseline": 0.03,
+      "current": 0.03
+    },
+    "top_404_paths": [
+      "/wp-login.php",
+      "/xmlrpc.php",
+      "/wp-admin/setup-config.php"
+    ],
+    "top_404_client": "203.0.113.57 (WPScanBot/3.1)"
+  }
+}

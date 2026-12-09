@@ -1,0 +1,30 @@
+[
+  {
+    "hash": "3d2f603",
+    "author": "Sofia Alvarez",
+    "timestamp": "2026-11-25T08:45:25Z",
+    "message": "chore(logging): add request_id to structured log context",
+    "diff": "diff --git a/app/logging.py b/app/logging.py\n--- a/app/logging.py\n+++ b/app/logging.py\n@@ -22,3 +22,4 @@ def log_context(request):\n     return {\n         \"path\": request.url.path,\n+        \"request_id\": request.headers.get(\"x-request-id\"),\n     }"
+  },
+  {
+    "hash": "93d6537",
+    "author": "Hannah Schmidt",
+    "timestamp": "2026-11-16T21:54:54Z",
+    "message": "ci: cache dependency downloads between workflow runs",
+    "diff": "diff --git a/.github/workflows/ci.yml b/.github/workflows/ci.yml\n--- a/.github/workflows/ci.yml\n+++ b/.github/workflows/ci.yml\n@@ -18,2 +18,6 @@\n       - uses: actions/checkout@v4\n+      - uses: actions/cache@v4\n+        with:\n+          path: ~/.cache/uv\n+          key: uv-${{ hashFiles('uv.lock') }}"
+  },
+  {
+    "hash": "25f802e",
+    "author": "Priya Nair",
+    "timestamp": "2026-11-16T05:32:00Z",
+    "message": "feat: add /version endpoint returning the build SHA",
+    "diff": "diff --git a/app/routes/meta.py b/app/routes/meta.py\n--- a/app/routes/meta.py\n+++ b/app/routes/meta.py\n@@ -4,2 +4,7 @@ router = APIRouter()\n+\n+@router.get(\"/version\")\n+async def version() -> dict[str, str]:\n+    return {\"service\": \"fraud-check-service\", \"sha\": settings.build_sha}"
+  },
+  {
+    "hash": "f3620b1",
+    "author": "Marcus Lee",
+    "timestamp": "2026-11-16T02:57:23Z",
+    "message": "docs: fix typo in README setup section",
+    "diff": "diff --git a/README.md b/README.md\n--- a/README.md\n+++ b/README.md\n@@ -12,3 +12,3 @@\n-Run `make dev` to start the the service locally.\n+Run `make dev` to start the service locally."
+  }
+]

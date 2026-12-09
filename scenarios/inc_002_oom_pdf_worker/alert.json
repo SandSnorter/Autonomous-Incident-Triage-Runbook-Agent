@@ -1,0 +1,14 @@
+{
+  "incident_id": "inc-002",
+  "alert_name": "ContainerOOMKilled",
+  "service": "pdf-worker",
+  "severity": "critical",
+  "summary": "pdf-worker container OOMKilled; render queue is backing up",
+  "fired_at": "2026-11-18T09:47:00Z",
+  "labels": {
+    "env": "production",
+    "team": "documents",
+    "region": "us-east-1"
+  },
+  "scenario_id": "inc_002_oom_pdf_worker"
+}

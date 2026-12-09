@@ -1,0 +1,30 @@
+[
+  {
+    "hash": "e8d1eb0",
+    "author": "Daniel Okafor",
+    "timestamp": "2026-11-26T12:46:13Z",
+    "message": "chore(logging): add request_id to structured log context",
+    "diff": "diff --git a/app/logging.py b/app/logging.py\n--- a/app/logging.py\n+++ b/app/logging.py\n@@ -22,3 +22,4 @@ def log_context(request):\n     return {\n         \"path\": request.url.path,\n+        \"request_id\": request.headers.get(\"x-request-id\"),\n     }"
+  },
+  {
+    "hash": "e45dbc4",
+    "author": "Hannah Schmidt",
+    "timestamp": "2026-11-24T06:03:21Z",
+    "message": "style: tidy up type hints in response models",
+    "diff": "diff --git a/app/schemas.py b/app/schemas.py\n--- a/app/schemas.py\n+++ b/app/schemas.py\n@@ -14,3 +14,3 @@ class Page(BaseModel):\n-    items: List[Any]\n+    items: list[Any]\n     total: int"
+  },
+  {
+    "hash": "a8415d8",
+    "author": "Priya Nair",
+    "timestamp": "2026-11-23T05:02:46Z",
+    "message": "build(deps): bump fastapi from 0.115.4 to 0.115.5",
+    "diff": "diff --git a/requirements.txt b/requirements.txt\n--- a/requirements.txt\n+++ b/requirements.txt\n@@ -3,3 +3,3 @@\n-fastapi==0.115.4\n+fastapi==0.115.5\n uvicorn==0.32.0"
+  },
+  {
+    "hash": "5e5ab6e",
+    "author": "Marcus Lee",
+    "timestamp": "2026-11-21T20:58:27Z",
+    "message": "feat: add /version endpoint returning the build SHA",
+    "diff": "diff --git a/app/routes/meta.py b/app/routes/meta.py\n--- a/app/routes/meta.py\n+++ b/app/routes/meta.py\n@@ -4,2 +4,7 @@ router = APIRouter()\n+\n+@router.get(\"/version\")\n+async def version() -> dict[str, str]:\n+    return {\"service\": \"notification-service\", \"sha\": settings.build_sha}"
+  }
+]

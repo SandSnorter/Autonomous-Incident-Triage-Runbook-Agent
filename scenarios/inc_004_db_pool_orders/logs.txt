@@ -1,0 +1,79 @@
+2026-11-20T16:03:05.538Z INFO  [orders-api] GET /api/v1/orders/69157 200 26ms request_id=d09d07a9
+2026-11-20T16:03:12.950Z INFO  [orders-api] GET /healthz 200 3ms
+2026-11-20T16:03:14.195Z INFO  [orders-api] POST /api/v1/orders 201 82ms request_id=6c9ada5d
+2026-11-20T16:03:20.069Z INFO  [orders-api] db pool stats active=5 idle=15 max=20 overflow=0
+2026-11-20T16:03:24.890Z INFO  [orders-api] GET /api/v1/orders/87081 200 40ms request_id=f7a0a7da
+2026-11-20T16:03:31.170Z INFO  [orders-api] GET /api/v1/orders/53199/history 200 47ms request_id=9af12b0a
+2026-11-20T16:03:50.344Z INFO  [orders-api] GET /healthz 200 1ms
+2026-11-20T16:03:50.386Z INFO  [orders-api] GET /api/v1/orders/59611/history 200 25ms request_id=b3a503ce
+2026-11-20T16:03:58.211Z INFO  [orders-api] received SIGTERM, shutting down orders-api v3.7.4
+2026-11-20T16:04:02.254Z INFO  [orders-api] Starting orders-api v3.8.0 (commit c4d5e6f)
+2026-11-20T16:04:04.037Z INFO  [orders-api] db pool initialised size=20 max_overflow=0 pool_timeout=30s
+2026-11-20T16:04:18.657Z INFO  [orders-api] GET /api/v1/orders/11496/history 200 38ms request_id=b475c2e2
+2026-11-20T16:04:40.182Z INFO  [orders-api] POST /api/v1/orders 201 82ms request_id=e86de0ba
+2026-11-20T16:04:41.666Z INFO  [orders-api] GET /api/v1/orders/29460 200 61ms request_id=57e7bf0e
+2026-11-20T16:04:42.441Z INFO  [orders-api] POST /api/v1/orders 201 89ms request_id=8fa5e728
+2026-11-20T16:04:43.866Z INFO  [orders-api] POST /api/v1/orders 201 154ms request_id=95e2ebb2
+2026-11-20T16:04:50.207Z INFO  [orders-api] GET /api/v1/orders/84429 200 31ms request_id=33bd191f
+2026-11-20T16:04:56.483Z INFO  [orders-api] POST /api/v1/orders 201 108ms request_id=8283f13d
+2026-11-20T16:05:12.477Z INFO  [orders-api] POST /api/v1/orders 201 114ms request_id=a2a26498
+2026-11-20T16:05:20.006Z INFO  [orders-api] db pool stats active=8 idle=12 max=20 overflow=0
+2026-11-20T16:05:24.834Z INFO  [orders-api] GET /api/v1/orders/40180 200 68ms request_id=4ab398de
+2026-11-20T16:05:38.150Z INFO  [orders-api] GET /healthz 200 1ms
+2026-11-20T16:05:38.692Z INFO  [orders-api] POST /api/v1/orders 201 81ms request_id=fba8d1c0
+2026-11-20T16:05:47.678Z INFO  [orders-api] POST /api/v1/orders 201 92ms request_id=10509ca7
+2026-11-20T16:06:03.381Z INFO  [orders-api] POST /api/v1/orders 201 128ms request_id=8b093da2
+2026-11-20T16:06:23.194Z INFO  [orders-api] GET /api/v1/orders/34537/history 200 82ms request_id=9dfc9591
+2026-11-20T16:06:24.743Z INFO  [orders-api] POST /api/v1/orders 201 107ms request_id=8ab6584a
+2026-11-20T16:06:33.384Z INFO  [orders-api] POST /api/v1/orders 201 113ms request_id=30f63c4c
+2026-11-20T16:06:46.799Z INFO  [orders-api] GET /healthz 200 3ms
+2026-11-20T16:06:49.653Z INFO  [orders-api] GET /api/v1/orders/92012 200 34ms request_id=67f44cd1
+2026-11-20T16:07:20.122Z INFO  [orders-api] db pool stats active=12 idle=8 max=20 overflow=0
+2026-11-20T16:07:44.339Z INFO  [orders-api] GET /healthz 200 3ms
+2026-11-20T16:07:45.440Z INFO  [orders-api] GET /healthz 200 3ms
+2026-11-20T16:07:47.919Z INFO  [orders-api] POST /api/v1/orders 201 102ms request_id=6d656417
+2026-11-20T16:08:03.327Z INFO  [orders-api] GET /api/v1/orders/69858/history 200 89ms request_id=b6ac25ea
+2026-11-20T16:08:16.123Z INFO  [orders-api] GET /healthz 200 3ms
+2026-11-20T16:08:19.554Z INFO  [orders-api] GET /api/v1/orders/18967 200 41ms request_id=15d59273
+2026-11-20T16:08:25.536Z INFO  [orders-api] GET /api/v1/orders/39372/history 200 88ms request_id=1c6c8e18
+2026-11-20T16:08:31.478Z INFO  [orders-api] GET /api/v1/orders/57308 200 38ms request_id=97d4d1cd
+2026-11-20T16:09:09.290Z INFO  [orders-api] GET /healthz 200 1ms
+2026-11-20T16:09:09.337Z INFO  [orders-api] GET /healthz 200 1ms
+2026-11-20T16:09:20.224Z WARN  [orders-api] db pool stats active=16 idle=4 max=20 overflow=0 (active has not decreased since startup)
+2026-11-20T16:09:23.667Z INFO  [orders-api] GET /api/v1/orders/48806/history 200 71ms request_id=2039276d
+2026-11-20T16:09:47.662Z INFO  [orders-api] POST /api/v1/orders 201 160ms request_id=06bb54af
+2026-11-20T16:10:04.980Z INFO  [orders-api] POST /api/v1/orders 201 89ms request_id=c8299b18
+2026-11-20T16:10:29.830Z INFO  [orders-api] GET /api/v1/orders/60152/history 200 62ms request_id=6c283ef0
+2026-11-20T16:10:40.373Z INFO  [orders-api] POST /api/v1/orders 201 162ms request_id=8aaa64fc
+2026-11-20T16:10:43.171Z INFO  [orders-api] GET /healthz 200 1ms
+2026-11-20T16:10:50.267Z WARN  [orders-api] connection checked out for 301s and never returned: handler=get_order_history opened at orders/history.py:42
+2026-11-20T16:10:54.099Z INFO  [orders-api] POST /api/v1/orders 201 163ms request_id=107fd3a6
+2026-11-20T16:11:19.532Z INFO  [orders-api] GET /api/v1/orders/34294 200 55ms request_id=64d48129
+2026-11-20T16:11:20.271Z WARN  [orders-api] db pool stats active=19 idle=1 max=20 overflow=0
+2026-11-20T16:11:28.636Z INFO  [orders-api] POST /api/v1/orders 201 99ms request_id=26ecf6f5
+2026-11-20T16:11:39.521Z INFO  [orders-api] GET /api/v1/orders/24321/history 200 52ms request_id=aedec8ea
+2026-11-20T16:11:51.139Z INFO  [orders-api] GET /api/v1/orders/33540/history 200 25ms request_id=f79724ff
+2026-11-20T16:11:58.062Z INFO  [orders-api] POST /api/v1/orders 201 76ms request_id=28db800c
+2026-11-20T16:12:30.039Z WARN  [orders-api] db pool stats active=20 idle=0 max=20 overflow=0 - pool saturated
+2026-11-20T16:13:06.311Z ERROR [orders-api] GET /api/v1/orders/17534 500 30032ms request_id=d85ff898 error=QueuePoolTimeout
+2026-11-20T16:13:40.979Z ERROR [orders-api] GET /api/v1/orders/15030 500 30025ms request_id=241149d0 error=QueuePoolTimeout
+2026-11-20T16:13:59.444Z INFO  [orders-api] GET /healthz 200 1ms
+2026-11-20T16:14:09.201Z ERROR [orders-api] sqlalchemy.exc.TimeoutError: QueuePool limit of size 20 overflow 0 reached, connection timed out, timeout 30.00 (handler=get_order request_id=7c4a7169)
+2026-11-20T16:14:19.880Z ERROR [orders-api] POST /api/v1/orders 500 30001ms request_id=c421bfed error=QueuePoolTimeout
+2026-11-20T16:14:20.053Z ERROR [orders-api] GET /api/v1/orders/64236/history 500 30005ms request_id=3970159d error=QueuePoolTimeout
+2026-11-20T16:14:54.322Z ERROR [orders-api] GET /api/v1/orders/82168 500 30039ms request_id=827b8504 error=QueuePoolTimeout
+2026-11-20T16:14:56.509Z ERROR [orders-api] sqlalchemy.exc.TimeoutError: QueuePool limit of size 20 overflow 0 reached, connection timed out, timeout 30.00 (handler=get_order request_id=445c2a99)
+2026-11-20T16:15:03.641Z ERROR [orders-api] POST /api/v1/orders 500 30025ms request_id=3ed25407 error=QueuePoolTimeout
+2026-11-20T16:15:08.886Z ERROR [orders-api] GET /api/v1/orders/92346 500 30014ms request_id=807f2dbb error=QueuePoolTimeout
+2026-11-20T16:15:27.555Z ERROR [orders-api] sqlalchemy.exc.TimeoutError: QueuePool limit of size 20 overflow 0 reached, connection timed out, timeout 30.00 (handler=get_order request_id=a1fbc65c)
+2026-11-20T16:15:30.155Z WARN  [orders-api] pg_stat_activity: 20 connections from orders-api, 20 in state 'idle in transaction' (oldest 688s)
+2026-11-20T16:16:12.334Z ERROR [orders-api] sqlalchemy.exc.TimeoutError: QueuePool limit of size 20 overflow 0 reached, connection timed out, timeout 30.00 (handler=get_order request_id=f8809a87)
+2026-11-20T16:16:20.497Z ERROR [orders-api] sqlalchemy.exc.TimeoutError: QueuePool limit of size 20 overflow 0 reached, connection timed out, timeout 30.00 (handler=get_order request_id=ebe0228e)
+2026-11-20T16:16:25.535Z INFO  [orders-api] GET /healthz 200 2ms
+2026-11-20T16:16:26.397Z ERROR [orders-api] GET /api/v1/orders/80240/history 500 30013ms request_id=ecacc598 error=QueuePoolTimeout
+2026-11-20T16:17:00.076Z INFO  [orders-api] GET /healthz 200 3ms
+2026-11-20T16:17:00.394Z WARN  [orders-api] db pool stats active=20 idle=0 max=20 overflow=0 waiters=37
+2026-11-20T16:17:35.091Z ERROR [orders-api] sqlalchemy.exc.TimeoutError: QueuePool limit of size 20 overflow 0 reached, connection timed out, timeout 30.00 (handler=get_order request_id=d7d8a801)
+2026-11-20T16:17:45.015Z INFO  [orders-api] GET /healthz 200 2ms
+2026-11-20T16:17:46.391Z INFO  [orders-api] GET /healthz 200 2ms
+2026-11-20T16:17:55.435Z INFO  [orders-api] GET /healthz 200 3ms

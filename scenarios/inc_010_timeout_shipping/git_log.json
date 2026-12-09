@@ -1,0 +1,30 @@
+[
+  {
+    "hash": "72dcbcc",
+    "author": "Daniel Okafor",
+    "timestamp": "2026-11-22T18:46:57Z",
+    "message": "feat: add /version endpoint returning the build SHA",
+    "diff": "diff --git a/app/routes/meta.py b/app/routes/meta.py\n--- a/app/routes/meta.py\n+++ b/app/routes/meta.py\n@@ -4,2 +4,7 @@ router = APIRouter()\n+\n+@router.get(\"/version\")\n+async def version() -> dict[str, str]:\n+    return {\"service\": \"shipping-service\", \"sha\": settings.build_sha}"
+  },
+  {
+    "hash": "9abcd9b",
+    "author": "Daniel Okafor",
+    "timestamp": "2026-11-20T16:08:31Z",
+    "message": "chore: update ruff to 0.7.4 and reformat",
+    "diff": "diff --git a/pyproject.toml b/pyproject.toml\n--- a/pyproject.toml\n+++ b/pyproject.toml\n@@ -31,3 +31,3 @@\n-    \"ruff==0.7.2\",\n+    \"ruff==0.7.4\","
+  },
+  {
+    "hash": "12777b7",
+    "author": "Priya Nair",
+    "timestamp": "2026-11-17T16:42:28Z",
+    "message": "test: add unit tests for pagination helper",
+    "diff": "diff --git a/tests/test_pagination.py b/tests/test_pagination.py\n--- a/tests/test_pagination.py\n+++ b/tests/test_pagination.py\n@@ -0,0 +1,9 @@\n+from app.pagination import paginate\n+\n+\n+def test_paginate_returns_requested_page():\n+    assert paginate(list(range(50)), page=2, size=10) == list(range(10, 20))"
+  },
+  {
+    "hash": "948eaa6",
+    "author": "Hannah Schmidt",
+    "timestamp": "2026-11-16T08:56:35Z",
+    "message": "build(deps): bump fastapi from 0.115.4 to 0.115.5",
+    "diff": "diff --git a/requirements.txt b/requirements.txt\n--- a/requirements.txt\n+++ b/requirements.txt\n@@ -3,3 +3,3 @@\n-fastapi==0.115.4\n+fastapi==0.115.5\n uvicorn==0.32.0"
+  }
+]

@@ -1,0 +1,14 @@
+{
+  "incident_id": "inc-011",
+  "alert_name": "HighErrorRate",
+  "service": "fraud-check-service",
+  "severity": "critical",
+  "summary": "fraud-check-service error rate 40% (threshold 5%) for 10m",
+  "fired_at": "2026-11-27T12:20:00Z",
+  "labels": {
+    "env": "production",
+    "team": "risk",
+    "region": "us-east-1"
+  },
+  "scenario_id": "inc_011_timeout_fraud"
+}

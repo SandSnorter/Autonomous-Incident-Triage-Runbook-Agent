@@ -1,0 +1,36 @@
+# Local chaos lab: a Postgres-backed target app that lab/chaos.py breaks on purpose.
+#
+#   docker compose up -d --build
+#   MCP_MODE=live uv run uvicorn src.api.main:app --port 8000
+#   uv run python lab/chaos.py --mode oom
+
+services:
+  postgres:
+    image: postgres:16-alpine
+    environment:
+      POSTGRES_PASSWORD: postgres
+      POSTGRES_DB: shop
+    healthcheck:
+      test: ["CMD-SHELL", "pg_isready -U postgres -d shop"]
+      interval: 2s
+      timeout: 3s
+      retries: 15
+
+  target-app:
+    build:
+      context: ./lab
+      dockerfile: Dockerfile
+    container_name: target-app
+    mem_limit: 128m
+    # Same as mem_limit: no swap, so the leak is OOMKilled instead of swapping.
+    memswap_limit: 128m
+    ports:
+      - "8001:8001"
+    environment:
+      DATABASE_URL: postgresql://postgres:postgres@postgres:5432/shop
+      DB_POOL_MAX: "10"
+    depends_on:
+      postgres:
+        condition: service_healthy
+    # Come back after an OOMKill so the agent can inspect the restarted container.
+    restart: unless-stopped

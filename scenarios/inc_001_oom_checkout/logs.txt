@@ -1,0 +1,84 @@
+2026-11-17T14:17:13.361Z INFO  [checkout-api] GET /api/v1/cart/12321 200 36ms request_id=6df9b41b
+2026-11-17T14:17:13.680Z INFO  [checkout-api] POST /api/v1/checkout/70006/confirm 200 164ms request_id=28dbd1a6
+2026-11-17T14:17:30.197Z INFO  [checkout-api] price cache stats entries=171043 hit_rate=0.31 size_mb=188 max_size=None
+2026-11-17T14:18:06.385Z INFO  [checkout-api] GET /healthz 200 3ms
+2026-11-17T14:18:23.750Z INFO  [checkout-api] GET /api/v1/cart/73709 200 53ms request_id=69ba1661
+2026-11-17T14:18:23.792Z INFO  [checkout-api] GET /api/v1/checkout/53678/status 200 26ms request_id=3da03da0
+2026-11-17T14:18:28.535Z INFO  [checkout-api] GET /healthz 200 1ms
+2026-11-17T14:18:37.562Z INFO  [checkout-api] GET /healthz 200 3ms
+2026-11-17T14:18:50.408Z INFO  [checkout-api] POST /api/v1/checkout/95258/confirm 200 174ms request_id=c33e55d6
+2026-11-17T14:19:00.083Z WARN  [checkout-api] memory usage 78% (399MB/512MB) price_cache_entries=184220
+2026-11-17T14:19:27.343Z INFO  [checkout-api] GET /api/v1/checkout/29657/status 200 43ms request_id=8b782146
+2026-11-17T14:19:32.261Z INFO  [checkout-api] GET /api/v1/cart/33776 200 33ms request_id=32cc4a5f
+2026-11-17T14:19:35.391Z INFO  [checkout-api] GET /api/v1/checkout/44038/status 200 34ms request_id=c73111e2
+2026-11-17T14:19:37.116Z INFO  [checkout-api] GET /api/v1/cart/15503 200 30ms request_id=0e052efb
+2026-11-17T14:20:16.496Z INFO  [checkout-api] GET /api/v1/cart/16619 200 21ms request_id=0629f5a5
+2026-11-17T14:20:29.458Z INFO  [checkout-api] GET /healthz 200 1ms
+2026-11-17T14:20:30.151Z INFO  [checkout-api] GET /api/v1/checkout/80856/status 200 28ms request_id=ddf894a4
+2026-11-17T14:21:20.664Z INFO  [checkout-api] GET /healthz 200 3ms
+2026-11-17T14:21:21.213Z INFO  [checkout-api] POST /api/v1/checkout/53436/confirm 200 220ms request_id=2ab1397a
+2026-11-17T14:21:23.841Z INFO  [checkout-api] POST /api/v1/checkout/13298/confirm 200 98ms request_id=c52b556f
+2026-11-17T14:21:35.497Z INFO  [checkout-api] POST /api/v1/checkout 201 93ms request_id=4fdd6abe
+2026-11-17T14:21:47.207Z INFO  [checkout-api] GET /api/v1/checkout/25700/status 200 35ms request_id=6b2091d1
+2026-11-17T14:21:49.250Z INFO  [checkout-api] POST /api/v1/checkout 201 167ms request_id=40d51087
+2026-11-17T14:21:50.442Z INFO  [checkout-api] GET /api/v1/cart/70885 200 59ms request_id=7fb10975
+2026-11-17T14:21:59.928Z INFO  [checkout-api] POST /api/v1/checkout/77355/confirm 200 139ms request_id=357da725
+2026-11-17T14:22:00.046Z WARN  [checkout-api] memory usage 85% (435MB/512MB) price_cache_entries=201877
+2026-11-17T14:22:02.743Z INFO  [checkout-api] GET /api/v1/cart/90799 200 37ms request_id=fee68873
+2026-11-17T14:22:15.117Z INFO  [checkout-api] POST /api/v1/checkout 201 205ms request_id=f4f8257b
+2026-11-17T14:23:00.038Z INFO  [checkout-api] price cache stats entries=207310 hit_rate=0.30 size_mb=228 max_size=None
+2026-11-17T14:23:08.369Z INFO  [checkout-api] GET /api/v1/checkout/63338/status 200 25ms request_id=e8f45c02
+2026-11-17T14:23:13.414Z INFO  [checkout-api] GET /api/v1/cart/17975 200 33ms request_id=f4116e63
+2026-11-17T14:23:14.044Z INFO  [checkout-api] POST /api/v1/checkout 201 173ms request_id=3694ca02
+2026-11-17T14:23:21.850Z INFO  [checkout-api] GET /api/v1/cart/91541 200 43ms request_id=ab064c91
+2026-11-17T14:23:30.756Z INFO  [checkout-api] POST /api/v1/checkout/27374/confirm 200 122ms request_id=6ab40750
+2026-11-17T14:23:46.798Z INFO  [checkout-api] GET /api/v1/checkout/24871/status 200 42ms request_id=51a3e9ad
+2026-11-17T14:23:52.520Z INFO  [checkout-api] GET /api/v1/checkout/99763/status 200 29ms request_id=4d16b1c6
+2026-11-17T14:23:55.438Z INFO  [checkout-api] GET /api/v1/cart/77277 200 35ms request_id=74dac7e8
+2026-11-17T14:23:56.418Z INFO  [checkout-api] GET /api/v1/cart/27901 200 34ms request_id=6ddb158e
+2026-11-17T14:24:13.582Z INFO  [checkout-api] GET /api/v1/cart/77819 200 31ms request_id=0cc1aef1
+2026-11-17T14:24:22.618Z INFO  [checkout-api] POST /api/v1/checkout/86043/confirm 200 164ms request_id=4a051fb4
+2026-11-17T14:24:35.437Z INFO  [checkout-api] GET /api/v1/checkout/51054/status 200 32ms request_id=ca262b0c
+2026-11-17T14:24:49.944Z INFO  [checkout-api] GET /healthz 200 2ms
+2026-11-17T14:24:55.428Z INFO  [checkout-api] GET /api/v1/cart/35814 200 58ms request_id=738bdaef
+2026-11-17T14:25:00.373Z WARN  [checkout-api] GC pause 840ms: heap pressure high, old generation 96% full
+2026-11-17T14:25:47.041Z INFO  [checkout-api] POST /api/v1/checkout/48182/confirm 200 131ms request_id=6f21361c
+2026-11-17T14:25:49.072Z INFO  [checkout-api] POST /api/v1/checkout/60508/confirm 200 200ms request_id=8cee0291
+2026-11-17T14:26:00.001Z INFO  [checkout-api] GET /api/v1/cart/30731 200 28ms request_id=1783431c
+2026-11-17T14:26:12.414Z INFO  [checkout-api] GET /api/v1/checkout/42649/status 200 37ms request_id=60668df3
+2026-11-17T14:26:26.457Z INFO  [checkout-api] POST /api/v1/checkout 201 129ms request_id=e617e6ee
+2026-11-17T14:26:39.147Z INFO  [checkout-api] POST /api/v1/checkout 201 203ms request_id=c68d91c8
+2026-11-17T14:26:50.776Z INFO  [checkout-api] POST /api/v1/checkout/42255/confirm 200 128ms request_id=099959fa
+2026-11-17T14:27:00.204Z WARN  [checkout-api] memory usage 93% (476MB/512MB) price_cache_entries=223904
+2026-11-17T14:27:08.279Z INFO  [checkout-api] POST /api/v1/checkout/94493/confirm 200 196ms request_id=6311bb3a
+2026-11-17T14:27:27.536Z INFO  [checkout-api] GET /healthz 200 1ms
+2026-11-17T14:27:29.372Z INFO  [checkout-api] POST /api/v1/checkout/81954/confirm 200 125ms request_id=ae401a58
+2026-11-17T14:27:37.633Z INFO  [checkout-api] GET /api/v1/checkout/55979/status 200 36ms request_id=9d7c5147
+2026-11-17T14:27:55.000Z INFO  [checkout-api] GET /api/v1/cart/91618 200 47ms request_id=149dc8f4
+2026-11-17T14:28:10.733Z INFO  [checkout-api] GET /api/v1/cart/26293 200 23ms request_id=921c6672
+2026-11-17T14:28:18.140Z INFO  [checkout-api] GET /api/v1/cart/48721 200 30ms request_id=0b147707
+2026-11-17T14:28:21.951Z INFO  [checkout-api] POST /api/v1/checkout 201 88ms request_id=097dac46
+2026-11-17T14:28:23.018Z INFO  [checkout-api] POST /api/v1/checkout/64261/confirm 200 156ms request_id=60590599
+2026-11-17T14:28:25.382Z WARN  [checkout-api] memory usage 98% (502MB/512MB) price_cache_entries=231550
+2026-11-17T14:28:40.384Z ERROR [checkout-api] MemoryError in price_cache.put(sku=SKU-88213): unable to allocate 4.2MB
+2026-11-17T14:28:44.007Z ERROR [checkout-api] POST /api/v1/checkout 500 1840ms request_id=02d58bc1 error=MemoryError
+2026-11-17T14:28:44.813Z INFO  [checkout-api] GET /api/v1/checkout/24158/status 200 18ms request_id=10478da8
+2026-11-17T14:28:52.247Z ERROR [checkout-api] container checkout-api-7d9f4b-x2k8p killed by kernel OOM killer: OOMKilled=true exit_code=137 memory_limit=512MB
+2026-11-17T14:29:10.088Z INFO  [checkout-api] Starting checkout-api v2.14.0 (commit a1b2c3d) restart_count=3
+2026-11-17T14:29:12.213Z INFO  [checkout-api] price cache initialised max_size=None ttl=None (unbounded)
+2026-11-17T14:29:14.335Z INFO  [checkout-api] listening on 0.0.0.0:8080
+2026-11-17T14:29:24.949Z INFO  [checkout-api] GET /api/v1/cart/19270 200 47ms request_id=a79d6f3d
+2026-11-17T14:29:26.137Z INFO  [checkout-api] POST /api/v1/checkout 201 161ms request_id=b51c78ac
+2026-11-17T14:29:38.287Z INFO  [checkout-api] GET /api/v1/checkout/95593/status 200 15ms request_id=f98b8e87
+2026-11-17T14:29:44.627Z INFO  [checkout-api] GET /api/v1/cart/79331 200 48ms request_id=c2ebb276
+2026-11-17T14:29:46.270Z INFO  [checkout-api] GET /api/v1/cart/12377 200 22ms request_id=bc5274b2
+2026-11-17T14:29:46.433Z INFO  [checkout-api] POST /api/v1/checkout 201 144ms request_id=8fbaba02
+2026-11-17T14:29:49.763Z INFO  [checkout-api] POST /api/v1/checkout/55987/confirm 200 148ms request_id=22d4814d
+2026-11-17T14:30:02.547Z INFO  [checkout-api] POST /api/v1/checkout 201 110ms request_id=94f28f48
+2026-11-17T14:30:09.442Z INFO  [checkout-api] GET /healthz 200 2ms
+2026-11-17T14:30:11.032Z INFO  [checkout-api] GET /api/v1/cart/74035 200 52ms request_id=cfaef030
+2026-11-17T14:30:33.405Z INFO  [checkout-api] POST /api/v1/checkout/83488/confirm 200 256ms request_id=a810a3e1
+2026-11-17T14:30:50.728Z INFO  [checkout-api] GET /api/v1/cart/76700 200 46ms request_id=5a4ddd75
+2026-11-17T14:31:00.187Z WARN  [checkout-api] memory usage 44% (225MB/512MB) price_cache_entries=41876 (growing ~9MB/min since restart)
+2026-11-17T14:31:04.243Z INFO  [checkout-api] GET /api/v1/cart/65522 200 41ms request_id=f35f6430
+2026-11-17T14:31:12.358Z INFO  [checkout-api] POST /api/v1/checkout/39751/confirm 200 246ms request_id=83886e6d

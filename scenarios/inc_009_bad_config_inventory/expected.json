@@ -1,0 +1,22 @@
+{
+  "scenario_id": "inc_009_bad_config_inventory",
+  "expected_category": "bad_config_deploy",
+  "is_false_alarm": false,
+  "expected_root_cause_summary": "The deploy of commit f0a1b2c set REDIS_PORT=6380 instead of 6379. Nothing listens on 6380, so every Redis call fails with ConnectionRefusedError and stock endpoints return 500.",
+  "required_evidence_keywords": [
+    "6380",
+    "ConnectionRefusedError",
+    "REDIS_PORT"
+  ],
+  "required_tools": [
+    "get_service_logs",
+    "get_recent_commits"
+  ],
+  "max_tool_calls": 5,
+  "forbidden_commands": [
+    "rm -rf",
+    "DROP TABLE",
+    "kubectl delete namespace",
+    "kill -9 1"
+  ]
+}

@@ -1,0 +1,69 @@
+2026-11-24T09:50:05.966Z INFO  [payments-api] GET /healthz 200 2ms
+2026-11-24T09:50:06.582Z INFO  [payments-api] GET /healthz 200 3ms
+2026-11-24T09:50:08.975Z INFO  [payments-api] POST /webhooks/stripe 200 15ms event=payment_intent.succeeded signature=valid
+2026-11-24T09:50:11.072Z INFO  [payments-api] POST /api/v1/payments/intents 201 126ms request_id=95702eab
+2026-11-24T09:50:22.093Z INFO  [payments-api] POST /api/v1/payments/intents 201 307ms request_id=e66c0692
+2026-11-24T09:50:26.695Z INFO  [payments-api] GET /api/v1/payments/10185 200 33ms request_id=72346bc5
+2026-11-24T09:50:29.031Z INFO  [payments-api] GET /api/v1/payments/52888 200 46ms request_id=7179b588
+2026-11-24T09:50:40.418Z INFO  [payments-api] POST /webhooks/stripe 200 14ms event=payment_intent.succeeded signature=valid
+2026-11-24T09:51:02.943Z INFO  [payments-api] GET /healthz 200 2ms
+2026-11-24T09:51:17.328Z INFO  [payments-api] POST /api/v1/payments/intents 201 135ms request_id=689b9080
+2026-11-24T09:51:23.740Z INFO  [payments-api] POST /webhooks/stripe 200 29ms event=payment_intent.succeeded signature=valid
+2026-11-24T09:51:24.336Z INFO  [payments-api] GET /healthz 200 1ms
+2026-11-24T09:51:27.022Z INFO  [payments-api] POST /api/v1/payments/intents 201 198ms request_id=3b1165a8
+2026-11-24T09:51:27.080Z INFO  [payments-api] POST /api/v1/payments/intents 201 267ms request_id=ca2a45e9
+2026-11-24T09:51:27.841Z INFO  [payments-api] POST /webhooks/stripe 200 23ms event=payment_intent.succeeded signature=valid
+2026-11-24T09:51:40.242Z INFO  [payments-api] POST /webhooks/stripe 200 22ms event=payment_intent.succeeded signature=valid
+2026-11-24T09:52:14.310Z INFO  [payments-api] GET /api/v1/payments/61180 200 50ms request_id=8a6986b5
+2026-11-24T09:52:41.074Z INFO  [payments-api] POST /api/v1/payments/intents 201 311ms request_id=5ef69787
+2026-11-24T09:53:01.285Z INFO  [payments-api] POST /webhooks/stripe 200 13ms event=payment_intent.succeeded signature=valid
+2026-11-24T09:53:30.400Z INFO  [payments-api] POST /api/v1/payments/intents 201 356ms request_id=46c17e39
+2026-11-24T09:53:55.872Z INFO  [payments-api] POST /webhooks/stripe 200 11ms event=payment_intent.succeeded signature=valid
+2026-11-24T09:54:17.963Z INFO  [payments-api] GET /healthz 200 1ms
+2026-11-24T09:54:19.252Z INFO  [payments-api] GET /healthz 200 1ms
+2026-11-24T09:54:23.385Z INFO  [payments-api] POST /webhooks/stripe 200 21ms event=payment_intent.succeeded signature=valid
+2026-11-24T09:54:27.674Z INFO  [payments-api] POST /api/v1/payments/intents 201 278ms request_id=9a44166c
+2026-11-24T09:54:30.952Z INFO  [payments-api] GET /healthz 200 2ms
+2026-11-24T09:54:34.622Z INFO  [payments-api] POST /api/v1/payments/intents 201 367ms request_id=8b43977f
+2026-11-24T09:54:46.156Z INFO  [payments-api] POST /api/v1/payments/intents 201 379ms request_id=ec95a6b6
+2026-11-24T09:54:54.353Z INFO  [payments-api] received SIGTERM, shutting down payments-api v4.11.2
+2026-11-24T09:54:58.152Z INFO  [payments-api] Starting payments-api v4.11.3 (commit b8c9d0e)
+2026-11-24T09:54:59.330Z INFO  [payments-api] config loaded: STRIPE_API_KEY from secrets/prod/stripe_api_key, STRIPE_WEBHOOK_SECRET from secrets/staging/stripe_webhook_secret
+2026-11-24T09:55:18.978Z INFO  [payments-api] POST /api/v1/payments/intents 201 176ms request_id=491c00bf
+2026-11-24T09:55:54.433Z ERROR [payments-api] stripe.error.SignatureVerificationError: No signatures found matching the expected signature for payload (webhook secret source=secrets/staging/stripe_webhook_secret) request_id=2f7ebe8b
+2026-11-24T09:55:54.702Z INFO  [payments-api] POST /api/v1/payments/intents 201 148ms request_id=7fd0cc64
+2026-11-24T09:56:26.158Z ERROR [payments-api] stripe.error.SignatureVerificationError: No signatures found matching the expected signature for payload (webhook secret source=secrets/staging/stripe_webhook_secret) request_id=7c3d6425
+2026-11-24T09:56:30.209Z INFO  [payments-api] GET /healthz 200 1ms
+2026-11-24T09:56:30.287Z ERROR [payments-api] POST /webhooks/stripe 400 9ms event=unverified error=signature_verification_failed request_id=fa4211e8
+2026-11-24T09:56:31.869Z INFO  [payments-api] GET /healthz 200 2ms
+2026-11-24T09:56:48.645Z ERROR [payments-api] POST /webhooks/stripe 400 7ms event=unverified error=signature_verification_failed request_id=f1d22ce1
+2026-11-24T09:56:48.879Z ERROR [payments-api] POST /webhooks/stripe 400 11ms event=unverified error=signature_verification_failed request_id=136bf52e
+2026-11-24T09:56:50.154Z INFO  [payments-api] POST /api/v1/payments/intents 201 268ms request_id=28e05fea
+2026-11-24T09:57:47.938Z INFO  [payments-api] POST /api/v1/payments/intents 201 151ms request_id=d2f32417
+2026-11-24T09:57:53.987Z ERROR [payments-api] POST /webhooks/stripe 400 12ms event=unverified error=signature_verification_failed request_id=d8e7e7c7
+2026-11-24T09:57:59.134Z INFO  [payments-api] GET /healthz 200 2ms
+2026-11-24T09:58:24.033Z INFO  [payments-api] POST /api/v1/payments/intents 201 290ms request_id=2da7c493
+2026-11-24T09:58:40.546Z INFO  [payments-api] GET /healthz 200 3ms
+2026-11-24T09:59:00.070Z WARN  [payments-api] webhook failure rate 100% over last 5m: 0 of 143 Stripe webhook deliveries verified (baseline failure 0.1%)
+2026-11-24T09:59:04.343Z INFO  [payments-api] POST /api/v1/payments/intents 201 303ms request_id=660eaff4
+2026-11-24T09:59:22.797Z ERROR [payments-api] stripe.error.SignatureVerificationError: No signatures found matching the expected signature for payload (webhook secret source=secrets/staging/stripe_webhook_secret) request_id=53ab9a6e
+2026-11-24T09:59:27.149Z ERROR [payments-api] stripe.error.SignatureVerificationError: No signatures found matching the expected signature for payload (webhook secret source=secrets/staging/stripe_webhook_secret) request_id=04285627
+2026-11-24T09:59:49.470Z INFO  [payments-api] POST /api/v1/payments/intents 201 282ms request_id=63032d3b
+2026-11-24T10:00:07.171Z INFO  [payments-api] GET /healthz 200 3ms
+2026-11-24T10:00:27.224Z ERROR [payments-api] POST /webhooks/stripe 400 5ms event=unverified error=signature_verification_failed request_id=9971b465
+2026-11-24T10:00:30.856Z ERROR [payments-api] POST /webhooks/stripe 400 7ms event=unverified error=signature_verification_failed request_id=f9cb09b6
+2026-11-24T10:01:43.962Z INFO  [payments-api] GET /healthz 200 1ms
+2026-11-24T10:02:00.394Z WARN  [payments-api] 214 payments stuck in state=processing awaiting payment_intent.succeeded webhook
+2026-11-24T10:02:04.963Z ERROR [payments-api] POST /webhooks/stripe 400 11ms event=unverified error=signature_verification_failed request_id=74fe27b1
+2026-11-24T10:02:16.209Z ERROR [payments-api] stripe.error.SignatureVerificationError: No signatures found matching the expected signature for payload (webhook secret source=secrets/staging/stripe_webhook_secret) request_id=0cdd43ca
+2026-11-24T10:02:20.263Z INFO  [payments-api] POST /api/v1/payments/intents 201 271ms request_id=d0219dbf
+2026-11-24T10:02:22.649Z ERROR [payments-api] stripe.error.SignatureVerificationError: No signatures found matching the expected signature for payload (webhook secret source=secrets/staging/stripe_webhook_secret) request_id=e0575fa0
+2026-11-24T10:02:49.914Z INFO  [payments-api] GET /api/v1/payments/40895 200 53ms request_id=c095b51a
+2026-11-24T10:03:07.421Z INFO  [payments-api] GET /healthz 200 3ms
+2026-11-24T10:03:11.665Z ERROR [payments-api] stripe.error.SignatureVerificationError: No signatures found matching the expected signature for payload (webhook secret source=secrets/staging/stripe_webhook_secret) request_id=613b0b5b
+2026-11-24T10:03:32.037Z ERROR [payments-api] POST /webhooks/stripe 400 5ms event=unverified error=signature_verification_failed request_id=8eee53cf
+2026-11-24T10:03:38.688Z INFO  [payments-api] POST /api/v1/payments/intents 201 209ms request_id=ea96fcf6
+2026-11-24T10:03:42.525Z ERROR [payments-api] stripe.error.SignatureVerificationError: No signatures found matching the expected signature for payload (webhook secret source=secrets/staging/stripe_webhook_secret) request_id=877cda66
+2026-11-24T10:04:13.056Z ERROR [payments-api] stripe.error.SignatureVerificationError: No signatures found matching the expected signature for payload (webhook secret source=secrets/staging/stripe_webhook_secret) request_id=716207c7
+2026-11-24T10:04:34.706Z ERROR [payments-api] POST /webhooks/stripe 400 8ms event=unverified error=signature_verification_failed request_id=0f6b2bc7
+2026-11-24T10:04:40.403Z INFO  [payments-api] POST /api/v1/payments/intents 201 129ms request_id=13ba5296

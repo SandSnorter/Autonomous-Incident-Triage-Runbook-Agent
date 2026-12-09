@@ -1,0 +1,14 @@
+{
+  "incident_id": "inc-014",
+  "alert_name": "HighLatency",
+  "service": "catalog-api",
+  "severity": "warning",
+  "summary": "catalog-api p95 latency 2450ms (threshold 2000ms)",
+  "fired_at": "2026-11-30T17:26:00Z",
+  "labels": {
+    "env": "production",
+    "team": "catalog",
+    "region": "us-east-1"
+  },
+  "scenario_id": "inc_014_false_alarm_transient_blip"
+}

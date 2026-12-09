@@ -1,0 +1,14 @@
+{
+  "incident_id": "inc-009",
+  "alert_name": "HighErrorRate",
+  "service": "inventory-service",
+  "severity": "critical",
+  "summary": "inventory-service 5xx error rate 78% (threshold 5%) for 5m",
+  "fired_at": "2026-11-25T19:44:00Z",
+  "labels": {
+    "env": "production",
+    "team": "inventory",
+    "region": "us-east-1"
+  },
+  "scenario_id": "inc_009_bad_config_inventory"
+}

@@ -1,0 +1,72 @@
+2026-11-25T19:29:25.702Z INFO  [inventory-service] POST /api/v1/stock/77456/reserve 200 55ms request_id=91e3c365
+2026-11-25T19:29:26.088Z INFO  [inventory-service] GET /healthz 200 1ms
+2026-11-25T19:29:39.923Z INFO  [inventory-service] POST /api/v1/stock/66113/reserve 200 47ms request_id=550e3454
+2026-11-25T19:30:05.837Z INFO  [inventory-service] GET /healthz 200 2ms
+2026-11-25T19:30:09.480Z INFO  [inventory-service] GET /healthz 200 1ms
+2026-11-25T19:30:15.064Z INFO  [inventory-service] POST /api/v1/stock/54758/reserve 200 30ms request_id=d639612d
+2026-11-25T19:30:15.930Z INFO  [inventory-service] POST /api/v1/stock/87384/reserve 200 23ms request_id=27488767
+2026-11-25T19:30:16.383Z INFO  [inventory-service] GET /api/v1/warehouses 200 37ms request_id=71d4be00
+2026-11-25T19:30:25.463Z INFO  [inventory-service] GET /api/v1/warehouses 200 25ms request_id=518cdd9c
+2026-11-25T19:30:27.514Z INFO  [inventory-service] GET /api/v1/warehouses 200 23ms request_id=eaebfbc9
+2026-11-25T19:30:35.492Z INFO  [inventory-service] POST /api/v1/stock/45238/reserve 200 55ms request_id=65b69b19
+2026-11-25T19:30:47.607Z INFO  [inventory-service] POST /api/v1/stock/65187/reserve 200 50ms request_id=65125a47
+2026-11-25T19:30:51.842Z INFO  [inventory-service] POST /api/v1/stock/73441/reserve 200 40ms request_id=01a2510f
+2026-11-25T19:31:05.087Z INFO  [inventory-service] POST /api/v1/stock/34506/reserve 200 52ms request_id=2ab2da61
+2026-11-25T19:31:09.673Z INFO  [inventory-service] GET /api/v1/stock/74642 200 3ms request_id=d55571c3 cache=hit
+2026-11-25T19:31:42.521Z INFO  [inventory-service] GET /api/v1/warehouses 200 36ms request_id=b46ecf0f
+2026-11-25T19:32:00.186Z INFO  [inventory-service] GET /healthz 200 2ms
+2026-11-25T19:32:10.893Z INFO  [inventory-service] GET /api/v1/stock/26583 200 7ms request_id=36ea16ea cache=hit
+2026-11-25T19:32:48.030Z INFO  [inventory-service] POST /api/v1/stock/70620/reserve 200 60ms request_id=ff669a9d
+2026-11-25T19:32:50.054Z INFO  [inventory-service] GET /api/v1/warehouses 200 29ms request_id=65b6da3b
+2026-11-25T19:32:50.103Z INFO  [inventory-service] GET /api/v1/warehouses 200 34ms request_id=7c7616f5
+2026-11-25T19:32:57.704Z INFO  [inventory-service] GET /healthz 200 3ms
+2026-11-25T19:33:05.376Z INFO  [inventory-service] GET /api/v1/stock/27156 200 12ms request_id=18c83c71 cache=hit
+2026-11-25T19:33:09.882Z INFO  [inventory-service] GET /api/v1/warehouses 200 38ms request_id=a246ea3a
+2026-11-25T19:33:55.046Z INFO  [inventory-service] GET /healthz 200 2ms
+2026-11-25T19:34:07.769Z INFO  [inventory-service] GET /api/v1/warehouses 200 24ms request_id=99fc2749
+2026-11-25T19:34:31.551Z INFO  [inventory-service] POST /api/v1/stock/35976/reserve 200 68ms request_id=e9ddddbc
+2026-11-25T19:34:39.215Z INFO  [inventory-service] GET /api/v1/warehouses 200 25ms request_id=dedfaaf0
+2026-11-25T19:34:43.859Z INFO  [inventory-service] GET /api/v1/warehouses 200 27ms request_id=5723743a
+2026-11-25T19:34:44.422Z INFO  [inventory-service] GET /api/v1/stock/68451 200 4ms request_id=35dbe9a2 cache=hit
+2026-11-25T19:34:45.324Z INFO  [inventory-service] POST /api/v1/stock/80297/reserve 200 24ms request_id=0dbb5d49
+2026-11-25T19:34:46.801Z INFO  [inventory-service] GET /healthz 200 3ms
+2026-11-25T19:35:18.333Z INFO  [inventory-service] GET /healthz 200 1ms
+2026-11-25T19:35:22.006Z INFO  [inventory-service] GET /api/v1/stock/24185 200 5ms request_id=a44aaed4 cache=hit
+2026-11-25T19:35:32.368Z INFO  [inventory-service] GET /api/v1/stock/25808 200 12ms request_id=60fca482 cache=hit
+2026-11-25T19:35:36.162Z INFO  [inventory-service] POST /api/v1/stock/96859/reserve 200 22ms request_id=ad6e676f
+2026-11-25T19:35:54.064Z INFO  [inventory-service] received SIGTERM, shutting down inventory-service v2.6.0
+2026-11-25T19:35:58.022Z INFO  [inventory-service] Starting inventory-service v2.6.1 (commit f0a1b2c)
+2026-11-25T19:35:59.342Z INFO  [inventory-service] config loaded: REDIS_HOST=redis-inventory REDIS_PORT=6380 REDIS_POOL_SIZE=50 REDIS_SOCKET_TIMEOUT=2
+2026-11-25T19:36:03.285Z INFO  [inventory-service] GET /api/v1/warehouses 200 26ms request_id=1b0baca6
+2026-11-25T19:36:16.291Z ERROR [inventory-service] GET /api/v1/stock/35477 500 3ms request_id=790f2244 error=RedisConnectionError
+2026-11-25T19:36:51.739Z ERROR [inventory-service] POST /api/v1/stock/18237/reserve 500 4ms request_id=3df959dc error=RedisConnectionError
+2026-11-25T19:37:03.122Z INFO  [inventory-service] GET /healthz 200 3ms
+2026-11-25T19:37:15.430Z INFO  [inventory-service] GET /healthz 200 2ms
+2026-11-25T19:37:27.072Z ERROR [inventory-service] POST /api/v1/stock/74600/reserve 500 5ms request_id=43fb184e error=RedisConnectionError
+2026-11-25T19:37:36.970Z ERROR [inventory-service] ConnectionRefusedError: [Errno 111] Connect call failed ('10.0.3.17', 6380)
+2026-11-25T19:37:40.328Z ERROR [inventory-service] GET /api/v1/stock/94588 500 6ms request_id=e928b0df error=RedisConnectionError
+2026-11-25T19:37:44.219Z ERROR [inventory-service] redis.exceptions.ConnectionError: Error 111 connecting to redis-inventory:6380. Connection refused. request_id=4a8a76fb
+2026-11-25T19:38:19.603Z ERROR [inventory-service] GET /api/v1/stock/57329 500 6ms request_id=dd4b72f3 error=RedisConnectionError
+2026-11-25T19:38:39.867Z INFO  [inventory-service] GET /api/v1/warehouses 200 14ms request_id=7cd6d830
+2026-11-25T19:38:55.683Z ERROR [inventory-service] POST /api/v1/stock/52149/reserve 500 4ms request_id=e81989b6 error=RedisConnectionError
+2026-11-25T19:39:00.140Z WARN  [inventory-service] redis health probe failed 60 consecutive times: redis-inventory:6380 connection refused (redis-inventory listens on 6379)
+2026-11-25T19:39:32.196Z ERROR [inventory-service] redis.exceptions.ConnectionError: Error 111 connecting to redis-inventory:6380. Connection refused. request_id=f1a20688
+2026-11-25T19:39:33.254Z INFO  [inventory-service] GET /healthz 200 3ms
+2026-11-25T19:39:45.201Z INFO  [inventory-service] GET /healthz 200 1ms
+2026-11-25T19:39:47.535Z ERROR [inventory-service] redis.exceptions.ConnectionError: Error 111 connecting to redis-inventory:6380. Connection refused. request_id=cd7d661f
+2026-11-25T19:40:14.131Z ERROR [inventory-service] ConnectionRefusedError: [Errno 111] Connect call failed ('10.0.3.17', 6380)
+2026-11-25T19:40:35.276Z INFO  [inventory-service] GET /api/v1/warehouses 200 30ms request_id=73345a0d
+2026-11-25T19:41:02.498Z ERROR [inventory-service] GET /api/v1/stock/52297 500 5ms request_id=5f956925 error=RedisConnectionError
+2026-11-25T19:41:21.719Z ERROR [inventory-service] ConnectionRefusedError: [Errno 111] Connect call failed ('10.0.3.17', 6380)
+2026-11-25T19:41:35.424Z ERROR [inventory-service] redis.exceptions.ConnectionError: Error 111 connecting to redis-inventory:6380. Connection refused. request_id=99c32007
+2026-11-25T19:42:13.504Z INFO  [inventory-service] GET /healthz 200 2ms
+2026-11-25T19:42:27.743Z ERROR [inventory-service] redis.exceptions.ConnectionError: Error 111 connecting to redis-inventory:6380. Connection refused. request_id=636906db
+2026-11-25T19:42:39.656Z INFO  [inventory-service] GET /api/v1/warehouses 200 22ms request_id=7c9f6b2f
+2026-11-25T19:42:44.736Z ERROR [inventory-service] ConnectionRefusedError: [Errno 111] Connect call failed ('10.0.3.17', 6380)
+2026-11-25T19:42:56.845Z ERROR [inventory-service] ConnectionRefusedError: [Errno 111] Connect call failed ('10.0.3.17', 6380)
+2026-11-25T19:43:07.001Z ERROR [inventory-service] ConnectionRefusedError: [Errno 111] Connect call failed ('10.0.3.17', 6380)
+2026-11-25T19:43:11.262Z ERROR [inventory-service] GET /api/v1/stock/11197 500 6ms request_id=aeaca4e2 error=RedisConnectionError
+2026-11-25T19:43:14.261Z INFO  [inventory-service] GET /api/v1/warehouses 200 31ms request_id=fda21fe1
+2026-11-25T19:43:17.807Z INFO  [inventory-service] GET /healthz 200 1ms
+2026-11-25T19:43:27.458Z ERROR [inventory-service] redis.exceptions.ConnectionError: Error 111 connecting to redis-inventory:6380. Connection refused. request_id=c85ca462
+2026-11-25T19:43:44.817Z INFO  [inventory-service] GET /api/v1/warehouses 200 15ms request_id=f14bf216

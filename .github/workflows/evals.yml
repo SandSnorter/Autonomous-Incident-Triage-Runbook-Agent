@@ -1,0 +1,58 @@
+name: Evals
+
+# Manual only: this calls the Anthropic API for all 15 scenarios and costs money.
+on:
+  workflow_dispatch:
+    inputs:
+      prompt_version:
+        description: Prompt version to benchmark
+        required: true
+        default: v2
+        type: choice
+        options:
+          - v1
+          - v2
+
+permissions:
+  contents: read
+
+jobs:
+  evals:
+    runs-on: ubuntu-latest
+    timeout-minutes: 45
+    env:
+      ANTHROPIC_API_KEY: ${{ secrets.ANTHROPIC_API_KEY }}
+      # Passed through the environment rather than interpolated into the script.
+      PROMPT_VERSION: ${{ inputs.prompt_version }}
+    steps:
+      - uses: actions/checkout@v4
+
+      - name: Install uv
+        uses: astral-sh/setup-uv@v5
+        with:
+          enable-cache: true
+          python-version: "3.12"
+
+      - name: Sync dependencies
+        run: uv sync --locked
+
+      - name: Run evals
+        run: PROMPT_VERSION="$PROMPT_VERSION" uv run pytest evals/ -m eval -s
+
+      - name: Publish benchmark
+        if: always()
+        run: |
+          report="evals/results/benchmark_${PROMPT_VERSION}.md"
+          if [ -f "$report" ]; then
+            cat "$report" >> "$GITHUB_STEP_SUMMARY"
+          else
+            echo "No benchmark was written for prompt ${PROMPT_VERSION}." >> "$GITHUB_STEP_SUMMARY"
+          fi
+
+      - name: Upload benchmark
+        if: always()
+        uses: actions/upload-artifact@v4
+        with:
+          name: benchmark-${{ inputs.prompt_version }}
+          path: evals/results/
+          if-no-files-found: ignore

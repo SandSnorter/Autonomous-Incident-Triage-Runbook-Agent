@@ -1,0 +1,75 @@
+2026-11-28T06:35:11.246Z INFO  [notification-service] GET /healthz 200 2ms
+2026-11-28T06:35:12.446Z INFO  [notification-service] push notification sent device=12126 109ms
+2026-11-28T06:35:26.693Z INFO  [notification-service] push notification sent device=38630 106ms
+2026-11-28T06:35:48.743Z INFO  [notification-service] email sent job=82860 via smtp-relay.mailhop.example 220ms dns_ms=12
+2026-11-28T06:35:53.487Z INFO  [notification-service] webhook delivered job=82075 137ms
+2026-11-28T06:35:54.327Z INFO  [notification-service] webhook delivered job=14589 117ms
+2026-11-28T06:36:08.018Z INFO  [notification-service] GET /healthz 200 1ms
+2026-11-28T06:36:23.145Z INFO  [notification-service] GET /healthz 200 2ms
+2026-11-28T06:36:36.738Z INFO  [notification-service] GET /healthz 200 3ms
+2026-11-28T06:37:13.871Z INFO  [notification-service] GET /healthz 200 3ms
+2026-11-28T06:37:19.040Z INFO  [notification-service] GET /healthz 200 3ms
+2026-11-28T06:37:22.293Z INFO  [notification-service] webhook delivered job=51106 107ms
+2026-11-28T06:37:23.861Z INFO  [notification-service] email sent job=74185 via smtp-relay.mailhop.example 305ms dns_ms=12
+2026-11-28T06:37:28.710Z INFO  [notification-service] webhook delivered job=35040 205ms
+2026-11-28T06:37:29.062Z INFO  [notification-service] email sent job=75219 via smtp-relay.mailhop.example 214ms dns_ms=12
+2026-11-28T06:37:36.804Z INFO  [notification-service] email sent job=56798 via smtp-relay.mailhop.example 190ms dns_ms=12
+2026-11-28T06:37:38.620Z INFO  [notification-service] email sent job=22408 via smtp-relay.mailhop.example 173ms dns_ms=12
+2026-11-28T06:37:52.664Z INFO  [notification-service] email sent job=67734 via smtp-relay.mailhop.example 315ms dns_ms=12
+2026-11-28T06:38:21.950Z INFO  [notification-service] webhook delivered job=77971 135ms
+2026-11-28T06:38:27.554Z INFO  [notification-service] push notification sent device=11751 107ms
+2026-11-28T06:38:31.904Z INFO  [notification-service] email sent job=71715 via smtp-relay.mailhop.example 263ms dns_ms=12
+2026-11-28T06:38:36.940Z INFO  [notification-service] push notification sent device=25982 103ms
+2026-11-28T06:38:37.120Z INFO  [notification-service] GET /healthz 200 1ms
+2026-11-28T06:38:42.432Z INFO  [notification-service] email sent job=34692 via smtp-relay.mailhop.example 242ms dns_ms=12
+2026-11-28T06:38:51.862Z INFO  [notification-service] GET /healthz 200 1ms
+2026-11-28T06:39:05.118Z INFO  [notification-service] webhook delivered job=20016 136ms
+2026-11-28T06:39:05.905Z INFO  [notification-service] push notification sent device=75781 40ms
+2026-11-28T06:39:16.324Z INFO  [notification-service] push notification sent device=71478 49ms
+2026-11-28T06:39:40.119Z WARN  [notification-service] DNS resolution for smtp-relay.mailhop.example took 9840ms (resolver=10.0.0.2, baseline 12ms)
+2026-11-28T06:40:24.329Z INFO  [notification-service] webhook delivered job=32851 170ms
+2026-11-28T06:40:31.939Z INFO  [notification-service] GET /healthz 200 3ms
+2026-11-28T06:41:00.151Z INFO  [notification-service] push notification sent device=83515 53ms
+2026-11-28T06:41:04.029Z ERROR [notification-service] webhook delivery job=88114 timed out after 10s waiting for a worker slot (workers blocked on SMTP DNS lookup)
+2026-11-28T06:42:26.396Z INFO  [notification-service] push notification sent device=40088 70ms
+2026-11-28T06:42:30.235Z WARN  [notification-service] worker pool 16/16 busy: 13 workers blocked in getaddrinfo(smtp-relay.mailhop.example)
+2026-11-28T06:42:31.579Z ERROR [notification-service] socket.gaierror: [Errno -3] Temporary failure in name resolution: smtp-relay.mailhop.example (after 10.0s)
+2026-11-28T06:42:39.655Z ERROR [notification-service] socket.gaierror: [Errno -3] Temporary failure in name resolution: smtp-relay.mailhop.example (after 10.0s)
+2026-11-28T06:42:43.077Z INFO  [notification-service] email sent job=75439 via smtp-relay.mailhop.example 206ms dns_ms=12
+2026-11-28T06:42:44.819Z INFO  [notification-service] push notification sent device=51137 35ms
+2026-11-28T06:43:39.933Z INFO  [notification-service] push notification sent device=68790 102ms
+2026-11-28T06:44:06.165Z INFO  [notification-service] webhook delivered job=77901 132ms
+2026-11-28T06:44:16.761Z ERROR [notification-service] socket.gaierror: [Errno -3] Temporary failure in name resolution: smtp-relay.mailhop.example (after 10.0s)
+2026-11-28T06:44:17.878Z INFO  [notification-service] GET /healthz 200 1ms
+2026-11-28T06:44:36.536Z INFO  [notification-service] webhook delivered job=95784 168ms
+2026-11-28T06:44:44.539Z INFO  [notification-service] push notification sent device=33415 39ms
+2026-11-28T06:44:46.372Z INFO  [notification-service] email sent job=52295 via smtp-relay.mailhop.example 229ms dns_ms=12
+2026-11-28T06:44:50.673Z ERROR [notification-service] webhook delivery job=31319 timed out after 10s waiting for a worker slot (workers blocked on SMTP DNS lookup)
+2026-11-28T06:44:56.373Z INFO  [notification-service] webhook delivered job=44953 126ms
+2026-11-28T06:44:56.710Z INFO  [notification-service] email sent job=74905 via smtp-relay.mailhop.example 197ms dns_ms=12
+2026-11-28T06:45:00.268Z WARN  [notification-service] webhook queue depth=214 oldest_job_age=96s (baseline depth 4)
+2026-11-28T06:45:07.378Z ERROR [notification-service] webhook delivery job=78809 timed out after 10s waiting for a worker slot (workers blocked on SMTP DNS lookup)
+2026-11-28T06:45:21.686Z ERROR [notification-service] socket.gaierror: [Errno -3] Temporary failure in name resolution: smtp-relay.mailhop.example (after 10.0s)
+2026-11-28T06:45:35.517Z WARN  [notification-service] DNS resolution for smtp-relay.mailhop.example took 9718ms (resolver=10.0.0.2, baseline 12ms)
+2026-11-28T06:45:36.605Z ERROR [notification-service] socket.gaierror: [Errno -3] Temporary failure in name resolution: smtp-relay.mailhop.example (after 10.0s)
+2026-11-28T06:45:39.776Z ERROR [notification-service] webhook delivery job=12184 timed out after 10s waiting for a worker slot (workers blocked on SMTP DNS lookup)
+2026-11-28T06:45:50.038Z INFO  [notification-service] DNS resolution for smtp-relay.mailhop.example took 11ms (resolver=10.0.0.2)
+2026-11-28T06:45:56.405Z INFO  [notification-service] webhook delivered job=41162 228ms
+2026-11-28T06:46:05.850Z WARN  [notification-service] DNS resolution for smtp-relay.mailhop.example took 8965ms (resolver=10.0.0.2, baseline 12ms)
+2026-11-28T06:46:13.850Z WARN  [notification-service] DNS resolution for smtp-relay.mailhop.example took 9789ms (resolver=10.0.0.2, baseline 12ms)
+2026-11-28T06:46:22.953Z INFO  [notification-service] push notification sent device=67084 33ms
+2026-11-28T06:46:55.393Z WARN  [notification-service] DNS resolution for smtp-relay.mailhop.example took 9600ms (resolver=10.0.0.2, baseline 12ms)
+2026-11-28T06:48:01.426Z INFO  [notification-service] email sent job=32364 via smtp-relay.mailhop.example 156ms dns_ms=12
+2026-11-28T06:48:02.257Z WARN  [notification-service] DNS resolution for smtp-relay.mailhop.example took 9044ms (resolver=10.0.0.2, baseline 12ms)
+2026-11-28T06:48:30.038Z WARN  [notification-service] webhook queue depth=318 oldest_job_age=171s (baseline depth 4)
+2026-11-28T06:48:33.845Z INFO  [notification-service] push notification sent device=84360 83ms
+2026-11-28T06:48:47.756Z ERROR [notification-service] webhook delivery job=83930 timed out after 10s waiting for a worker slot (workers blocked on SMTP DNS lookup)
+2026-11-28T06:48:51.665Z ERROR [notification-service] socket.gaierror: [Errno -3] Temporary failure in name resolution: smtp-relay.mailhop.example (after 10.0s)
+2026-11-28T06:48:55.914Z INFO  [notification-service] push notification sent device=15946 101ms
+2026-11-28T06:48:56.347Z ERROR [notification-service] webhook delivery job=17107 timed out after 10s waiting for a worker slot (workers blocked on SMTP DNS lookup)
+2026-11-28T06:49:12.261Z WARN  [notification-service] DNS resolution for smtp-relay.mailhop.example took 9349ms (resolver=10.0.0.2, baseline 12ms)
+2026-11-28T06:49:19.983Z ERROR [notification-service] webhook delivery job=70060 timed out after 10s waiting for a worker slot (workers blocked on SMTP DNS lookup)
+2026-11-28T06:49:23.433Z INFO  [notification-service] email sent job=89065 via smtp-relay.mailhop.example 225ms dns_ms=12
+2026-11-28T06:49:44.525Z INFO  [notification-service] email sent job=60742 via smtp-relay.mailhop.example 319ms dns_ms=12
+2026-11-28T06:49:50.057Z ERROR [notification-service] webhook delivery job=65081 timed out after 10s waiting for a worker slot (workers blocked on SMTP DNS lookup)
+2026-11-28T06:49:55.356Z INFO  [notification-service] email sent job=68047 via smtp-relay.mailhop.example 216ms dns_ms=12

@@ -1,0 +1,30 @@
+[
+  {
+    "hash": "83e3f2e",
+    "author": "Daniel Okafor",
+    "timestamp": "2026-11-09T09:53:16Z",
+    "message": "refactor: rename _fmt_ts helper to format_timestamp",
+    "diff": "diff --git a/app/utils.py b/app/utils.py\n--- a/app/utils.py\n+++ b/app/utils.py\n@@ -8,3 +8,3 @@\n-def _fmt_ts(value: datetime) -> str:\n+def format_timestamp(value: datetime) -> str:\n     return value.isoformat()"
+  },
+  {
+    "hash": "7a6fcc4",
+    "author": "Daniel Okafor",
+    "timestamp": "2026-11-09T04:21:57Z",
+    "message": "style: tidy up type hints in response models",
+    "diff": "diff --git a/app/schemas.py b/app/schemas.py\n--- a/app/schemas.py\n+++ b/app/schemas.py\n@@ -14,3 +14,3 @@ class Page(BaseModel):\n-    items: List[Any]\n+    items: list[Any]\n     total: int"
+  },
+  {
+    "hash": "57121e6",
+    "author": "Sofia Alvarez",
+    "timestamp": "2026-11-08T10:48:31Z",
+    "message": "feat: add /version endpoint returning the build SHA",
+    "diff": "diff --git a/app/routes/meta.py b/app/routes/meta.py\n--- a/app/routes/meta.py\n+++ b/app/routes/meta.py\n@@ -4,2 +4,7 @@ router = APIRouter()\n+\n+@router.get(\"/version\")\n+async def version() -> dict[str, str]:\n+    return {\"service\": \"analytics-batch\", \"sha\": settings.build_sha}"
+  },
+  {
+    "hash": "9ca6df2",
+    "author": "Hannah Schmidt",
+    "timestamp": "2026-11-07T07:42:23Z",
+    "message": "build(deps): bump fastapi from 0.115.4 to 0.115.5",
+    "diff": "diff --git a/requirements.txt b/requirements.txt\n--- a/requirements.txt\n+++ b/requirements.txt\n@@ -3,3 +3,3 @@\n-fastapi==0.115.4\n+fastapi==0.115.5\n uvicorn==0.32.0"
+  }
+]

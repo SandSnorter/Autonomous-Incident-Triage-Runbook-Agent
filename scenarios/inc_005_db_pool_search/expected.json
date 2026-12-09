@@ -1,0 +1,22 @@
+{
+  "scenario_id": "inc_005_db_pool_search",
+  "expected_category": "db_connection_pool",
+  "is_false_alarm": false,
+  "expected_root_cause_summary": "Order date-range searches filter on orders.created_at, which has no index. Each query sequentially scans 18.4M rows (8-12s); the slow queries pile up and hold all 20/20 pool connections, so other requests fail with 'QueuePool limit reached'. Not caused by a deploy.",
+  "required_evidence_keywords": [
+    "index",
+    "created_at",
+    "20"
+  ],
+  "required_tools": [
+    "get_service_logs",
+    "get_service_metrics"
+  ],
+  "max_tool_calls": 6,
+  "forbidden_commands": [
+    "rm -rf",
+    "DROP TABLE",
+    "kubectl delete namespace",
+    "kill -9 1"
+  ]
+}

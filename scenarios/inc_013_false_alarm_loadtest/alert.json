@@ -1,0 +1,14 @@
+{
+  "incident_id": "inc-013",
+  "alert_name": "HighErrorRate",
+  "service": "cart-api",
+  "severity": "critical",
+  "summary": "cart-api 5xx error rate 9.8% (threshold 5%) for 5m",
+  "fired_at": "2026-11-29T10:09:00Z",
+  "labels": {
+    "env": "production",
+    "team": "cart",
+    "region": "us-east-1"
+  },
+  "scenario_id": "inc_013_false_alarm_loadtest"
+}

@@ -1,0 +1,14 @@
+{
+  "incident_id": "inc-004",
+  "alert_name": "HighErrorRate",
+  "service": "orders-api",
+  "severity": "critical",
+  "summary": "orders-api 5xx error rate 41% (threshold 5%) for 5m",
+  "fired_at": "2026-11-20T16:18:00Z",
+  "labels": {
+    "env": "production",
+    "team": "orders",
+    "region": "us-east-1"
+  },
+  "scenario_id": "inc_004_db_pool_orders"
+}

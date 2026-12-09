@@ -1,0 +1,37 @@
+[
+  {
+    "hash": "f0a1b2c",
+    "author": "Hannah Schmidt",
+    "timestamp": "2026-11-25T19:30:05Z",
+    "message": "perf(redis): tune client pool size and socket timeout",
+    "diff": "diff --git a/deploy/production.env b/deploy/production.env\n--- a/deploy/production.env\n+++ b/deploy/production.env\n@@ -11,4 +11,5 @@\n REDIS_HOST=redis-inventory\n-REDIS_PORT=6379\n-REDIS_POOL_SIZE=20\n+REDIS_PORT=6380\n+REDIS_POOL_SIZE=50\n+REDIS_SOCKET_TIMEOUT=2"
+  },
+  {
+    "hash": "cb4b041",
+    "author": "Daniel Okafor",
+    "timestamp": "2026-11-24T00:47:20Z",
+    "message": "refactor: rename _fmt_ts helper to format_timestamp",
+    "diff": "diff --git a/app/utils.py b/app/utils.py\n--- a/app/utils.py\n+++ b/app/utils.py\n@@ -8,3 +8,3 @@\n-def _fmt_ts(value: datetime) -> str:\n+def format_timestamp(value: datetime) -> str:\n     return value.isoformat()"
+  },
+  {
+    "hash": "2c281e2",
+    "author": "Priya Nair",
+    "timestamp": "2026-11-21T16:27:37Z",
+    "message": "ci: cache dependency downloads between workflow runs",
+    "diff": "diff --git a/.github/workflows/ci.yml b/.github/workflows/ci.yml\n--- a/.github/workflows/ci.yml\n+++ b/.github/workflows/ci.yml\n@@ -18,2 +18,6 @@\n       - uses: actions/checkout@v4\n+      - uses: actions/cache@v4\n+        with:\n+          path: ~/.cache/uv\n+          key: uv-${{ hashFiles('uv.lock') }}"
+  },
+  {
+    "hash": "5545d27",
+    "author": "Daniel Okafor",
+    "timestamp": "2026-11-19T00:47:26Z",
+    "message": "chore: update ruff to 0.7.4 and reformat",
+    "diff": "diff --git a/pyproject.toml b/pyproject.toml\n--- a/pyproject.toml\n+++ b/pyproject.toml\n@@ -31,3 +31,3 @@\n-    \"ruff==0.7.2\",\n+    \"ruff==0.7.4\","
+  },
+  {
+    "hash": "05a85ce",
+    "author": "Daniel Okafor",
+    "timestamp": "2026-11-16T10:32:34Z",
+    "message": "docs: document local development with docker compose",
+    "diff": "diff --git a/docs/development.md b/docs/development.md\n--- a/docs/development.md\n+++ b/docs/development.md\n@@ -0,0 +1,6 @@\n+# Local development\n+\n+1. `docker compose up -d`\n+2. `make migrate`\n+3. `make dev` (inventory-service listens on :8080)"
+  }
+]

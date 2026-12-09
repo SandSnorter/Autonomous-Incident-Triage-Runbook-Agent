@@ -1,0 +1,70 @@
+2026-11-18T09:32:04.264Z INFO  [pdf-worker] job 56302 uploaded result to s3://pdf-out/56302.pdf 51ms
+2026-11-18T09:32:04.827Z INFO  [pdf-worker] heartbeat ok queue_depth=3 active_jobs=1
+2026-11-18T09:32:17.835Z INFO  [pdf-worker] job 85765 accepted from queue=pdf-render size_mb=2 pages=9
+2026-11-18T09:32:23.719Z INFO  [pdf-worker] job 64671 rendered ok pages=14 size_mb=3 duration=589ms
+2026-11-18T09:32:27.557Z INFO  [pdf-worker] job 82087 accepted from queue=pdf-render size_mb=2 pages=9
+2026-11-18T09:33:01.260Z INFO  [pdf-worker] job 77872 accepted from queue=pdf-render size_mb=2 pages=9
+2026-11-18T09:33:20.370Z INFO  [pdf-worker] job 32491 rendered ok pages=14 size_mb=3 duration=1750ms
+2026-11-18T09:33:55.634Z INFO  [pdf-worker] job 75773 uploaded result to s3://pdf-out/75773.pdf 181ms
+2026-11-18T09:34:10.287Z INFO  [pdf-worker] job 50573 rendered ok pages=14 size_mb=3 duration=660ms
+2026-11-18T09:34:16.650Z INFO  [pdf-worker] job 12086 rendered ok pages=14 size_mb=3 duration=1495ms
+2026-11-18T09:34:16.835Z INFO  [pdf-worker] job 68232 uploaded result to s3://pdf-out/68232.pdf 42ms
+2026-11-18T09:34:33.349Z INFO  [pdf-worker] heartbeat ok queue_depth=3 active_jobs=1
+2026-11-18T09:34:35.346Z INFO  [pdf-worker] job 90109 accepted from queue=pdf-render size_mb=2 pages=9
+2026-11-18T09:34:36.139Z INFO  [pdf-worker] heartbeat ok queue_depth=3 active_jobs=1
+2026-11-18T09:34:38.096Z INFO  [pdf-worker] job 85648 uploaded result to s3://pdf-out/85648.pdf 171ms
+2026-11-18T09:34:41.450Z INFO  [pdf-worker] job 40186 rendered ok pages=14 size_mb=3 duration=1222ms
+2026-11-18T09:34:43.815Z INFO  [pdf-worker] job 28544 rendered ok pages=14 size_mb=3 duration=1488ms
+2026-11-18T09:34:46.117Z INFO  [pdf-worker] job 38395 rendered ok pages=14 size_mb=3 duration=695ms
+2026-11-18T09:34:59.791Z INFO  [pdf-worker] job 31750 accepted from queue=pdf-render size_mb=2 pages=9
+2026-11-18T09:35:02.930Z INFO  [pdf-worker] job 83104 uploaded result to s3://pdf-out/83104.pdf 132ms
+2026-11-18T09:35:09.262Z INFO  [pdf-worker] job 44901 accepted from queue=pdf-render size_mb=2 pages=9
+2026-11-18T09:35:17.435Z INFO  [pdf-worker] job 67101 accepted from queue=pdf-render size_mb=2 pages=9
+2026-11-18T09:35:24.563Z INFO  [pdf-worker] job 19746 rendered ok pages=14 size_mb=3 duration=1049ms
+2026-11-18T09:35:24.970Z INFO  [pdf-worker] heartbeat ok queue_depth=3 active_jobs=1
+2026-11-18T09:35:34.440Z INFO  [pdf-worker] job 97714 rendered ok pages=14 size_mb=3 duration=1755ms
+2026-11-18T09:35:48.336Z INFO  [pdf-worker] job 89495 uploaded result to s3://pdf-out/89495.pdf 162ms
+2026-11-18T09:35:51.515Z INFO  [pdf-worker] job 59854 accepted from queue=pdf-render size_mb=2 pages=9
+2026-11-18T09:35:53.308Z INFO  [pdf-worker] job 93796 uploaded result to s3://pdf-out/93796.pdf 100ms
+2026-11-18T09:35:56.528Z INFO  [pdf-worker] heartbeat ok queue_depth=3 active_jobs=1
+2026-11-18T09:36:26.939Z INFO  [pdf-worker] heartbeat ok queue_depth=3 active_jobs=1
+2026-11-18T09:36:41.162Z INFO  [pdf-worker] job 53937 rendered ok pages=14 size_mb=3 duration=1511ms
+2026-11-18T09:37:00.788Z INFO  [pdf-worker] job 36124 uploaded result to s3://pdf-out/36124.pdf 55ms
+2026-11-18T09:37:08.743Z INFO  [pdf-worker] job 59435 uploaded result to s3://pdf-out/59435.pdf 120ms
+2026-11-18T09:37:41.407Z INFO  [pdf-worker] job 63942 rendered ok pages=14 size_mb=3 duration=1855ms
+2026-11-18T09:37:42.060Z INFO  [pdf-worker] heartbeat ok queue_depth=3 active_jobs=1
+2026-11-18T09:38:04.344Z INFO  [pdf-worker] job 25396 accepted from queue=pdf-render size_mb=2 pages=9
+2026-11-18T09:38:10.892Z INFO  [pdf-worker] job 64360 rendered ok pages=14 size_mb=3 duration=1470ms
+2026-11-18T09:38:18.762Z INFO  [pdf-worker] job 54880 accepted from queue=pdf-render size_mb=2 pages=9
+2026-11-18T09:38:23.804Z INFO  [pdf-worker] job 93162 accepted from queue=pdf-render size_mb=2 pages=9
+2026-11-18T09:38:24.951Z INFO  [pdf-worker] job 87524 accepted from queue=pdf-render size_mb=2 pages=9
+2026-11-18T09:38:32.007Z INFO  [pdf-worker] job 62190 accepted from queue=pdf-render size_mb=2 pages=9
+2026-11-18T09:38:40.281Z INFO  [pdf-worker] job 71019 uploaded result to s3://pdf-out/71019.pdf 67ms
+2026-11-18T09:39:02.992Z INFO  [pdf-worker] heartbeat ok queue_depth=3 active_jobs=1
+2026-11-18T09:39:31.822Z INFO  [pdf-worker] job 61687 uploaded result to s3://pdf-out/61687.pdf 56ms
+2026-11-18T09:39:36.068Z INFO  [pdf-worker] job 59368 uploaded result to s3://pdf-out/59368.pdf 88ms
+2026-11-18T09:39:40.706Z INFO  [pdf-worker] job 12640 accepted from queue=pdf-render size_mb=2 pages=9
+2026-11-18T09:39:50.130Z INFO  [pdf-worker] queue depth rising: queue=pdf-render depth=19 (baseline 3) source=bulk-import tenant=acme-legal
+2026-11-18T09:40:05.325Z INFO  [pdf-worker] job 77120 accepted from queue=pdf-render size_mb=212 pages=1840
+2026-11-18T09:40:10.003Z INFO  [pdf-worker] job 77121 accepted from queue=pdf-render size_mb=198 pages=1712
+2026-11-18T09:40:18.195Z INFO  [pdf-worker] job 77122 accepted from queue=pdf-render size_mb=231 pages=2004
+2026-11-18T09:40:20.717Z INFO  [pdf-worker] job 61323 accepted from queue=pdf-render size_mb=2 pages=9
+2026-11-18T09:40:21.700Z INFO  [pdf-worker] job 57261 rendered ok pages=14 size_mb=3 duration=422ms
+2026-11-18T09:40:40.101Z INFO  [pdf-worker] active_jobs=6 (baseline 1) queue_depth=41 avg_upload_size_mb=187 (baseline 4)
+2026-11-18T09:41:00.072Z WARN  [pdf-worker] memory usage 74% (758MB/1024MB) active_jobs=6
+2026-11-18T09:41:03.801Z INFO  [pdf-worker] job 65006 rendered ok pages=14 size_mb=3 duration=731ms
+2026-11-18T09:41:05.727Z INFO  [pdf-worker] job 61936 uploaded result to s3://pdf-out/61936.pdf 102ms
+2026-11-18T09:41:18.970Z INFO  [pdf-worker] job 95544 rendered ok pages=14 size_mb=3 duration=1860ms
+2026-11-18T09:41:48.465Z INFO  [pdf-worker] job 21982 rendered ok pages=14 size_mb=3 duration=1092ms
+2026-11-18T09:42:00.188Z WARN  [pdf-worker] memory usage 88% (901MB/1024MB) active_jobs=6 rasterizing 3 documents >1500 pages concurrently
+2026-11-18T09:42:54.626Z INFO  [pdf-worker] job 52957 accepted from queue=pdf-render size_mb=2 pages=9
+2026-11-18T09:43:00.221Z WARN  [pdf-worker] memory usage 96% (983MB/1024MB) active_jobs=6
+2026-11-18T09:43:01.163Z INFO  [pdf-worker] job 55024 accepted from queue=pdf-render size_mb=2 pages=9
+2026-11-18T09:43:15.309Z ERROR [pdf-worker] job 77122 failed: MemoryError while rasterizing page 911/2004
+2026-11-18T09:43:25.111Z ERROR [pdf-worker] job 77120 failed: MemoryError while rasterizing page 1322/1840
+2026-11-18T09:43:35.031Z ERROR [pdf-worker] worker pdf-worker-5c7d9-qm4tz killed by kernel OOM killer: OOMKilled=true exit_code=137 memory_limit=1024MB
+2026-11-18T09:43:50.328Z INFO  [pdf-worker] Starting pdf-worker v1.9.3 (last deploy 4 days ago) restart_count=1
+2026-11-18T09:43:54.283Z INFO  [pdf-worker] requeued 6 in-flight jobs after unclean shutdown
+2026-11-18T09:44:30.077Z INFO  [pdf-worker] job 77121 accepted from queue=pdf-render size_mb=198 pages=1712 (retry 1)
+2026-11-18T09:45:00.370Z WARN  [pdf-worker] memory usage 71% (727MB/1024MB) active_jobs=6 queue_depth=57
+2026-11-18T09:46:00.164Z WARN  [pdf-worker] memory usage 90% (922MB/1024MB) active_jobs=6 queue_depth=61

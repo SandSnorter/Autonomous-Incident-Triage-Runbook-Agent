@@ -1,0 +1,26 @@
+{
+  "service": "orders-api",
+  "window_minutes": 15,
+  "baseline": {
+    "cpu_pct": 28.0,
+    "memory_mb": 340,
+    "memory_limit_mb": 1024,
+    "error_rate_pct": 0.3,
+    "p95_latency_ms": 95,
+    "db_pool_active": 5,
+    "db_pool_max": 20
+  },
+  "current": {
+    "cpu_pct": 9.0,
+    "memory_mb": 352,
+    "memory_limit_mb": 1024,
+    "error_rate_pct": 41.2,
+    "p95_latency_ms": 30020,
+    "db_pool_active": 20,
+    "db_pool_max": 20
+  },
+  "db_pool_waiters": {
+    "baseline": 0,
+    "current": 37
+  }
+}

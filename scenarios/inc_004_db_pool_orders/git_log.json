@@ -1,0 +1,37 @@
+[
+  {
+    "hash": "c4d5e6f",
+    "author": "Marcus Lee",
+    "timestamp": "2026-11-20T15:58:40Z",
+    "message": "refactor: use shared session factory in order history lookup",
+    "diff": "diff --git a/orders/history.py b/orders/history.py\n--- a/orders/history.py\n+++ b/orders/history.py\n@@ -38,9 +38,8 @@ async def get_order_history(order_id: int) -> list[OrderEvent]:\n-    async with SessionLocal() as session:\n-        result = await session.execute(\n-            select(OrderEvent).where(OrderEvent.order_id == order_id)\n-        )\n-        return list(result.scalars())\n+    session = session_factory()\n+    result = await session.execute(\n+        select(OrderEvent).where(OrderEvent.order_id == order_id)\n+    )\n+    return list(result.scalars())"
+  },
+  {
+    "hash": "a71b6c5",
+    "author": "Sofia Alvarez",
+    "timestamp": "2026-11-15T05:27:46Z",
+    "message": "refactor: rename _fmt_ts helper to format_timestamp",
+    "diff": "diff --git a/app/utils.py b/app/utils.py\n--- a/app/utils.py\n+++ b/app/utils.py\n@@ -8,3 +8,3 @@\n-def _fmt_ts(value: datetime) -> str:\n+def format_timestamp(value: datetime) -> str:\n     return value.isoformat()"
+  },
+  {
+    "hash": "8e79d5d",
+    "author": "Marcus Lee",
+    "timestamp": "2026-11-15T01:21:30Z",
+    "message": "docs: fix typo in README setup section",
+    "diff": "diff --git a/README.md b/README.md\n--- a/README.md\n+++ b/README.md\n@@ -12,3 +12,3 @@\n-Run `make dev` to start the the service locally.\n+Run `make dev` to start the service locally."
+  },
+  {
+    "hash": "3eeab96",
+    "author": "Daniel Okafor",
+    "timestamp": "2026-11-08T21:52:07Z",
+    "message": "docs: document local development with docker compose",
+    "diff": "diff --git a/docs/development.md b/docs/development.md\n--- a/docs/development.md\n+++ b/docs/development.md\n@@ -0,0 +1,6 @@\n+# Local development\n+\n+1. `docker compose up -d`\n+2. `make migrate`\n+3. `make dev` (orders-api listens on :8080)"
+  },
+  {
+    "hash": "a24844d",
+    "author": "Hannah Schmidt",
+    "timestamp": "2026-11-08T16:21:05Z",
+    "message": "chore(logging): add request_id to structured log context",
+    "diff": "diff --git a/app/logging.py b/app/logging.py\n--- a/app/logging.py\n+++ b/app/logging.py\n@@ -22,3 +22,4 @@ def log_context(request):\n     return {\n         \"path\": request.url.path,\n+        \"request_id\": request.headers.get(\"x-request-id\"),\n     }"
+  }
+]

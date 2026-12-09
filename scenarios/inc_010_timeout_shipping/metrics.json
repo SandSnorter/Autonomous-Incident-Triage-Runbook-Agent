@@ -1,0 +1,45 @@
+{
+  "service": "shipping-service",
+  "window_minutes": 15,
+  "baseline": {
+    "cpu_pct": 22.0,
+    "memory_mb": 280,
+    "memory_limit_mb": 512,
+    "error_rate_pct": 0.3,
+    "p95_latency_ms": 240,
+    "db_pool_active": 4,
+    "db_pool_max": 20
+  },
+  "current": {
+    "cpu_pct": 19.0,
+    "memory_mb": 284,
+    "memory_limit_mb": 512,
+    "error_rate_pct": 44.0,
+    "p95_latency_ms": 5008,
+    "db_pool_active": 4,
+    "db_pool_max": 20
+  },
+  "upstream": {
+    "fedex_rate_api": {
+      "p95_latency_ms": {
+        "baseline": 180,
+        "current": 12000
+      },
+      "client_timeout_ms": 5000,
+      "timeout_rate_pct": {
+        "baseline": 0.1,
+        "current": 97.0
+      }
+    },
+    "ups_tracking_api": {
+      "p95_latency_ms": {
+        "baseline": 140,
+        "current": 143
+      },
+      "timeout_rate_pct": {
+        "baseline": 0.0,
+        "current": 0.0
+      }
+    }
+  }
+}

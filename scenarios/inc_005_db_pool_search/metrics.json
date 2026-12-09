@@ -1,0 +1,33 @@
+{
+  "service": "search-api",
+  "window_minutes": 15,
+  "baseline": {
+    "cpu_pct": 31.0,
+    "memory_mb": 420,
+    "memory_limit_mb": 1024,
+    "error_rate_pct": 0.2,
+    "p95_latency_ms": 140,
+    "db_pool_active": 4,
+    "db_pool_max": 20
+  },
+  "current": {
+    "cpu_pct": 38.0,
+    "memory_mb": 431,
+    "memory_limit_mb": 1024,
+    "error_rate_pct": 23.5,
+    "p95_latency_ms": 9840,
+    "db_pool_active": 20,
+    "db_pool_max": 20
+  },
+  "database": {
+    "slow_queries_per_min": {
+      "baseline": 0,
+      "current": 46
+    },
+    "db_cpu_pct": {
+      "baseline": 24,
+      "current": 97
+    },
+    "orders_table_rows": 18400000
+  }
+}

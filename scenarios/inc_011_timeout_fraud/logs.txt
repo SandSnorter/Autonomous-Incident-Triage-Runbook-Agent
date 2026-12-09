@@ -1,0 +1,73 @@
+2026-11-27T12:05:01.307Z INFO  [fraud-check-service] riskshield score ok upstream_latency_ms=261
+2026-11-27T12:05:01.366Z INFO  [fraud-check-service] POST /api/v1/fraud/score 200 261ms request_id=05d24abe decision=approve upstream=riskshield
+2026-11-27T12:05:19.971Z INFO  [fraud-check-service] riskshield score ok upstream_latency_ms=343
+2026-11-27T12:05:22.918Z INFO  [fraud-check-service] GET /healthz 200 2ms
+2026-11-27T12:05:24.077Z INFO  [fraud-check-service] POST /api/v1/fraud/score 200 276ms request_id=2229a44b decision=approve upstream=riskshield
+2026-11-27T12:05:29.536Z INFO  [fraud-check-service] riskshield score ok upstream_latency_ms=312
+2026-11-27T12:05:59.747Z INFO  [fraud-check-service] riskshield score ok upstream_latency_ms=260
+2026-11-27T12:06:05.077Z INFO  [fraud-check-service] riskshield score ok upstream_latency_ms=215
+2026-11-27T12:06:22.181Z INFO  [fraud-check-service] POST /api/v1/fraud/score 200 351ms request_id=c3ff0085 decision=approve upstream=riskshield
+2026-11-27T12:06:25.911Z INFO  [fraud-check-service] POST /api/v1/fraud/score 200 260ms request_id=8def082e decision=approve upstream=riskshield
+2026-11-27T12:06:29.925Z INFO  [fraud-check-service] POST /api/v1/fraud/score 200 404ms request_id=b59c9385 decision=approve upstream=riskshield
+2026-11-27T12:06:30.449Z INFO  [fraud-check-service] riskshield score ok upstream_latency_ms=303
+2026-11-27T12:06:58.675Z INFO  [fraud-check-service] riskshield score ok upstream_latency_ms=209
+2026-11-27T12:06:59.642Z INFO  [fraud-check-service] GET /healthz 200 1ms
+2026-11-27T12:07:00.483Z INFO  [fraud-check-service] riskshield score ok upstream_latency_ms=255
+2026-11-27T12:07:03.095Z INFO  [fraud-check-service] POST /api/v1/fraud/score 200 284ms request_id=467cabc1 decision=approve upstream=riskshield
+2026-11-27T12:07:05.400Z INFO  [fraud-check-service] riskshield score ok upstream_latency_ms=216
+2026-11-27T12:07:25.892Z INFO  [fraud-check-service] riskshield score ok upstream_latency_ms=223
+2026-11-27T12:08:13.079Z INFO  [fraud-check-service] riskshield score ok upstream_latency_ms=383
+2026-11-27T12:08:18.268Z INFO  [fraud-check-service] riskshield score ok upstream_latency_ms=184
+2026-11-27T12:08:19.667Z INFO  [fraud-check-service] riskshield score ok upstream_latency_ms=230
+2026-11-27T12:08:29.331Z INFO  [fraud-check-service] GET /healthz 200 3ms
+2026-11-27T12:08:30.204Z INFO  [fraud-check-service] POST /api/v1/fraud/score 200 359ms request_id=ee062992 decision=approve upstream=riskshield
+2026-11-27T12:08:46.987Z INFO  [fraud-check-service] POST /api/v1/fraud/score 200 228ms request_id=c2ac766e decision=approve upstream=riskshield
+2026-11-27T12:09:12.206Z INFO  [fraud-check-service] GET /healthz 200 2ms
+2026-11-27T12:09:14.989Z INFO  [fraud-check-service] GET /healthz 200 2ms
+2026-11-27T12:09:48.660Z INFO  [fraud-check-service] GET /healthz 200 3ms
+2026-11-27T12:10:07.291Z INFO  [fraud-check-service] riskshield score ok upstream_latency_ms=273
+2026-11-27T12:10:10.304Z ERROR [fraud-check-service] riskshield score failed: POST https://api.riskshield.example/v2/score returned 504 Gateway Timeout after 8009ms request_id=ed9e397d
+2026-11-27T12:10:12.622Z ERROR [fraud-check-service] POST /api/v1/fraud/score 502 8018ms request_id=d1b82a13 error=upstream_504 fallback=manual_review
+2026-11-27T12:10:26.727Z ERROR [fraud-check-service] riskshield score failed: POST https://api.riskshield.example/v2/score returned 504 Gateway Timeout after 8036ms request_id=d6eb10a0
+2026-11-27T12:10:40.184Z WARN  [fraud-check-service] riskshield upstream 504 rate 38% over last 60s (baseline 0.1%)
+2026-11-27T12:10:44.424Z INFO  [fraud-check-service] GET /healthz 200 1ms
+2026-11-27T12:10:56.114Z INFO  [fraud-check-service] GET /healthz 200 2ms
+2026-11-27T12:11:00.146Z ERROR [fraud-check-service] riskshield score failed: POST https://api.riskshield.example/v2/score returned 504 Gateway Timeout after 8018ms request_id=3957dec7
+2026-11-27T12:11:00.604Z INFO  [fraud-check-service] GET /healthz 200 3ms
+2026-11-27T12:11:12.693Z INFO  [fraud-check-service] riskshield score ok upstream_latency_ms=240
+2026-11-27T12:11:17.052Z INFO  [fraud-check-service] riskshield score ok upstream_latency_ms=258
+2026-11-27T12:11:19.679Z INFO  [fraud-check-service] riskshield score ok upstream_latency_ms=312
+2026-11-27T12:11:38.781Z INFO  [fraud-check-service] riskshield score ok upstream_latency_ms=215
+2026-11-27T12:12:12.305Z ERROR [fraud-check-service] POST /api/v1/fraud/score 502 8038ms request_id=e01ebb48 error=upstream_504 fallback=manual_review
+2026-11-27T12:12:17.233Z INFO  [fraud-check-service] riskshield score ok upstream_latency_ms=334
+2026-11-27T12:12:35.406Z INFO  [fraud-check-service] POST /api/v1/fraud/score 200 251ms request_id=60a595aa decision=approve upstream=riskshield
+2026-11-27T12:12:53.093Z INFO  [fraud-check-service] GET /healthz 200 1ms
+2026-11-27T12:13:20.241Z WARN  [fraud-check-service] riskshield upstream 504 rate 41% over last 60s; 97 orders routed to manual review queue
+2026-11-27T12:13:40.160Z INFO  [fraud-check-service] riskshield status page: 'Investigating - elevated error rates on the scoring API (us-east)' posted 12:08Z
+2026-11-27T12:13:41.815Z INFO  [fraud-check-service] POST /api/v1/fraud/score 200 344ms request_id=856b4ae9 decision=approve upstream=riskshield
+2026-11-27T12:13:43.895Z INFO  [fraud-check-service] POST /api/v1/fraud/score 200 371ms request_id=6a2940a3 decision=approve upstream=riskshield
+2026-11-27T12:13:56.459Z ERROR [fraud-check-service] POST /api/v1/fraud/score 502 8004ms request_id=942e497b error=upstream_504 fallback=manual_review
+2026-11-27T12:14:18.126Z ERROR [fraud-check-service] riskshield score failed: POST https://api.riskshield.example/v2/score returned 504 Gateway Timeout after 8031ms request_id=1ab1ebc6
+2026-11-27T12:14:35.164Z INFO  [fraud-check-service] GET /healthz 200 2ms
+2026-11-27T12:14:49.157Z ERROR [fraud-check-service] POST /api/v1/fraud/score 502 8023ms request_id=72c9e927 error=upstream_504 fallback=manual_review
+2026-11-27T12:14:49.533Z ERROR [fraud-check-service] riskshield score failed: POST https://api.riskshield.example/v2/score returned 504 Gateway Timeout after 8022ms request_id=c5d3f189
+2026-11-27T12:15:08.279Z INFO  [fraud-check-service] GET /healthz 200 1ms
+2026-11-27T12:15:11.547Z INFO  [fraud-check-service] POST /api/v1/fraud/score 200 418ms request_id=7e8e2089 decision=approve upstream=riskshield
+2026-11-27T12:15:19.685Z ERROR [fraud-check-service] POST /api/v1/fraud/score 502 8001ms request_id=fb840b81 error=upstream_504 fallback=manual_review
+2026-11-27T12:15:35.085Z INFO  [fraud-check-service] riskshield score ok upstream_latency_ms=251
+2026-11-27T12:15:40.441Z ERROR [fraud-check-service] POST /api/v1/fraud/score 502 8027ms request_id=78b82cfe error=upstream_504 fallback=manual_review
+2026-11-27T12:16:07.201Z ERROR [fraud-check-service] POST /api/v1/fraud/score 502 8029ms request_id=a9c6944a error=upstream_504 fallback=manual_review
+2026-11-27T12:16:23.421Z ERROR [fraud-check-service] riskshield score failed: POST https://api.riskshield.example/v2/score returned 504 Gateway Timeout after 8016ms request_id=0f42a778
+2026-11-27T12:16:40.350Z WARN  [fraud-check-service] riskshield upstream 504 rate 40% over last 60s; manual review queue depth=188
+2026-11-27T12:16:41.965Z INFO  [fraud-check-service] POST /api/v1/fraud/score 200 413ms request_id=405d4de4 decision=approve upstream=riskshield
+2026-11-27T12:16:47.602Z ERROR [fraud-check-service] POST /api/v1/fraud/score 502 8004ms request_id=a69be34d error=upstream_504 fallback=manual_review
+2026-11-27T12:16:54.763Z INFO  [fraud-check-service] POST /api/v1/fraud/score 200 260ms request_id=066ab981 decision=approve upstream=riskshield
+2026-11-27T12:17:20.239Z INFO  [fraud-check-service] riskshield score ok upstream_latency_ms=293
+2026-11-27T12:18:30.683Z INFO  [fraud-check-service] POST /api/v1/fraud/score 200 210ms request_id=803bc364 decision=approve upstream=riskshield
+2026-11-27T12:18:45.808Z ERROR [fraud-check-service] POST /api/v1/fraud/score 502 8030ms request_id=081cc62e error=upstream_504 fallback=manual_review
+2026-11-27T12:18:53.772Z ERROR [fraud-check-service] riskshield score failed: POST https://api.riskshield.example/v2/score returned 504 Gateway Timeout after 8030ms request_id=e6540eeb
+2026-11-27T12:19:18.787Z INFO  [fraud-check-service] GET /healthz 200 2ms
+2026-11-27T12:19:28.602Z INFO  [fraud-check-service] POST /api/v1/fraud/score 200 342ms request_id=af6eea3f decision=approve upstream=riskshield
+2026-11-27T12:19:32.021Z INFO  [fraud-check-service] GET /healthz 200 3ms
+2026-11-27T12:19:42.965Z INFO  [fraud-check-service] POST /api/v1/fraud/score 200 292ms request_id=7c74fff2 decision=approve upstream=riskshield
+2026-11-27T12:19:45.992Z ERROR [fraud-check-service] riskshield score failed: POST https://api.riskshield.example/v2/score returned 504 Gateway Timeout after 8036ms request_id=f23d12cd

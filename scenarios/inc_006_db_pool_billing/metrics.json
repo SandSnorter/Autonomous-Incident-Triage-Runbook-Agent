@@ -1,0 +1,36 @@
+{
+  "service": "billing-api",
+  "window_minutes": 15,
+  "baseline": {
+    "cpu_pct": 26.0,
+    "memory_mb": 380,
+    "memory_limit_mb": 1024,
+    "error_rate_pct": 0.2,
+    "p95_latency_ms": 130,
+    "db_pool_active": 7,
+    "db_pool_max": 20
+  },
+  "current": {
+    "cpu_pct": 71.0,
+    "memory_mb": 402,
+    "memory_limit_mb": 1024,
+    "error_rate_pct": 36.8,
+    "p95_latency_ms": 30010,
+    "db_pool_active": 20,
+    "db_pool_max": 20
+  },
+  "billing_worker": {
+    "concurrent_queries": {
+      "baseline": 18,
+      "current": 39
+    },
+    "retries_per_min": {
+      "baseline": 2,
+      "current": 640
+    },
+    "retry_queue_depth": {
+      "baseline": 0,
+      "current": 412
+    }
+  }
+}

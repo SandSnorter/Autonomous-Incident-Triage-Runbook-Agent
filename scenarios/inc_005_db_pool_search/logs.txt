@@ -1,0 +1,83 @@
+2026-11-21T11:25:12.391Z INFO  [search-api] GET /api/v1/search/products?q=headphones 200 43ms request_id=eae7e89f
+2026-11-21T11:25:14.819Z INFO  [search-api] GET /api/v1/search/products?q=headphones 200 101ms request_id=4ac37168
+2026-11-21T11:25:18.747Z INFO  [search-api] GET /api/v1/search/suggest?q=lap 200 17ms request_id=eaaae5fc
+2026-11-21T11:25:29.939Z INFO  [search-api] GET /healthz 200 3ms
+2026-11-21T11:25:30.818Z INFO  [search-api] db query ok 21ms sql='SELECT id, name FROM products WHERE tsv @@ $1 LIMIT 20'
+2026-11-21T11:25:35.018Z INFO  [search-api] db query ok 11ms sql='SELECT id, name FROM products WHERE tsv @@ $1 LIMIT 20'
+2026-11-21T11:25:36.013Z INFO  [search-api] db query ok 13ms sql='SELECT id, name FROM products WHERE tsv @@ $1 LIMIT 20'
+2026-11-21T11:25:39.036Z INFO  [search-api] db query ok 16ms sql='SELECT id, name FROM products WHERE tsv @@ $1 LIMIT 20'
+2026-11-21T11:25:44.976Z INFO  [search-api] db query ok 25ms sql='SELECT id, name FROM products WHERE tsv @@ $1 LIMIT 20'
+2026-11-21T11:25:51.731Z INFO  [search-api] GET /healthz 200 1ms
+2026-11-21T11:26:01.756Z INFO  [search-api] GET /healthz 200 3ms
+2026-11-21T11:26:23.865Z INFO  [search-api] GET /api/v1/search/products?q=headphones 200 110ms request_id=863909dc
+2026-11-21T11:26:28.905Z INFO  [search-api] GET /api/v1/search/suggest?q=lap 200 23ms request_id=365fcddd
+2026-11-21T11:26:29.490Z INFO  [search-api] GET /api/v1/search/suggest?q=lap 200 26ms request_id=86583709
+2026-11-21T11:26:31.661Z INFO  [search-api] GET /api/v1/search/products?q=headphones 200 73ms request_id=aa5a3dd4
+2026-11-21T11:26:35.175Z INFO  [search-api] db query ok 22ms sql='SELECT id, name FROM products WHERE tsv @@ $1 LIMIT 20'
+2026-11-21T11:26:37.180Z INFO  [search-api] GET /api/v1/search/products?q=headphones 200 111ms request_id=c9e922e3
+2026-11-21T11:26:39.427Z INFO  [search-api] GET /api/v1/search/suggest?q=lap 200 23ms request_id=6fba8bbd
+2026-11-21T11:27:17.639Z INFO  [search-api] db query ok 5ms sql='SELECT id, name FROM products WHERE tsv @@ $1 LIMIT 20'
+2026-11-21T11:27:28.917Z INFO  [search-api] GET /api/v1/search/suggest?q=lap 200 27ms request_id=f0b27fc9
+2026-11-21T11:27:52.966Z INFO  [search-api] db query ok 14ms sql='SELECT id, name FROM products WHERE tsv @@ $1 LIMIT 20'
+2026-11-21T11:28:13.718Z INFO  [search-api] GET /api/v1/search/products?q=headphones 200 34ms request_id=d25912a6
+2026-11-21T11:28:17.407Z INFO  [search-api] GET /api/v1/search/products?q=headphones 200 62ms request_id=d7ea4b71
+2026-11-21T11:28:20.270Z INFO  [search-api] db pool stats active=4 idle=16 max=20
+2026-11-21T11:28:31.359Z INFO  [search-api] GET /api/v1/search/suggest?q=lap 200 30ms request_id=19a4b9f6
+2026-11-21T11:28:48.366Z INFO  [search-api] GET /api/v1/search/suggest?q=lap 200 24ms request_id=e7a38d3f
+2026-11-21T11:28:49.665Z INFO  [search-api] db query ok 18ms sql='SELECT id, name FROM products WHERE tsv @@ $1 LIMIT 20'
+2026-11-21T11:29:36.232Z INFO  [search-api] db query ok 23ms sql='SELECT id, name FROM products WHERE tsv @@ $1 LIMIT 20'
+2026-11-21T11:29:44.582Z INFO  [search-api] GET /api/v1/search/suggest?q=lap 200 19ms request_id=58b32f7a
+2026-11-21T11:29:47.949Z INFO  [search-api] GET /api/v1/search/products?q=headphones 200 98ms request_id=a42edf03
+2026-11-21T11:29:48.197Z INFO  [search-api] report export started client=finance-reporting: GET /api/v1/search/orders?from=2025-11-01&to=2026-11-21 (x40 parallel)
+2026-11-21T11:29:58.251Z INFO  [search-api] GET /api/v1/search/suggest?q=lap 200 28ms request_id=b726ebf3
+2026-11-21T11:30:04.601Z INFO  [search-api] GET /api/v1/search/products?q=headphones 200 52ms request_id=65f31248
+2026-11-21T11:30:20.307Z WARN  [search-api] slow query 8421ms: SELECT * FROM orders WHERE created_at BETWEEN $1 AND $2 ORDER BY created_at DESC LIMIT 50 | plan: Seq Scan on orders (rows=18400000) Filter: created_at - no index on orders.created_at
+2026-11-21T11:30:50.079Z WARN  [search-api] slow query 10634ms: SELECT * FROM orders WHERE created_at BETWEEN $1 AND $2 ORDER BY created_at DESC LIMIT 50 | plan: Seq Scan on orders (rows=18400000)
+2026-11-21T11:31:07.569Z INFO  [search-api] GET /healthz 200 2ms
+2026-11-21T11:31:40.039Z INFO  [search-api] db pool stats active=11 idle=9 max=20
+2026-11-21T11:31:41.798Z INFO  [search-api] db query ok 12ms sql='SELECT id, name FROM products WHERE tsv @@ $1 LIMIT 20'
+2026-11-21T11:32:12.375Z INFO  [search-api] GET /api/v1/search/suggest?q=lap 200 16ms request_id=b71e8772
+2026-11-21T11:32:18.718Z INFO  [search-api] GET /api/v1/search/suggest?q=lap 200 10ms request_id=f3d1d292
+2026-11-21T11:32:32.134Z INFO  [search-api] GET /healthz 200 1ms
+2026-11-21T11:32:38.299Z INFO  [search-api] GET /api/v1/search/products?q=headphones 200 106ms request_id=7570aca9
+2026-11-21T11:32:41.031Z INFO  [search-api] GET /api/v1/search/products?q=headphones 200 100ms request_id=5553fbe0
+2026-11-21T11:32:46.636Z WARN  [search-api] slow query 9155ms: SELECT * FROM orders WHERE created_at BETWEEN $1 AND $2 ORDER BY created_at DESC LIMIT 50 | plan: Seq Scan on orders (rows=18400000)
+2026-11-21T11:32:48.625Z INFO  [search-api] db query ok 21ms sql='SELECT id, name FROM products WHERE tsv @@ $1 LIMIT 20'
+2026-11-21T11:32:51.769Z INFO  [search-api] db query ok 17ms sql='SELECT id, name FROM products WHERE tsv @@ $1 LIMIT 20'
+2026-11-21T11:32:52.750Z WARN  [search-api] slow query 11864ms: SELECT * FROM orders WHERE created_at BETWEEN $1 AND $2 ORDER BY created_at DESC LIMIT 50 | plan: Seq Scan on orders (rows=18400000)
+2026-11-21T11:32:57.145Z INFO  [search-api] GET /api/v1/search/products?q=headphones 200 99ms request_id=bd96962e
+2026-11-21T11:32:57.280Z INFO  [search-api] GET /api/v1/search/suggest?q=lap 200 28ms request_id=661b17d4
+2026-11-21T11:33:00.228Z WARN  [search-api] db pool stats active=17 idle=3 max=20 (15 connections running the orders date-range query for >5s)
+2026-11-21T11:33:18.048Z INFO  [search-api] GET /healthz 200 2ms
+2026-11-21T11:33:39.313Z INFO  [search-api] GET /api/v1/search/suggest?q=lap 200 21ms request_id=a49fa20c
+2026-11-21T11:33:40.194Z WARN  [search-api] slow query 10973ms: SELECT * FROM orders WHERE created_at BETWEEN $1 AND $2 ORDER BY created_at DESC LIMIT 50 | plan: Seq Scan on orders (rows=18400000)
+2026-11-21T11:33:47.550Z INFO  [search-api] GET /api/v1/search/products?q=headphones 200 47ms request_id=5e8d31d9
+2026-11-21T11:33:56.978Z INFO  [search-api] GET /healthz 200 3ms
+2026-11-21T11:34:27.255Z WARN  [search-api] db pool stats active=20 idle=0 max=20 - pool saturated
+2026-11-21T11:34:37.715Z WARN  [search-api] slow query 11216ms: SELECT * FROM orders WHERE created_at BETWEEN $1 AND $2 ORDER BY created_at DESC LIMIT 50 | plan: Seq Scan on orders (rows=18400000)
+2026-11-21T11:34:38.617Z ERROR [search-api] GET /api/v1/search/orders?from=2025-11-01&to=2026-11-21 504 30008ms request_id=63016ff6 error=QueuePoolTimeout
+2026-11-21T11:34:58.067Z WARN  [search-api] slow query 10619ms: SELECT * FROM orders WHERE created_at BETWEEN $1 AND $2 ORDER BY created_at DESC LIMIT 50 | plan: Seq Scan on orders (rows=18400000)
+2026-11-21T11:35:04.041Z INFO  [search-api] GET /api/v1/search/suggest?q=lap 200 29ms request_id=4b174415
+2026-11-21T11:35:23.487Z WARN  [search-api] slow query 8746ms: SELECT * FROM orders WHERE created_at BETWEEN $1 AND $2 ORDER BY created_at DESC LIMIT 50 | plan: Seq Scan on orders (rows=18400000)
+2026-11-21T11:35:31.701Z ERROR [search-api] sqlalchemy.exc.TimeoutError: QueuePool limit of size 20 overflow 0 reached, connection timed out, timeout 30.00 request_id=c4f37129
+2026-11-21T11:36:09.363Z ERROR [search-api] sqlalchemy.exc.TimeoutError: QueuePool limit of size 20 overflow 0 reached, connection timed out, timeout 30.00 request_id=d8d587f7
+2026-11-21T11:36:21.389Z INFO  [search-api] GET /api/v1/search/suggest?q=lap 200 10ms request_id=0bf036b7
+2026-11-21T11:36:28.929Z ERROR [search-api] GET /api/v1/search/products?q=headphones 500 30021ms request_id=b534d703 error=QueuePoolTimeout
+2026-11-21T11:36:40.314Z WARN  [search-api] pg_stat_activity: 20 active connections from search-api, 19 executing 'SELECT * FROM orders WHERE created_at BETWEEN ...' for >5s
+2026-11-21T11:36:51.602Z INFO  [search-api] GET /api/v1/search/suggest?q=lap 200 11ms request_id=e0e0b5a0
+2026-11-21T11:37:08.004Z INFO  [search-api] GET /healthz 200 1ms
+2026-11-21T11:37:18.657Z ERROR [search-api] GET /api/v1/search/orders?from=2025-11-01&to=2026-11-21 504 30006ms request_id=3d7eb137 error=QueuePoolTimeout
+2026-11-21T11:37:19.632Z ERROR [search-api] GET /api/v1/search/products?q=headphones 500 30007ms request_id=1f751c9e error=QueuePoolTimeout
+2026-11-21T11:37:31.172Z INFO  [search-api] GET /api/v1/search/suggest?q=lap 200 28ms request_id=f8ae5b6d
+2026-11-21T11:37:32.967Z INFO  [search-api] GET /healthz 200 2ms
+2026-11-21T11:37:34.800Z ERROR [search-api] GET /api/v1/search/orders?from=2025-11-01&to=2026-11-21 504 30012ms request_id=ec833375 error=QueuePoolTimeout
+2026-11-21T11:37:37.803Z ERROR [search-api] GET /api/v1/search/orders?from=2025-11-01&to=2026-11-21 504 30006ms request_id=685c00b6 error=QueuePoolTimeout
+2026-11-21T11:37:56.664Z ERROR [search-api] sqlalchemy.exc.TimeoutError: QueuePool limit of size 20 overflow 0 reached, connection timed out, timeout 30.00 request_id=3fce7f42
+2026-11-21T11:38:05.407Z ERROR [search-api] sqlalchemy.exc.TimeoutError: QueuePool limit of size 20 overflow 0 reached, connection timed out, timeout 30.00 request_id=63639328
+2026-11-21T11:38:18.954Z ERROR [search-api] sqlalchemy.exc.TimeoutError: QueuePool limit of size 20 overflow 0 reached, connection timed out, timeout 30.00 request_id=45eae1da
+2026-11-21T11:38:30.158Z INFO  [search-api] pg_indexes(orders): orders_pkey(id), idx_orders_customer_id(customer_id) - no index covers created_at
+2026-11-21T11:38:43.997Z ERROR [search-api] GET /api/v1/search/orders?from=2025-11-01&to=2026-11-21 504 30013ms request_id=98965b46 error=QueuePoolTimeout
+2026-11-21T11:38:46.003Z INFO  [search-api] GET /healthz 200 2ms
+2026-11-21T11:38:53.390Z INFO  [search-api] GET /api/v1/search/suggest?q=lap 200 21ms request_id=0474c8c6
+2026-11-21T11:39:13.695Z INFO  [search-api] GET /api/v1/search/suggest?q=lap 200 11ms request_id=f61a3524
+2026-11-21T11:39:18.283Z ERROR [search-api] sqlalchemy.exc.TimeoutError: QueuePool limit of size 20 overflow 0 reached, connection timed out, timeout 30.00 request_id=044ea78d

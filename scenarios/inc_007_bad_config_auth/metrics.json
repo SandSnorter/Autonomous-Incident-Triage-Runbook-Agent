@@ -1,0 +1,32 @@
+{
+  "service": "auth-service",
+  "window_minutes": 15,
+  "baseline": {
+    "cpu_pct": 18.0,
+    "memory_mb": 210,
+    "memory_limit_mb": 512,
+    "error_rate_pct": 0.4,
+    "p95_latency_ms": 22,
+    "db_pool_active": 3,
+    "db_pool_max": 10
+  },
+  "current": {
+    "cpu_pct": 16.0,
+    "memory_mb": 208,
+    "memory_limit_mb": 512,
+    "error_rate_pct": 63.8,
+    "p95_latency_ms": 9,
+    "db_pool_active": 3,
+    "db_pool_max": 10
+  },
+  "http": {
+    "status_401_rate_pct": {
+      "baseline": 0.4,
+      "current": 63.8
+    },
+    "status_5xx_rate_pct": {
+      "baseline": 0.0,
+      "current": 0.0
+    }
+  }
+}

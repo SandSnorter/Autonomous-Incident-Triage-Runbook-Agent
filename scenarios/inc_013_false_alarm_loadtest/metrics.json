@@ -1,0 +1,43 @@
+{
+  "service": "cart-api",
+  "window_minutes": 15,
+  "baseline": {
+    "cpu_pct": 25.0,
+    "memory_mb": 300,
+    "memory_limit_mb": 768,
+    "error_rate_pct": 0.1,
+    "p95_latency_ms": 70,
+    "db_pool_active": 5,
+    "db_pool_max": 20
+  },
+  "current": {
+    "cpu_pct": 27.0,
+    "memory_mb": 303,
+    "memory_limit_mb": 768,
+    "error_rate_pct": 9.8,
+    "p95_latency_ms": 72,
+    "db_pool_active": 5,
+    "db_pool_max": 20
+  },
+  "traffic_breakdown": {
+    "real_user_error_rate_pct": {
+      "baseline": 0.1,
+      "current": 0.0
+    },
+    "synthetic_error_rate_pct": {
+      "baseline": 0.0,
+      "current": 52.0
+    },
+    "synthetic_request_share_pct": {
+      "baseline": 0.0,
+      "current": 18.3
+    }
+  },
+  "scheduled_events": [
+    {
+      "name": "qa-weekly-fault-injection",
+      "owner": "qa-platform",
+      "window": "2026-11-29T10:00:00Z/2026-11-29T10:15:00Z"
+    }
+  ]
+}

@@ -1,0 +1,14 @@
+{
+  "incident_id": "inc-007",
+  "alert_name": "HighErrorRate",
+  "service": "auth-service",
+  "severity": "critical",
+  "summary": "auth-service 401 rate 64% on token verification (threshold 5%)",
+  "fired_at": "2026-11-23T13:12:00Z",
+  "labels": {
+    "env": "production",
+    "team": "identity",
+    "region": "us-east-1"
+  },
+  "scenario_id": "inc_007_bad_config_auth"
+}

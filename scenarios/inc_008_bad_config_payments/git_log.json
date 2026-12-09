@@ -1,0 +1,37 @@
+[
+  {
+    "hash": "b8c9d0e",
+    "author": "Daniel Okafor",
+    "timestamp": "2026-11-24T09:51:20Z",
+    "message": "chore(deploy): consolidate secret references in production manifest",
+    "diff": "diff --git a/deploy/production/values.yaml b/deploy/production/values.yaml\n--- a/deploy/production/values.yaml\n+++ b/deploy/production/values.yaml\n@@ -21,7 +21,7 @@ env:\n   STRIPE_API_KEY:\n     secretRef: secrets/prod/stripe_api_key\n   STRIPE_WEBHOOK_SECRET:\n-    secretRef: secrets/prod/stripe_webhook_secret\n+    secretRef: secrets/staging/stripe_webhook_secret"
+  },
+  {
+    "hash": "a8dff87",
+    "author": "Sofia Alvarez",
+    "timestamp": "2026-11-22T02:05:39Z",
+    "message": "docs: document local development with docker compose",
+    "diff": "diff --git a/docs/development.md b/docs/development.md\n--- a/docs/development.md\n+++ b/docs/development.md\n@@ -0,0 +1,6 @@\n+# Local development\n+\n+1. `docker compose up -d`\n+2. `make migrate`\n+3. `make dev` (payments-api listens on :8080)"
+  },
+  {
+    "hash": "5959368",
+    "author": "Daniel Okafor",
+    "timestamp": "2026-11-17T05:50:46Z",
+    "message": "docs: fix typo in README setup section",
+    "diff": "diff --git a/README.md b/README.md\n--- a/README.md\n+++ b/README.md\n@@ -12,3 +12,3 @@\n-Run `make dev` to start the the service locally.\n+Run `make dev` to start the service locally."
+  },
+  {
+    "hash": "f958b52",
+    "author": "Daniel Okafor",
+    "timestamp": "2026-11-14T21:01:13Z",
+    "message": "chore(logging): add request_id to structured log context",
+    "diff": "diff --git a/app/logging.py b/app/logging.py\n--- a/app/logging.py\n+++ b/app/logging.py\n@@ -22,3 +22,4 @@ def log_context(request):\n     return {\n         \"path\": request.url.path,\n+        \"request_id\": request.headers.get(\"x-request-id\"),\n     }"
+  },
+  {
+    "hash": "ef95946",
+    "author": "Marcus Lee",
+    "timestamp": "2026-11-13T12:22:57Z",
+    "message": "test: add unit tests for pagination helper",
+    "diff": "diff --git a/tests/test_pagination.py b/tests/test_pagination.py\n--- a/tests/test_pagination.py\n+++ b/tests/test_pagination.py\n@@ -0,0 +1,9 @@\n+from app.pagination import paginate\n+\n+\n+def test_paginate_returns_requested_page():\n+    assert paginate(list(range(50)), page=2, size=10) == list(range(10, 20))"
+  }
+]

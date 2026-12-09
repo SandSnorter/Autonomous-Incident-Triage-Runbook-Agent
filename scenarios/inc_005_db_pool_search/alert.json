@@ -1,0 +1,14 @@
+{
+  "incident_id": "inc-005",
+  "alert_name": "HighLatency",
+  "service": "search-api",
+  "severity": "critical",
+  "summary": "search-api p95 latency 9.8s (threshold 1s) for 5m",
+  "fired_at": "2026-11-21T11:40:00Z",
+  "labels": {
+    "env": "production",
+    "team": "search",
+    "region": "us-east-1"
+  },
+  "scenario_id": "inc_005_db_pool_search"
+}

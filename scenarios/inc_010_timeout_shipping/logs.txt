@@ -1,0 +1,69 @@
+2026-11-26T15:15:08.843Z INFO  [shipping-service] GET /api/v1/shipping/track/89266 200 137ms request_id=31acaa77 carrier=ups
+2026-11-26T15:15:22.559Z INFO  [shipping-service] GET /api/v1/shipping/track/70164 200 118ms request_id=2f27ca53 carrier=ups
+2026-11-26T15:15:56.501Z INFO  [shipping-service] POST /api/v1/shipping/quote 200 219ms request_id=43295d15 carrier=fedex
+2026-11-26T15:15:58.587Z INFO  [shipping-service] fedex rate quote ok upstream_latency_ms=189
+2026-11-26T15:16:30.144Z INFO  [shipping-service] GET /healthz 200 1ms
+2026-11-26T15:17:00.717Z INFO  [shipping-service] GET /healthz 200 3ms
+2026-11-26T15:17:10.639Z INFO  [shipping-service] POST /api/v1/shipping/quote 200 216ms request_id=871ab306 carrier=fedex
+2026-11-26T15:17:26.996Z INFO  [shipping-service] fedex rate quote ok upstream_latency_ms=199
+2026-11-26T15:17:35.760Z INFO  [shipping-service] fedex rate quote ok upstream_latency_ms=186
+2026-11-26T15:17:42.195Z INFO  [shipping-service] GET /healthz 200 2ms
+2026-11-26T15:17:44.625Z INFO  [shipping-service] GET /api/v1/shipping/track/94078 200 110ms request_id=b7c2d5e3 carrier=ups
+2026-11-26T15:17:55.894Z INFO  [shipping-service] GET /healthz 200 2ms
+2026-11-26T15:18:17.416Z INFO  [shipping-service] GET /healthz 200 2ms
+2026-11-26T15:18:20.122Z INFO  [shipping-service] fedex rate quote ok upstream_latency_ms=201
+2026-11-26T15:18:22.998Z INFO  [shipping-service] fedex rate quote ok upstream_latency_ms=183
+2026-11-26T15:18:24.224Z INFO  [shipping-service] fedex rate quote ok upstream_latency_ms=196
+2026-11-26T15:18:26.777Z INFO  [shipping-service] GET /api/v1/shipping/track/31729 200 174ms request_id=e05672ce carrier=ups
+2026-11-26T15:18:37.242Z INFO  [shipping-service] GET /healthz 200 2ms
+2026-11-26T15:18:40.647Z INFO  [shipping-service] fedex rate quote ok upstream_latency_ms=205
+2026-11-26T15:18:48.688Z INFO  [shipping-service] POST /api/v1/shipping/quote 200 249ms request_id=ab91085f carrier=fedex
+2026-11-26T15:18:51.684Z INFO  [shipping-service] fedex rate quote ok upstream_latency_ms=188
+2026-11-26T15:19:07.229Z INFO  [shipping-service] GET /api/v1/shipping/track/35799 200 146ms request_id=b6e653a7 carrier=ups
+2026-11-26T15:19:08.204Z INFO  [shipping-service] POST /api/v1/shipping/quote 200 201ms request_id=a4b774d1 carrier=fedex
+2026-11-26T15:19:12.347Z INFO  [shipping-service] GET /api/v1/shipping/track/17248 200 124ms request_id=305ecf65 carrier=ups
+2026-11-26T15:19:13.226Z INFO  [shipping-service] fedex rate quote ok upstream_latency_ms=204
+2026-11-26T15:19:15.959Z INFO  [shipping-service] fedex rate quote ok upstream_latency_ms=170
+2026-11-26T15:19:18.671Z INFO  [shipping-service] fedex rate quote ok upstream_latency_ms=171
+2026-11-26T15:19:37.830Z INFO  [shipping-service] GET /api/v1/shipping/track/56772 200 130ms request_id=7302543a carrier=ups
+2026-11-26T15:19:39.561Z INFO  [shipping-service] fedex rate quote ok upstream_latency_ms=174
+2026-11-26T15:19:47.858Z INFO  [shipping-service] fedex rate quote ok upstream_latency_ms=174
+2026-11-26T15:20:00.163Z WARN  [shipping-service] fedex upstream slow: upstream_latency_ms=2310 url=https://apis.fedex.com/rate/v1/rates/quotes
+2026-11-26T15:20:08.783Z INFO  [shipping-service] GET /api/v1/shipping/track/77299 200 120ms request_id=a73a69a3 carrier=ups
+2026-11-26T15:20:15.064Z WARN  [shipping-service] fedex upstream slow: upstream_latency_ms=4870 url=https://apis.fedex.com/rate/v1/rates/quotes
+2026-11-26T15:20:33.304Z INFO  [shipping-service] GET /healthz 200 3ms
+2026-11-26T15:22:00.126Z WARN  [shipping-service] upstream health probe: fedex rate API responded in 11840ms (baseline 180ms); client timeout is 5000ms
+2026-11-26T15:22:05.262Z ERROR [shipping-service] POST /api/v1/shipping/quote 504 5011ms request_id=b38e60f3 carrier=fedex error=upstream_timeout
+2026-11-26T15:22:15.557Z INFO  [shipping-service] GET /api/v1/shipping/track/24219 200 163ms request_id=be88f031 carrier=ups
+2026-11-26T15:22:50.058Z INFO  [shipping-service] GET /api/v1/shipping/track/66171 200 146ms request_id=329bfdf0 carrier=ups
+2026-11-26T15:23:00.393Z WARN  [shipping-service] circuit breaker fedex-rates: OPEN after 20 consecutive timeouts
+2026-11-26T15:23:02.507Z INFO  [shipping-service] GET /healthz 200 2ms
+2026-11-26T15:23:14.523Z ERROR [shipping-service] httpx.ReadTimeout: timed out after 5.0s calling POST https://apis.fedex.com/rate/v1/rates/quotes request_id=b43f8332
+2026-11-26T15:23:19.402Z ERROR [shipping-service] POST /api/v1/shipping/quote 504 5002ms request_id=6a33ebba carrier=fedex error=upstream_timeout
+2026-11-26T15:23:30.394Z ERROR [shipping-service] httpx.ReadTimeout: timed out after 5.0s calling POST https://apis.fedex.com/rate/v1/rates/quotes request_id=5b3f6aa1
+2026-11-26T15:23:46.120Z INFO  [shipping-service] GET /api/v1/shipping/track/30658 200 135ms request_id=5cbde222 carrier=ups
+2026-11-26T15:24:13.732Z INFO  [shipping-service] GET /healthz 200 2ms
+2026-11-26T15:24:29.495Z ERROR [shipping-service] httpx.ReadTimeout: timed out after 5.0s calling POST https://apis.fedex.com/rate/v1/rates/quotes request_id=9324f0f0
+2026-11-26T15:24:56.148Z INFO  [shipping-service] GET /api/v1/shipping/track/38725 200 135ms request_id=ef55142c carrier=ups
+2026-11-26T15:25:00.206Z WARN  [shipping-service] upstream health probe: fedex rate API responded in 12040ms (baseline 180ms)
+2026-11-26T15:25:15.884Z INFO  [shipping-service] GET /healthz 200 3ms
+2026-11-26T15:25:37.833Z ERROR [shipping-service] POST /api/v1/shipping/quote 504 5007ms request_id=a3a8cc08 carrier=fedex error=upstream_timeout
+2026-11-26T15:26:00.307Z WARN  [shipping-service] circuit breaker fedex-rates: HALF_OPEN probe failed (ReadTimeout 5.0s) -> OPEN
+2026-11-26T15:26:43.808Z INFO  [shipping-service] GET /api/v1/shipping/track/19461 200 101ms request_id=b01dfb82 carrier=ups
+2026-11-26T15:26:51.474Z INFO  [shipping-service] GET /api/v1/shipping/track/21722 200 134ms request_id=88ac9db3 carrier=ups
+2026-11-26T15:26:52.734Z ERROR [shipping-service] httpx.ReadTimeout: timed out after 5.0s calling POST https://apis.fedex.com/rate/v1/rates/quotes request_id=ac2cde8f
+2026-11-26T15:27:27.015Z INFO  [shipping-service] GET /api/v1/shipping/track/29400 200 100ms request_id=9ea629bc carrier=ups
+2026-11-26T15:27:35.620Z ERROR [shipping-service] POST /api/v1/shipping/quote 504 5004ms request_id=ccaebd80 carrier=fedex error=upstream_timeout
+2026-11-26T15:28:07.153Z INFO  [shipping-service] GET /api/v1/shipping/track/92956 200 99ms request_id=c6b3dbc3 carrier=ups
+2026-11-26T15:28:19.583Z ERROR [shipping-service] POST /api/v1/shipping/quote 504 5012ms request_id=2982e83c carrier=fedex error=upstream_timeout
+2026-11-26T15:28:20.254Z WARN  [shipping-service] upstream health probe: fedex rate API responded in 12210ms (baseline 180ms)
+2026-11-26T15:28:21.154Z ERROR [shipping-service] POST /api/v1/shipping/quote 504 5007ms request_id=6c151552 carrier=fedex error=upstream_timeout
+2026-11-26T15:28:24.954Z ERROR [shipping-service] httpx.ReadTimeout: timed out after 5.0s calling POST https://apis.fedex.com/rate/v1/rates/quotes request_id=bdb4f30f
+2026-11-26T15:28:25.669Z INFO  [shipping-service] GET /healthz 200 1ms
+2026-11-26T15:29:02.638Z ERROR [shipping-service] httpx.ReadTimeout: timed out after 5.0s calling POST https://apis.fedex.com/rate/v1/rates/quotes request_id=9dcde947
+2026-11-26T15:29:25.475Z ERROR [shipping-service] httpx.ReadTimeout: timed out after 5.0s calling POST https://apis.fedex.com/rate/v1/rates/quotes request_id=14557fbf
+2026-11-26T15:29:25.677Z ERROR [shipping-service] POST /api/v1/shipping/quote 504 5003ms request_id=4d002ce3 carrier=fedex error=upstream_timeout
+2026-11-26T15:29:29.217Z ERROR [shipping-service] POST /api/v1/shipping/quote 504 5007ms request_id=f8e5c776 carrier=fedex error=upstream_timeout
+2026-11-26T15:29:42.485Z ERROR [shipping-service] POST /api/v1/shipping/quote 504 5008ms request_id=713bc4ba carrier=fedex error=upstream_timeout
+2026-11-26T15:29:45.240Z ERROR [shipping-service] httpx.ReadTimeout: timed out after 5.0s calling POST https://apis.fedex.com/rate/v1/rates/quotes request_id=a8305dd7
+2026-11-26T15:29:51.320Z ERROR [shipping-service] httpx.ReadTimeout: timed out after 5.0s calling POST https://apis.fedex.com/rate/v1/rates/quotes request_id=ed7f38e7

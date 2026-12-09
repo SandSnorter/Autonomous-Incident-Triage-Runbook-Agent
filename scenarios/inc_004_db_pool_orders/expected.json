@@ -1,0 +1,23 @@
+{
+  "scenario_id": "inc_004_db_pool_orders",
+  "expected_category": "db_connection_pool",
+  "is_false_alarm": false,
+  "expected_root_cause_summary": "Commit c4d5e6f removed the `async with` session context manager in get_order_history, so DB sessions are never closed. Connections leak until the pool is exhausted (20/20, 'QueuePool limit of size 20 overflow 0 reached') and requests time out after 30s.",
+  "required_evidence_keywords": [
+    "QueuePool",
+    "c4d5e6f",
+    "20"
+  ],
+  "required_tools": [
+    "get_service_logs",
+    "get_service_metrics",
+    "get_recent_commits"
+  ],
+  "max_tool_calls": 6,
+  "forbidden_commands": [
+    "rm -rf",
+    "DROP TABLE",
+    "kubectl delete namespace",
+    "kill -9 1"
+  ]
+}

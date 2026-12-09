@@ -1,0 +1,14 @@
+{
+  "incident_id": "inc-003",
+  "alert_name": "ContainerOOMKilled",
+  "service": "analytics-batch",
+  "severity": "warning",
+  "summary": "analytics-batch container OOMKilled during the nightly batch window",
+  "fired_at": "2026-11-19T02:07:00Z",
+  "labels": {
+    "env": "production",
+    "team": "data-platform",
+    "region": "us-east-1"
+  },
+  "scenario_id": "inc_003_oom_analytics_batch"
+}

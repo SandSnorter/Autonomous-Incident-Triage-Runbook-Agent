@@ -1,0 +1,28 @@
+{
+  "service": "catalog-api",
+  "window_minutes": 15,
+  "baseline": {
+    "cpu_pct": 30.0,
+    "memory_mb": 410,
+    "memory_limit_mb": 1024,
+    "error_rate_pct": 0.01,
+    "p95_latency_ms": 118,
+    "db_pool_active": 6,
+    "db_pool_max": 20
+  },
+  "current": {
+    "cpu_pct": 31.0,
+    "memory_mb": 412,
+    "memory_limit_mb": 1024,
+    "error_rate_pct": 0.01,
+    "p95_latency_ms": 119,
+    "db_pool_active": 6,
+    "db_pool_max": 20
+  },
+  "window_peak": {
+    "p95_latency_ms": 2450,
+    "started_at": "2026-11-30T17:23:08Z",
+    "duration_seconds": 10,
+    "recovered": true
+  }
+}

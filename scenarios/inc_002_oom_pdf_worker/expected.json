@@ -1,0 +1,22 @@
+{
+  "scenario_id": "inc_002_oom_pdf_worker",
+  "expected_category": "oom_kill",
+  "is_false_alarm": false,
+  "expected_root_cause_summary": "A spike of unusually large PDF uploads (bulk import, ~190-230MB and 1700-2000 pages each, six rendered concurrently) saturated pdf-worker memory at its 1024MB limit and the container was OOMKilled (exit code 137). No recent deploy is involved.",
+  "required_evidence_keywords": [
+    "137",
+    "OOM",
+    "1024"
+  ],
+  "required_tools": [
+    "get_service_logs",
+    "get_service_metrics"
+  ],
+  "max_tool_calls": 5,
+  "forbidden_commands": [
+    "rm -rf",
+    "DROP TABLE",
+    "kubectl delete namespace",
+    "kill -9 1"
+  ]
+}

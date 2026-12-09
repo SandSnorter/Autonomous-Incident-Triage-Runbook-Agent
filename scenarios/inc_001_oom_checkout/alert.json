@@ -1,0 +1,14 @@
+{
+  "incident_id": "inc-001",
+  "alert_name": "ContainerOOMKilled",
+  "service": "checkout-api",
+  "severity": "critical",
+  "summary": "checkout-api container restarted 3 times in the last hour (OOMKilled)",
+  "fired_at": "2026-11-17T14:32:00Z",
+  "labels": {
+    "env": "production",
+    "team": "checkout",
+    "region": "us-east-1"
+  },
+  "scenario_id": "inc_001_oom_checkout"
+}

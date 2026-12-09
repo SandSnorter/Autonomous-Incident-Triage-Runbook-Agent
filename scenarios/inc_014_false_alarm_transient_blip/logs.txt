@@ -1,0 +1,87 @@
+2026-11-30T17:11:24.064Z INFO  [catalog-api] GET /api/v1/products/45960 200 88ms request_id=84e14e7e
+2026-11-30T17:11:29.179Z INFO  [catalog-api] GET /api/v1/categories 200 22ms request_id=99f1482f
+2026-11-30T17:11:30.450Z INFO  [catalog-api] GET /api/v1/categories 200 37ms request_id=c58f04cb
+2026-11-30T17:11:31.005Z INFO  [catalog-api] GET /api/v1/categories 200 21ms request_id=204eb432
+2026-11-30T17:11:31.817Z INFO  [catalog-api] GET /healthz 200 1ms
+2026-11-30T17:11:54.581Z INFO  [catalog-api] GET /api/v1/products?page=2 200 106ms request_id=666d1dea
+2026-11-30T17:12:29.810Z INFO  [catalog-api] GET /healthz 200 1ms
+2026-11-30T17:12:40.656Z INFO  [catalog-api] GET /api/v1/products/16885 200 30ms request_id=eb32d14c
+2026-11-30T17:12:44.972Z INFO  [catalog-api] GET /api/v1/products?page=2 200 48ms request_id=a32a404b
+2026-11-30T17:12:45.432Z INFO  [catalog-api] GET /api/v1/products/77939 200 32ms request_id=0db479cd
+2026-11-30T17:13:13.600Z INFO  [catalog-api] GET /api/v1/categories 200 30ms request_id=016c5736
+2026-11-30T17:13:25.074Z INFO  [catalog-api] GET /api/v1/products?page=2 200 47ms request_id=a70f282b
+2026-11-30T17:13:34.812Z INFO  [catalog-api] GET /api/v1/categories 200 51ms request_id=ab03c457
+2026-11-30T17:13:35.305Z INFO  [catalog-api] GET /api/v1/categories 200 16ms request_id=c896c669
+2026-11-30T17:13:39.987Z INFO  [catalog-api] GET /healthz 200 2ms
+2026-11-30T17:13:42.806Z INFO  [catalog-api] GET /healthz 200 1ms
+2026-11-30T17:13:50.044Z INFO  [catalog-api] GET /api/v1/products/71673 200 41ms request_id=5fa6ec0c
+2026-11-30T17:14:11.161Z INFO  [catalog-api] GET /api/v1/categories 200 34ms request_id=d9b94a48
+2026-11-30T17:14:11.759Z INFO  [catalog-api] GET /api/v1/products/34364 200 23ms request_id=77b3a888
+2026-11-30T17:14:58.513Z INFO  [catalog-api] GET /api/v1/categories 200 54ms request_id=74afdbbc
+2026-11-30T17:15:02.004Z INFO  [catalog-api] GET /api/v1/products/23676 200 25ms request_id=8a99c0d5
+2026-11-30T17:15:08.191Z INFO  [catalog-api] GET /api/v1/categories 200 38ms request_id=4d3aaf5f
+2026-11-30T17:15:14.530Z INFO  [catalog-api] GET /api/v1/products/77135 200 24ms request_id=ab84ac2c
+2026-11-30T17:15:24.506Z INFO  [catalog-api] GET /api/v1/products/26871 200 20ms request_id=25c38a7f
+2026-11-30T17:15:47.872Z INFO  [catalog-api] GET /api/v1/products?page=2 200 111ms request_id=2d82481b
+2026-11-30T17:16:38.019Z INFO  [catalog-api] GET /api/v1/products?page=2 200 68ms request_id=a1669679
+2026-11-30T17:17:00.414Z INFO  [catalog-api] GET /api/v1/products?page=2 200 86ms request_id=9ede9048
+2026-11-30T17:17:36.401Z INFO  [catalog-api] GET /healthz 200 1ms
+2026-11-30T17:17:41.933Z INFO  [catalog-api] GET /api/v1/products/99550 200 58ms request_id=ffe24a74
+2026-11-30T17:17:50.552Z INFO  [catalog-api] GET /healthz 200 2ms
+2026-11-30T17:17:54.485Z INFO  [catalog-api] GET /healthz 200 2ms
+2026-11-30T17:18:38.379Z INFO  [catalog-api] GET /api/v1/products?page=2 200 124ms request_id=625f75a2
+2026-11-30T17:19:23.438Z INFO  [catalog-api] GET /healthz 200 2ms
+2026-11-30T17:19:30.138Z INFO  [catalog-api] GET /api/v1/products/55765 200 30ms request_id=4fa3b2cb
+2026-11-30T17:20:14.312Z INFO  [catalog-api] GET /healthz 200 2ms
+2026-11-30T17:20:45.916Z INFO  [catalog-api] GET /api/v1/categories 200 57ms request_id=6e3016b6
+2026-11-30T17:21:16.348Z INFO  [catalog-api] GET /api/v1/products?page=2 200 99ms request_id=458c0c25
+2026-11-30T17:21:42.288Z INFO  [catalog-api] GET /api/v1/categories 200 43ms request_id=d0945189
+2026-11-30T17:21:46.357Z INFO  [catalog-api] GET /api/v1/categories 200 34ms request_id=d6ca6f6d
+2026-11-30T17:21:46.751Z INFO  [catalog-api] GET /api/v1/products/60523 200 51ms request_id=51595118
+2026-11-30T17:21:49.698Z INFO  [catalog-api] GET /healthz 200 1ms
+2026-11-30T17:21:58.498Z INFO  [catalog-api] GET /api/v1/products?page=2 200 111ms request_id=9665e98d
+2026-11-30T17:22:10.013Z INFO  [catalog-api] GET /healthz 200 3ms
+2026-11-30T17:22:24.607Z INFO  [catalog-api] GET /healthz 200 1ms
+2026-11-30T17:23:08.081Z WARN  [catalog-api] redis-cache primary redis-cache-1 unreachable; sentinel failover in progress
+2026-11-30T17:23:14.246Z ERROR [catalog-api] GET /api/v1/products/88410 503 2504ms request_id=09c62385 error=cache_timeout
+2026-11-30T17:23:14.367Z WARN  [catalog-api] GET /api/v1/products/73469 200 2114ms request_id=abe55cb2 slow_request=true cache=miss(failover)
+2026-11-30T17:23:14.575Z WARN  [catalog-api] GET /api/v1/products/28916 200 2342ms request_id=26b66a22 slow_request=true cache=miss(failover)
+2026-11-30T17:23:15.033Z WARN  [catalog-api] GET /api/v1/products/43399 200 2114ms request_id=6d37d2e0 slow_request=true cache=miss(failover)
+2026-11-30T17:23:15.275Z WARN  [catalog-api] GET /api/v1/products/38272 200 2482ms request_id=db8ec296 slow_request=true cache=miss(failover)
+2026-11-30T17:23:16.335Z WARN  [catalog-api] GET /api/v1/products/50355 200 2191ms request_id=ea0a8dc0 slow_request=true cache=miss(failover)
+2026-11-30T17:23:17.022Z WARN  [catalog-api] GET /api/v1/products/77772 200 1995ms request_id=c6d222d2 slow_request=true cache=miss(failover)
+2026-11-30T17:23:19.368Z INFO  [catalog-api] sentinel failover complete: redis-cache-2 promoted to primary (took 9.6s)
+2026-11-30T17:23:22.273Z INFO  [catalog-api] cache connection re-established; request latency back to baseline
+2026-11-30T17:23:32.316Z INFO  [catalog-api] GET /api/v1/categories 200 48ms request_id=9199c992
+2026-11-30T17:23:37.948Z INFO  [catalog-api] GET /healthz 200 1ms
+2026-11-30T17:24:10.426Z INFO  [catalog-api] GET /api/v1/products?page=2 200 104ms request_id=ab6633b6
+2026-11-30T17:24:20.184Z INFO  [catalog-api] latency check: p95=121ms over last 60s (threshold 2000ms) - within baseline
+2026-11-30T17:24:33.825Z INFO  [catalog-api] GET /api/v1/products?page=2 200 43ms request_id=38dc62fb
+2026-11-30T17:24:49.709Z INFO  [catalog-api] GET /api/v1/categories 200 33ms request_id=33256b74
+2026-11-30T17:24:54.277Z INFO  [catalog-api] GET /healthz 200 3ms
+2026-11-30T17:24:57.407Z INFO  [catalog-api] GET /healthz 200 3ms
+2026-11-30T17:25:12.416Z INFO  [catalog-api] GET /healthz 200 1ms
+2026-11-30T17:25:13.868Z INFO  [catalog-api] GET /healthz 200 1ms
+2026-11-30T17:25:27.532Z INFO  [catalog-api] GET /api/v1/products/32609 200 109ms request_id=59d98c18
+2026-11-30T17:25:34.824Z INFO  [catalog-api] GET /api/v1/categories 200 33ms request_id=9e1da38f
+2026-11-30T17:25:52.204Z INFO  [catalog-api] GET /api/v1/products/49600 200 99ms request_id=4d4e421a
+2026-11-30T17:26:09.916Z INFO  [catalog-api] GET /api/v1/products/50990 200 86ms request_id=f77c97f7
+2026-11-30T17:26:38.485Z INFO  [catalog-api] GET /healthz 200 3ms
+2026-11-30T17:27:00.424Z INFO  [catalog-api] GET /api/v1/categories 200 38ms request_id=d8f0ac6e
+2026-11-30T17:27:04.476Z INFO  [catalog-api] GET /healthz 200 1ms
+2026-11-30T17:27:08.149Z INFO  [catalog-api] GET /api/v1/products/74483 200 35ms request_id=aa7764d2
+2026-11-30T17:27:13.274Z INFO  [catalog-api] GET /api/v1/products?page=2 200 44ms request_id=282591ff
+2026-11-30T17:27:19.504Z INFO  [catalog-api] GET /api/v1/products?page=2 200 106ms request_id=3ff5a86b
+2026-11-30T17:27:57.956Z INFO  [catalog-api] GET /api/v1/products/98374 200 32ms request_id=1a0e7b9c
+2026-11-30T17:28:00.191Z INFO  [catalog-api] latency check: p95=117ms over last 60s error_rate=0.01% - all green
+2026-11-30T17:28:07.230Z INFO  [catalog-api] GET /api/v1/categories 200 18ms request_id=f7a3d890
+2026-11-30T17:28:12.054Z INFO  [catalog-api] GET /healthz 200 3ms
+2026-11-30T17:28:20.526Z INFO  [catalog-api] GET /api/v1/products?page=2 200 65ms request_id=4ab11d0a
+2026-11-30T17:28:32.068Z INFO  [catalog-api] GET /healthz 200 2ms
+2026-11-30T17:28:37.178Z INFO  [catalog-api] GET /healthz 200 3ms
+2026-11-30T17:28:58.217Z INFO  [catalog-api] GET /api/v1/products?page=2 200 57ms request_id=1a8cde39
+2026-11-30T17:29:20.787Z INFO  [catalog-api] GET /api/v1/products/89094 200 51ms request_id=1eb19652
+2026-11-30T17:30:15.234Z INFO  [catalog-api] GET /api/v1/products?page=2 200 106ms request_id=d9b83366
+2026-11-30T17:30:31.895Z INFO  [catalog-api] GET /healthz 200 2ms
+2026-11-30T17:30:40.079Z INFO  [catalog-api] latency check: p95=119ms over last 60s error_rate=0.01% - all green
+2026-11-30T17:30:40.336Z INFO  [catalog-api] GET /api/v1/products?page=2 200 79ms request_id=165897d5

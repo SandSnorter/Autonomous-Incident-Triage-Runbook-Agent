@@ -1,0 +1,74 @@
+2026-11-23T12:57:04.586Z INFO  [auth-service] POST /api/v1/login 200 116ms request_id=869505f1
+2026-11-23T12:57:09.725Z INFO  [auth-service] GET /healthz 200 1ms
+2026-11-23T12:57:17.210Z INFO  [auth-service] GET /api/v1/jwks 200 6ms
+2026-11-23T12:57:19.903Z INFO  [auth-service] POST /api/v1/token/verify 200 14ms request_id=2a8fe9c0
+2026-11-23T12:57:24.186Z INFO  [auth-service] POST /api/v1/login 200 157ms request_id=04d93807
+2026-11-23T12:57:28.854Z INFO  [auth-service] POST /api/v1/login 200 141ms request_id=3de2363d
+2026-11-23T12:57:34.522Z INFO  [auth-service] POST /api/v1/token/verify 200 11ms request_id=140cbf25
+2026-11-23T12:57:41.265Z INFO  [auth-service] GET /healthz 200 3ms
+2026-11-23T12:57:45.760Z INFO  [auth-service] POST /api/v1/login 200 65ms request_id=9522b5d9
+2026-11-23T12:57:52.877Z INFO  [auth-service] POST /api/v1/token/verify 200 12ms request_id=2c873d8a
+2026-11-23T12:58:11.369Z INFO  [auth-service] GET /api/v1/jwks 200 5ms
+2026-11-23T12:58:21.275Z INFO  [auth-service] POST /api/v1/token/verify 200 13ms request_id=f127172a
+2026-11-23T12:58:43.078Z INFO  [auth-service] POST /api/v1/token/verify 200 5ms request_id=550a43f2
+2026-11-23T12:59:00.891Z INFO  [auth-service] POST /api/v1/token/verify 200 4ms request_id=38b37bb0
+2026-11-23T12:59:18.471Z INFO  [auth-service] POST /api/v1/login 200 61ms request_id=b97a6046
+2026-11-23T12:59:29.237Z INFO  [auth-service] GET /healthz 200 3ms
+2026-11-23T12:59:33.330Z INFO  [auth-service] POST /api/v1/login 200 82ms request_id=0d7daee9
+2026-11-23T12:59:44.169Z INFO  [auth-service] POST /api/v1/token/verify 200 7ms request_id=60992f56
+2026-11-23T12:59:57.558Z INFO  [auth-service] POST /api/v1/token/verify 200 12ms request_id=e981ba86
+2026-11-23T13:00:18.523Z INFO  [auth-service] GET /healthz 200 3ms
+2026-11-23T13:00:21.508Z INFO  [auth-service] POST /api/v1/login 200 77ms request_id=bf10b39b
+2026-11-23T13:00:25.947Z INFO  [auth-service] POST /api/v1/login 200 61ms request_id=7fd43352
+2026-11-23T13:00:35.637Z INFO  [auth-service] GET /healthz 200 3ms
+2026-11-23T13:00:36.196Z INFO  [auth-service] POST /api/v1/token/verify 200 9ms request_id=96887d40
+2026-11-23T13:00:38.610Z INFO  [auth-service] POST /api/v1/login 200 157ms request_id=9aaf4e5a
+2026-11-23T13:00:46.124Z INFO  [auth-service] POST /api/v1/token/verify 200 15ms request_id=ef5e7247
+2026-11-23T13:00:50.125Z INFO  [auth-service] GET /api/v1/jwks 200 5ms
+2026-11-23T13:01:13.285Z INFO  [auth-service] POST /api/v1/login 200 80ms request_id=8367cf9a
+2026-11-23T13:01:16.415Z INFO  [auth-service] GET /api/v1/jwks 200 2ms
+2026-11-23T13:01:30.230Z INFO  [auth-service] GET /healthz 200 3ms
+2026-11-23T13:01:55.528Z INFO  [auth-service] GET /api/v1/jwks 200 5ms
+2026-11-23T13:02:19.938Z INFO  [auth-service] POST /api/v1/token/verify 200 4ms request_id=0400ebe3
+2026-11-23T13:02:43.621Z INFO  [auth-service] GET /healthz 200 2ms
+2026-11-23T13:02:48.238Z INFO  [auth-service] GET /healthz 200 2ms
+2026-11-23T13:02:55.078Z INFO  [auth-service] received SIGTERM, shutting down auth-service v5.2.0
+2026-11-23T13:03:00.107Z INFO  [auth-service] Starting auth-service v5.2.1 (commit e7f8a9b)
+2026-11-23T13:03:01.151Z INFO  [auth-service] config loaded: JWT_ISSUER=https://auht.example.com JWT_AUDIENCE=api.example.com JWKS_CACHE_TTL=300
+2026-11-23T13:03:02.357Z INFO  [auth-service] listening on 0.0.0.0:8443
+2026-11-23T13:03:08.255Z INFO  [auth-service] POST /api/v1/login 200 100ms request_id=235cc2b9
+2026-11-23T13:03:09.256Z INFO  [auth-service] POST /api/v1/login 200 113ms request_id=08a7832c
+2026-11-23T13:03:30.681Z INFO  [auth-service] POST /api/v1/login 200 158ms request_id=a9e0266a
+2026-11-23T13:04:23.545Z ERROR [auth-service] POST /api/v1/token/verify 401 9ms request_id=2fabb52d error=invalid_issuer
+2026-11-23T13:04:46.173Z INFO  [auth-service] GET /api/v1/jwks 200 6ms
+2026-11-23T13:05:20.926Z INFO  [auth-service] GET /healthz 200 3ms
+2026-11-23T13:05:24.542Z ERROR [auth-service] token validation failed: issuer mismatch expected='https://auht.example.com' got='https://auth.example.com' request_id=b9256f4d
+2026-11-23T13:06:05.701Z INFO  [auth-service] GET /healthz 200 2ms
+2026-11-23T13:06:07.668Z ERROR [auth-service] token validation failed: issuer mismatch expected='https://auht.example.com' got='https://auth.example.com' request_id=6e1d348c
+2026-11-23T13:06:13.528Z ERROR [auth-service] token validation failed: issuer mismatch expected='https://auht.example.com' got='https://auth.example.com' request_id=4dd2e1ab
+2026-11-23T13:06:14.452Z ERROR [auth-service] token validation failed: issuer mismatch expected='https://auht.example.com' got='https://auth.example.com' request_id=b805e699
+2026-11-23T13:06:56.725Z ERROR [auth-service] token validation failed: issuer mismatch expected='https://auht.example.com' got='https://auth.example.com' request_id=ece7f971
+2026-11-23T13:06:59.135Z ERROR [auth-service] token validation failed: issuer mismatch expected='https://auht.example.com' got='https://auth.example.com' request_id=092e962c
+2026-11-23T13:07:00.351Z WARN  [auth-service] 401 rate 61% over last 60s on POST /api/v1/token/verify (baseline 0.4%)
+2026-11-23T13:07:27.891Z ERROR [auth-service] POST /api/v1/token/verify 401 5ms request_id=c468faa0 error=invalid_issuer
+2026-11-23T13:07:39.350Z ERROR [auth-service] token validation failed: issuer mismatch expected='https://auht.example.com' got='https://auth.example.com' request_id=fb063855
+2026-11-23T13:07:56.801Z INFO  [auth-service] GET /api/v1/jwks 200 5ms
+2026-11-23T13:07:59.922Z ERROR [auth-service] token validation failed: issuer mismatch expected='https://auht.example.com' got='https://auth.example.com' request_id=a6e595e9
+2026-11-23T13:08:30.171Z INFO  [auth-service] POST /api/v1/login 200 135ms request_id=e965337e
+2026-11-23T13:08:42.064Z INFO  [auth-service] GET /api/v1/jwks 200 5ms
+2026-11-23T13:08:54.238Z ERROR [auth-service] token validation failed: issuer mismatch expected='https://auht.example.com' got='https://auth.example.com' request_id=bce11387
+2026-11-23T13:09:04.938Z INFO  [auth-service] GET /api/v1/jwks 200 4ms
+2026-11-23T13:09:32.905Z ERROR [auth-service] token validation failed: issuer mismatch expected='https://auht.example.com' got='https://auth.example.com' request_id=65845980
+2026-11-23T13:09:36.591Z ERROR [auth-service] token validation failed: issuer mismatch expected='https://auht.example.com' got='https://auth.example.com' request_id=b02ea222
+2026-11-23T13:09:38.063Z INFO  [auth-service] POST /api/v1/login 200 104ms request_id=d798c0b0
+2026-11-23T13:09:47.186Z ERROR [auth-service] token validation failed: issuer mismatch expected='https://auht.example.com' got='https://auth.example.com' request_id=a6894a1f
+2026-11-23T13:10:00.198Z WARN  [auth-service] 401 rate 64% over last 60s on POST /api/v1/token/verify (baseline 0.4%)
+2026-11-23T13:10:04.670Z ERROR [auth-service] POST /api/v1/token/verify 401 9ms request_id=ee0f54ae error=invalid_issuer
+2026-11-23T13:10:48.170Z INFO  [auth-service] GET /healthz 200 3ms
+2026-11-23T13:10:49.233Z INFO  [auth-service] POST /api/v1/login 200 92ms request_id=dccc6d30
+2026-11-23T13:10:53.150Z ERROR [auth-service] POST /api/v1/token/verify 401 5ms request_id=b2cf6f2b error=invalid_issuer
+2026-11-23T13:11:04.377Z INFO  [auth-service] GET /healthz 200 3ms
+2026-11-23T13:11:14.206Z ERROR [auth-service] token validation failed: issuer mismatch expected='https://auht.example.com' got='https://auth.example.com' request_id=a9374cba
+2026-11-23T13:11:27.214Z ERROR [auth-service] POST /api/v1/token/verify 401 6ms request_id=7ce749f4 error=invalid_issuer
+2026-11-23T13:11:28.946Z ERROR [auth-service] POST /api/v1/token/verify 401 7ms request_id=45a95d46 error=invalid_issuer
+2026-11-23T13:11:44.764Z ERROR [auth-service] token validation failed: issuer mismatch expected='https://auht.example.com' got='https://auth.example.com' request_id=a1c99f26

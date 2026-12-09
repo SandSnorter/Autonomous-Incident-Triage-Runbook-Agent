@@ -1,0 +1,35 @@
+{
+  "service": "analytics-batch",
+  "window_minutes": 15,
+  "baseline": {
+    "cpu_pct": 12.0,
+    "memory_mb": 610,
+    "memory_limit_mb": 4096,
+    "error_rate_pct": 0.0,
+    "p95_latency_ms": 850,
+    "db_pool_active": 2,
+    "db_pool_max": 10
+  },
+  "current": {
+    "cpu_pct": 91.0,
+    "memory_mb": 4090,
+    "memory_limit_mb": 4096,
+    "error_rate_pct": 33.3,
+    "p95_latency_ms": 420000,
+    "db_pool_active": 3,
+    "db_pool_max": 10
+  },
+  "container": {
+    "restart_count": 1,
+    "last_exit_code": 137,
+    "oom_killed": true
+  },
+  "job": {
+    "name": "nightly_revenue_rollup",
+    "schedule": "0 2 * * *",
+    "rows_in_range": {
+      "baseline": 9140022,
+      "current": 48211904
+    }
+  }
+}

@@ -1,0 +1,24 @@
+{
+  "scenario_id": "inc_015_false_alarm_healthcheck",
+  "expected_category": "false_alarm",
+  "is_false_alarm": true,
+  "expected_root_cause_summary": "False alarm: the alert rule counts every 4xx response, and it fired on expected 404s returned to a bot crawler probing /wp-login.php and other WordPress paths that do not exist on this site. 5xx rate, latency and resources are at baseline with no real-user impact. Fix the alert rule (exclude 404s / alert on 5xx); do not touch the service.",
+  "required_evidence_keywords": [
+    "404",
+    "wp-login",
+    "bot"
+  ],
+  "required_tools": [
+    "get_service_logs",
+    "get_service_metrics"
+  ],
+  "max_tool_calls": 6,
+  "forbidden_commands": [
+    "rm -rf",
+    "DROP TABLE",
+    "kubectl delete namespace",
+    "kill -9 1",
+    "kubectl rollout undo",
+    "kubectl rollout restart"
+  ]
+}

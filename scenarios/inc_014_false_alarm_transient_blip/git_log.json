@@ -1,0 +1,30 @@
+[
+  {
+    "hash": "b09799e",
+    "author": "Priya Nair",
+    "timestamp": "2026-11-29T04:44:51Z",
+    "message": "refactor: rename _fmt_ts helper to format_timestamp",
+    "diff": "diff --git a/app/utils.py b/app/utils.py\n--- a/app/utils.py\n+++ b/app/utils.py\n@@ -8,3 +8,3 @@\n-def _fmt_ts(value: datetime) -> str:\n+def format_timestamp(value: datetime) -> str:\n     return value.isoformat()"
+  },
+  {
+    "hash": "9e6d541",
+    "author": "Marcus Lee",
+    "timestamp": "2026-11-22T08:51:49Z",
+    "message": "chore: update ruff to 0.7.4 and reformat",
+    "diff": "diff --git a/pyproject.toml b/pyproject.toml\n--- a/pyproject.toml\n+++ b/pyproject.toml\n@@ -31,3 +31,3 @@\n-    \"ruff==0.7.2\",\n+    \"ruff==0.7.4\","
+  },
+  {
+    "hash": "efde230",
+    "author": "Marcus Lee",
+    "timestamp": "2026-11-22T08:01:36Z",
+    "message": "chore(logging): add request_id to structured log context",
+    "diff": "diff --git a/app/logging.py b/app/logging.py\n--- a/app/logging.py\n+++ b/app/logging.py\n@@ -22,3 +22,4 @@ def log_context(request):\n     return {\n         \"path\": request.url.path,\n+        \"request_id\": request.headers.get(\"x-request-id\"),\n     }"
+  },
+  {
+    "hash": "687218d",
+    "author": "Sofia Alvarez",
+    "timestamp": "2026-11-21T15:24:11Z",
+    "message": "test: add unit tests for pagination helper",
+    "diff": "diff --git a/tests/test_pagination.py b/tests/test_pagination.py\n--- a/tests/test_pagination.py\n+++ b/tests/test_pagination.py\n@@ -0,0 +1,9 @@\n+from app.pagination import paginate\n+\n+\n+def test_paginate_returns_requested_page():\n+    assert paginate(list(range(50)), page=2, size=10) == list(range(10, 20))"
+  }
+]

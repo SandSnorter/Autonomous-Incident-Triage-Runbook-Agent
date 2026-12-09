@@ -1,0 +1,30 @@
+[
+  {
+    "hash": "bace6fb",
+    "author": "Hannah Schmidt",
+    "timestamp": "2026-11-11T17:12:44Z",
+    "message": "chore(logging): add request_id to structured log context",
+    "diff": "diff --git a/app/logging.py b/app/logging.py\n--- a/app/logging.py\n+++ b/app/logging.py\n@@ -22,3 +22,4 @@ def log_context(request):\n     return {\n         \"path\": request.url.path,\n+        \"request_id\": request.headers.get(\"x-request-id\"),\n     }"
+  },
+  {
+    "hash": "781c61a",
+    "author": "Marcus Lee",
+    "timestamp": "2026-11-10T01:28:06Z",
+    "message": "build(deps): bump fastapi from 0.115.4 to 0.115.5",
+    "diff": "diff --git a/requirements.txt b/requirements.txt\n--- a/requirements.txt\n+++ b/requirements.txt\n@@ -3,3 +3,3 @@\n-fastapi==0.115.4\n+fastapi==0.115.5\n uvicorn==0.32.0"
+  },
+  {
+    "hash": "4a373b6",
+    "author": "Sofia Alvarez",
+    "timestamp": "2026-11-08T15:14:28Z",
+    "message": "chore: update ruff to 0.7.4 and reformat",
+    "diff": "diff --git a/pyproject.toml b/pyproject.toml\n--- a/pyproject.toml\n+++ b/pyproject.toml\n@@ -31,3 +31,3 @@\n-    \"ruff==0.7.2\",\n+    \"ruff==0.7.4\","
+  },
+  {
+    "hash": "028cc06",
+    "author": "Daniel Okafor",
+    "timestamp": "2026-11-07T06:33:29Z",
+    "message": "docs: document local development with docker compose",
+    "diff": "diff --git a/docs/development.md b/docs/development.md\n--- a/docs/development.md\n+++ b/docs/development.md\n@@ -0,0 +1,6 @@\n+# Local development\n+\n+1. `docker compose up -d`\n+2. `make migrate`\n+3. `make dev` (pdf-worker listens on :8080)"
+  }
+]

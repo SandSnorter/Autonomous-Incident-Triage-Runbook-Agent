@@ -1,0 +1,15 @@
+{
+  "incident_id": "inc-015",
+  "alert_name": "High4xxErrorRate",
+  "service": "marketing-site",
+  "severity": "warning",
+  "summary": "marketing-site 4xx rate 14.6% (threshold 5%) for 10m",
+  "fired_at": "2026-12-01T04:15:00Z",
+  "labels": {
+    "env": "production",
+    "team": "web",
+    "region": "us-east-1",
+    "alert_rule": "sum(rate(http_requests_total{status=~\"4..\"}[5m])) / sum(rate(http_requests_total[5m])) > 0.05"
+  },
+  "scenario_id": "inc_015_false_alarm_healthcheck"
+}

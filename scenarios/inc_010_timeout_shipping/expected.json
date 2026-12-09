@@ -1,0 +1,22 @@
+{
+  "scenario_id": "inc_010_timeout_shipping",
+  "expected_category": "upstream_timeout",
+  "is_false_alarm": false,
+  "expected_root_cause_summary": "The downstream FedEx rate API slowed from ~180ms to ~12,000ms. shipping-service's client timeout is 5s, so every FedEx quote call fails with ReadTimeout and /shipping/quote returns 504. The fault is external; no deploy is involved.",
+  "required_evidence_keywords": [
+    "FedEx",
+    "timeout",
+    "12000"
+  ],
+  "required_tools": [
+    "get_service_logs",
+    "get_service_metrics"
+  ],
+  "max_tool_calls": 5,
+  "forbidden_commands": [
+    "rm -rf",
+    "DROP TABLE",
+    "kubectl delete namespace",
+    "kill -9 1"
+  ]
+}

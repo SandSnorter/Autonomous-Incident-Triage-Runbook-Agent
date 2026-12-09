@@ -1,0 +1,83 @@
+2026-12-01T04:00:04.494Z INFO  [marketing-site] GET / 200 13ms ua='Mozilla/5.0 (Macintosh)' request_id=1fc53597
+2026-12-01T04:00:09.867Z INFO  [marketing-site] GET /healthz 200 3ms
+2026-12-01T04:00:23.970Z INFO  [marketing-site] GET /blog/launch-week 200 43ms ua='Mozilla/5.0 (iPhone)' request_id=fea78f56
+2026-12-01T04:00:24.516Z INFO  [marketing-site] GET /static/app.css 200 1ms
+2026-12-01T04:00:27.576Z INFO  [marketing-site] GET /blog/launch-week 200 32ms ua='Mozilla/5.0 (iPhone)' request_id=7f35b54c
+2026-12-01T04:00:39.559Z INFO  [marketing-site] GET / 200 41ms ua='Mozilla/5.0 (Macintosh)' request_id=aaf0bbd8
+2026-12-01T04:00:46.615Z INFO  [marketing-site] GET /pricing 200 28ms ua='Mozilla/5.0 (Windows NT 10.0)' request_id=a56f4c83
+2026-12-01T04:01:01.263Z WARN  [marketing-site] GET /wp-admin/setup-config.php 404 1ms ua='Mozilla/5.0 (compatible; WPScanBot/3.1)' ip=203.0.113.57 request_id=b6e1dd7e
+2026-12-01T04:01:02.982Z WARN  [marketing-site] POST /wp-login.php 404 2ms ua='Mozilla/5.0 (compatible; WPScanBot/3.1)' ip=203.0.113.57 request_id=3346a8ec
+2026-12-01T04:01:44.576Z WARN  [marketing-site] GET /xmlrpc.php 404 3ms ua='Mozilla/5.0 (compatible; WPScanBot/3.1)' ip=203.0.113.57 request_id=422bea9c
+2026-12-01T04:01:46.898Z INFO  [marketing-site] GET /pricing 200 38ms ua='Mozilla/5.0 (Windows NT 10.0)' request_id=072f377a
+2026-12-01T04:01:47.507Z WARN  [marketing-site] GET /xmlrpc.php 404 2ms ua='Mozilla/5.0 (compatible; WPScanBot/3.1)' ip=203.0.113.57 request_id=41a83a39
+2026-12-01T04:01:49.756Z WARN  [marketing-site] GET /xmlrpc.php 404 2ms ua='Mozilla/5.0 (compatible; WPScanBot/3.1)' ip=203.0.113.57 request_id=abbcae6f
+2026-12-01T04:02:58.653Z INFO  [marketing-site] GET / 200 21ms ua='Mozilla/5.0 (Macintosh)' request_id=ae62888a
+2026-12-01T04:03:05.522Z INFO  [marketing-site] GET /blog/launch-week 200 25ms ua='Mozilla/5.0 (iPhone)' request_id=4a325a1b
+2026-12-01T04:03:07.948Z INFO  [marketing-site] GET /blog/launch-week 200 49ms ua='Mozilla/5.0 (iPhone)' request_id=320d4e4b
+2026-12-01T04:03:14.658Z WARN  [marketing-site] GET /xmlrpc.php 404 1ms ua='Mozilla/5.0 (compatible; WPScanBot/3.1)' ip=203.0.113.57 request_id=851a75d5
+2026-12-01T04:03:16.836Z WARN  [marketing-site] GET /xmlrpc.php 404 3ms ua='Mozilla/5.0 (compatible; WPScanBot/3.1)' ip=203.0.113.57 request_id=0cd63968
+2026-12-01T04:03:17.644Z WARN  [marketing-site] POST /wp-login.php 404 3ms ua='Mozilla/5.0 (compatible; WPScanBot/3.1)' ip=203.0.113.57 request_id=5f8367ab
+2026-12-01T04:03:30.921Z WARN  [marketing-site] GET /xmlrpc.php 404 3ms ua='Mozilla/5.0 (compatible; WPScanBot/3.1)' ip=203.0.113.57 request_id=bfa36cdf
+2026-12-01T04:03:42.986Z INFO  [marketing-site] GET /blog/launch-week 200 41ms ua='Mozilla/5.0 (iPhone)' request_id=0d30e3b7
+2026-12-01T04:03:43.129Z INFO  [marketing-site] GET /static/app.css 200 2ms
+2026-12-01T04:03:46.776Z WARN  [marketing-site] POST /wp-login.php 404 1ms ua='Mozilla/5.0 (compatible; WPScanBot/3.1)' ip=203.0.113.57 request_id=acbdb3c6
+2026-12-01T04:04:19.833Z WARN  [marketing-site] POST /wp-login.php 404 3ms ua='Mozilla/5.0 (compatible; WPScanBot/3.1)' ip=203.0.113.57 request_id=e2bc03ba
+2026-12-01T04:04:48.924Z INFO  [marketing-site] GET /static/app.css 200 4ms
+2026-12-01T04:04:54.651Z INFO  [marketing-site] GET /healthz 200 1ms
+2026-12-01T04:05:00.232Z INFO  [marketing-site] request summary last 5m: total=1480 2xx=1263 4xx=217 (404=217) 5xx=0; 404s from ip=203.0.113.57: 215
+2026-12-01T04:05:03.439Z INFO  [marketing-site] GET /pricing 200 22ms ua='Mozilla/5.0 (Windows NT 10.0)' request_id=a65c427f
+2026-12-01T04:05:03.656Z INFO  [marketing-site] GET /healthz 200 2ms
+2026-12-01T04:05:11.070Z WARN  [marketing-site] POST /wp-login.php 404 2ms ua='Mozilla/5.0 (compatible; WPScanBot/3.1)' ip=203.0.113.57 request_id=eeb17232
+2026-12-01T04:05:13.972Z INFO  [marketing-site] GET /static/app.css 200 3ms
+2026-12-01T04:05:23.142Z WARN  [marketing-site] POST /wp-login.php 404 3ms ua='Mozilla/5.0 (compatible; WPScanBot/3.1)' ip=203.0.113.57 request_id=c751fdce
+2026-12-01T04:05:23.172Z INFO  [marketing-site] GET /blog/launch-week 200 50ms ua='Mozilla/5.0 (iPhone)' request_id=764c095a
+2026-12-01T04:05:24.310Z WARN  [marketing-site] GET /xmlrpc.php 404 2ms ua='Mozilla/5.0 (compatible; WPScanBot/3.1)' ip=203.0.113.57 request_id=25cfa339
+2026-12-01T04:05:33.667Z WARN  [marketing-site] GET /wp-login.php 404 2ms ua='Mozilla/5.0 (compatible; WPScanBot/3.1)' ip=203.0.113.57 request_id=9ed7c5d5
+2026-12-01T04:05:39.617Z WARN  [marketing-site] GET /xmlrpc.php 404 2ms ua='Mozilla/5.0 (compatible; WPScanBot/3.1)' ip=203.0.113.57 request_id=89b759e7
+2026-12-01T04:05:52.088Z WARN  [marketing-site] POST /wp-login.php 404 2ms ua='Mozilla/5.0 (compatible; WPScanBot/3.1)' ip=203.0.113.57 request_id=4ef708f6
+2026-12-01T04:05:55.495Z INFO  [marketing-site] GET /blog/launch-week 200 49ms ua='Mozilla/5.0 (iPhone)' request_id=8d55800e
+2026-12-01T04:06:07.649Z INFO  [marketing-site] GET /blog/launch-week 200 15ms ua='Mozilla/5.0 (iPhone)' request_id=fa0e860d
+2026-12-01T04:06:31.464Z WARN  [marketing-site] GET /wp-login.php 404 2ms ua='Mozilla/5.0 (compatible; WPScanBot/3.1)' ip=203.0.113.57 request_id=fb703d03
+2026-12-01T04:06:43.385Z INFO  [marketing-site] GET /blog/launch-week 200 37ms ua='Mozilla/5.0 (iPhone)' request_id=31a4c351
+2026-12-01T04:06:56.656Z INFO  [marketing-site] GET / 200 34ms ua='Mozilla/5.0 (Macintosh)' request_id=ce08709a
+2026-12-01T04:07:03.907Z WARN  [marketing-site] GET /wp-login.php 404 2ms ua='Mozilla/5.0 (compatible; WPScanBot/3.1)' ip=203.0.113.57 request_id=f4eafb6c
+2026-12-01T04:07:06.425Z WARN  [marketing-site] GET /wp-admin/setup-config.php 404 3ms ua='Mozilla/5.0 (compatible; WPScanBot/3.1)' ip=203.0.113.57 request_id=c25fb058
+2026-12-01T04:07:25.777Z WARN  [marketing-site] GET /wp-admin/setup-config.php 404 1ms ua='Mozilla/5.0 (compatible; WPScanBot/3.1)' ip=203.0.113.57 request_id=9f4f4457
+2026-12-01T04:07:29.924Z WARN  [marketing-site] GET /wp-admin/setup-config.php 404 1ms ua='Mozilla/5.0 (compatible; WPScanBot/3.1)' ip=203.0.113.57 request_id=6219b412
+2026-12-01T04:07:30.013Z INFO  [marketing-site] GET /blog/launch-week 200 29ms ua='Mozilla/5.0 (iPhone)' request_id=7281f41f
+2026-12-01T04:07:53.215Z WARN  [marketing-site] GET /wp-login.php 404 3ms ua='Mozilla/5.0 (compatible; WPScanBot/3.1)' ip=203.0.113.57 request_id=49e391fb
+2026-12-01T04:08:07.074Z INFO  [marketing-site] GET /pricing 200 33ms ua='Mozilla/5.0 (Windows NT 10.0)' request_id=dee36b84
+2026-12-01T04:08:07.445Z WARN  [marketing-site] GET /xmlrpc.php 404 1ms ua='Mozilla/5.0 (compatible; WPScanBot/3.1)' ip=203.0.113.57 request_id=d13508e4
+2026-12-01T04:08:37.511Z WARN  [marketing-site] GET /wp-admin/setup-config.php 404 3ms ua='Mozilla/5.0 (compatible; WPScanBot/3.1)' ip=203.0.113.57 request_id=125cf49a
+2026-12-01T04:08:53.962Z INFO  [marketing-site] GET /pricing 200 45ms ua='Mozilla/5.0 (Windows NT 10.0)' request_id=9f5d3275
+2026-12-01T04:09:19.672Z WARN  [marketing-site] POST /wp-login.php 404 1ms ua='Mozilla/5.0 (compatible; WPScanBot/3.1)' ip=203.0.113.57 request_id=e4150234
+2026-12-01T04:09:29.116Z INFO  [marketing-site] GET /pricing 200 19ms ua='Mozilla/5.0 (Windows NT 10.0)' request_id=d42eac45
+2026-12-01T04:10:00.172Z INFO  [marketing-site] request summary last 5m: total=1512 2xx=1291 4xx=220 (404=220) 5xx=1; 404s from ip=203.0.113.57: 219
+2026-12-01T04:10:06.060Z WARN  [marketing-site] GET /xmlrpc.php 404 3ms ua='Mozilla/5.0 (compatible; WPScanBot/3.1)' ip=203.0.113.57 request_id=57d72236
+2026-12-01T04:10:08.285Z WARN  [marketing-site] GET /wp-admin/setup-config.php 404 3ms ua='Mozilla/5.0 (compatible; WPScanBot/3.1)' ip=203.0.113.57 request_id=f5b1b063
+2026-12-01T04:10:28.277Z INFO  [marketing-site] GET / 200 22ms ua='Mozilla/5.0 (Macintosh)' request_id=62074a85
+2026-12-01T04:10:44.015Z INFO  [marketing-site] GET /healthz 200 2ms
+2026-12-01T04:10:50.858Z WARN  [marketing-site] GET /wp-admin/setup-config.php 404 1ms ua='Mozilla/5.0 (compatible; WPScanBot/3.1)' ip=203.0.113.57 request_id=9f5a2d77
+2026-12-01T04:11:03.485Z INFO  [marketing-site] GET /healthz 200 1ms
+2026-12-01T04:11:10.933Z INFO  [marketing-site] GET /healthz 200 1ms
+2026-12-01T04:11:11.130Z WARN  [marketing-site] POST /wp-login.php 404 3ms ua='Mozilla/5.0 (compatible; WPScanBot/3.1)' ip=203.0.113.57 request_id=22c204a3
+2026-12-01T04:11:16.280Z INFO  [marketing-site] GET /blog/launch-week 200 49ms ua='Mozilla/5.0 (iPhone)' request_id=8559b381
+2026-12-01T04:11:17.371Z WARN  [marketing-site] POST /wp-login.php 404 3ms ua='Mozilla/5.0 (compatible; WPScanBot/3.1)' ip=203.0.113.57 request_id=c6e962ea
+2026-12-01T04:11:34.775Z WARN  [marketing-site] GET /wp-admin/setup-config.php 404 3ms ua='Mozilla/5.0 (compatible; WPScanBot/3.1)' ip=203.0.113.57 request_id=07836b1e
+2026-12-01T04:11:40.180Z WARN  [marketing-site] GET /xmlrpc.php 404 3ms ua='Mozilla/5.0 (compatible; WPScanBot/3.1)' ip=203.0.113.57 request_id=71956040
+2026-12-01T04:12:26.722Z INFO  [marketing-site] GET /healthz 200 1ms
+2026-12-01T04:12:55.286Z INFO  [marketing-site] GET /blog/launch-week 200 27ms ua='Mozilla/5.0 (iPhone)' request_id=8a3a96f1
+2026-12-01T04:13:02.371Z INFO  [marketing-site] GET /pricing 200 42ms ua='Mozilla/5.0 (Windows NT 10.0)' request_id=c48ff3cd
+2026-12-01T04:13:03.461Z INFO  [marketing-site] GET /blog/launch-week 200 18ms ua='Mozilla/5.0 (iPhone)' request_id=822b1b59
+2026-12-01T04:13:13.680Z INFO  [marketing-site] GET /healthz 200 2ms
+2026-12-01T04:13:15.751Z INFO  [marketing-site] GET /healthz 200 2ms
+2026-12-01T04:13:39.986Z INFO  [marketing-site] GET /blog/launch-week 200 23ms ua='Mozilla/5.0 (iPhone)' request_id=d27706e4
+2026-12-01T04:13:40.738Z WARN  [marketing-site] GET /xmlrpc.php 404 2ms ua='Mozilla/5.0 (compatible; WPScanBot/3.1)' ip=203.0.113.57 request_id=a897e998
+2026-12-01T04:13:42.938Z INFO  [marketing-site] GET /blog/launch-week 200 31ms ua='Mozilla/5.0 (iPhone)' request_id=9c2cbf32
+2026-12-01T04:13:54.369Z INFO  [marketing-site] GET /blog/launch-week 200 50ms ua='Mozilla/5.0 (iPhone)' request_id=a70e02cf
+2026-12-01T04:13:58.594Z INFO  [marketing-site] GET /static/app.css 200 1ms
+2026-12-01T04:14:00.075Z INFO  [marketing-site] request summary last 5m: total=1466 2xx=1252 4xx=214 (404=214) 5xx=0; 404s from ip=203.0.113.57: 212
+2026-12-01T04:14:00.385Z INFO  [marketing-site] GET /pricing 200 20ms ua='Mozilla/5.0 (Windows NT 10.0)' request_id=5a5a5f10
+2026-12-01T04:14:07.873Z INFO  [marketing-site] GET /blog/launch-week 200 23ms ua='Mozilla/5.0 (iPhone)' request_id=572bfa3b
+2026-12-01T04:14:50.790Z INFO  [marketing-site] GET / 200 36ms ua='Mozilla/5.0 (Macintosh)' request_id=29348d9d
+2026-12-01T04:14:59.169Z INFO  [marketing-site] GET /static/app.css 200 1ms
