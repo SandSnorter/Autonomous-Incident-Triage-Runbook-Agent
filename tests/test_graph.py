@@ -1,4 +1,4 @@
-"""Graph tests with an injected FakeClaudeLLM: routing, state handling, prompts, LLM helpers."""
+"""Graph tests: routing, state handling, prompt loading and chat-model helpers."""
 
 from __future__ import annotations
 
@@ -17,7 +17,7 @@ from src.prompts.loader import load_prompt
 from tests.conftest import (
     DEFAULT_TOOL_PLANS,
     MISSING_INFO_QUESTION,
-    FakeClaudeLLM,
+    FakeChatModel,
     in_process_tools,
     tool_call,
 )
@@ -25,7 +25,7 @@ from tests.conftest import (
 SCENARIO_ID = "inc_001_oom_checkout"
 
 
-async def run_triage(llm: FakeClaudeLLM, alert_payload: dict[str, Any]) -> dict[str, Any]:
+async def run_triage(llm: FakeChatModel, alert_payload: dict[str, Any]) -> dict[str, Any]:
     alert = AlertWebhook.model_validate(alert_payload)
     graph = build_graph(in_process_tools(), llm=llm)
     final_state: dict[str, Any] = await graph.ainvoke(
@@ -40,11 +40,10 @@ def report_of(state: dict[str, Any]) -> TriageReport:
     return report
 
 
-# ---------------------------------------------------------------------------- routing
 async def test_high_confidence_goes_straight_to_draft_runbook(
     sample_alert: dict[str, Any],
 ) -> None:
-    llm = FakeClaudeLLM(confidences=[0.92])
+    llm = FakeChatModel(confidences=[0.92])
     report = report_of(await run_triage(llm, sample_alert))
 
     assert report.iterations == 1
@@ -63,7 +62,7 @@ async def test_high_confidence_goes_straight_to_draft_runbook(
 
 
 async def test_low_then_high_confidence_loops_back_once(sample_alert: dict[str, Any]) -> None:
-    llm = FakeClaudeLLM(confidences=[0.45, 0.88])
+    llm = FakeChatModel(confidences=[0.45, 0.88])
     state = await run_triage(llm, sample_alert)
     report = report_of(state)
 
@@ -86,7 +85,7 @@ async def test_low_then_high_confidence_loops_back_once(sample_alert: dict[str, 
 async def test_always_low_confidence_stops_at_max_iterations(
     sample_alert: dict[str, Any],
 ) -> None:
-    llm = FakeClaudeLLM(confidences=[0.30])
+    llm = FakeChatModel(confidences=[0.30])
     report = report_of(await run_triage(llm, sample_alert))
 
     assert get_settings().max_investigation_iterations == 3
@@ -138,11 +137,10 @@ def test_should_continue_honours_configured_limits(monkeypatch: pytest.MonkeyPat
     assert should_continue(_state(0.50, 0)) == "draft_runbook"
 
 
-# ------------------------------------------------------------------- node behaviour
 async def test_tools_run_against_fixture_data_with_scenario_id_injected(
     sample_alert: dict[str, Any],
 ) -> None:
-    llm = FakeClaudeLLM(confidences=[0.92])
+    llm = FakeChatModel(confidences=[0.92])
     state = await run_triage(llm, sample_alert)
 
     assert llm.bound_tool_names == [
@@ -170,7 +168,7 @@ async def test_unknown_tool_and_bad_arguments_become_error_evidence(
             tool_call("get_service_logs", "call_2", service="checkout-api", lines="many"),
         ]
     ]
-    state = await run_triage(FakeClaudeLLM(confidences=[0.92], tool_plans=plans), sample_alert)
+    state = await run_triage(FakeChatModel(confidences=[0.92], tool_plans=plans), sample_alert)
 
     unknown, bad_args = state["evidence"]
     assert "Unknown tool 'restart_service'" in json.loads(unknown.output)["error"]
@@ -179,7 +177,7 @@ async def test_unknown_tool_and_bad_arguments_become_error_evidence(
 
 
 async def test_no_tool_calls_still_produces_a_report(sample_alert: dict[str, Any]) -> None:
-    state = await run_triage(FakeClaudeLLM(confidences=[0.92], tool_plans=[[]]), sample_alert)
+    state = await run_triage(FakeChatModel(confidences=[0.92], tool_plans=[[]]), sample_alert)
     assert state["evidence"] == []
     assert report_of(state).tools_called == []
 
@@ -187,7 +185,7 @@ async def test_no_tool_calls_still_produces_a_report(sample_alert: dict[str, Any
 async def test_unparseable_hypothesis_triggers_another_iteration(
     sample_alert: dict[str, Any],
 ) -> None:
-    llm = FakeClaudeLLM(confidences=[0.92], unparseable_hypotheses=1)
+    llm = FakeChatModel(confidences=[0.92], unparseable_hypotheses=1)
     report = report_of(await run_triage(llm, sample_alert))
     assert report.iterations == 2
     assert report.token_usage.input_tokens == 2 * 1000 + 2 * 2000 + 3000
@@ -196,7 +194,7 @@ async def test_unparseable_hypothesis_triggers_another_iteration(
 async def test_unparseable_draft_falls_back_to_the_hypothesis(
     sample_alert: dict[str, Any],
 ) -> None:
-    llm = FakeClaudeLLM(confidences=[0.92], unparseable_draft=True)
+    llm = FakeChatModel(confidences=[0.92], unparseable_draft=True)
     report = report_of(await run_triage(llm, sample_alert))
     assert report.failure_category == "oom_kill"
     assert "Unbounded price cache" in report.root_cause
@@ -205,7 +203,7 @@ async def test_unparseable_draft_falls_back_to_the_hypothesis(
 
 
 async def test_is_false_alarm_is_derived_from_the_category(sample_alert: dict[str, Any]) -> None:
-    llm = FakeClaudeLLM(confidences=[0.92], category="false_alarm")
+    llm = FakeChatModel(confidences=[0.92], category="false_alarm")
     report = report_of(await run_triage(llm, sample_alert))
     assert report.failure_category == "false_alarm"
     assert report.is_false_alarm is True
@@ -216,7 +214,7 @@ async def test_retriaging_an_incident_after_reset_starts_clean(
 ) -> None:
     alert = AlertWebhook.model_validate(sample_alert)
     # A single plan repeats, so both runs request the same two tools.
-    llm = FakeClaudeLLM(confidences=[0.92], tool_plans=DEFAULT_TOOL_PLANS[:1])
+    llm = FakeChatModel(confidences=[0.92], tool_plans=DEFAULT_TOOL_PLANS[:1])
     graph = build_graph(in_process_tools(), llm=llm)
     config = thread_config(alert.incident_id)
 
@@ -231,10 +229,9 @@ async def test_retriaging_an_incident_after_reset_starts_clean(
 async def test_fixture_mode_requires_a_scenario_id(sample_alert: dict[str, Any]) -> None:
     payload = {**sample_alert, "scenario_id": None}
     with pytest.raises(ValueError, match="scenario_id is required"):
-        await run_triage(FakeClaudeLLM(confidences=[0.92]), payload)
+        await run_triage(FakeChatModel(confidences=[0.92]), payload)
 
 
-# ---------------------------------------------------------------------------- prompts
 @pytest.mark.parametrize("version", ["v1", "v2"])
 @pytest.mark.parametrize("name", ["plan_and_gather", "hypothesize", "draft_runbook"])
 def test_every_prompt_exists_in_both_versions(name: Any, version: str) -> None:
@@ -266,7 +263,7 @@ async def test_nodes_send_the_configured_prompt_version(
 ) -> None:
     monkeypatch.setenv("PROMPT_VERSION", "v1")
     get_settings.cache_clear()
-    llm = FakeClaudeLLM(confidences=[0.92])
+    llm = FakeChatModel(confidences=[0.92])
     await run_triage(llm, sample_alert)
     assert llm.system_prompts == [
         load_prompt("plan_and_gather", "v1"),
@@ -275,7 +272,6 @@ async def test_nodes_send_the_configured_prompt_version(
     ]
 
 
-# ------------------------------------------------------------------------ LLM helpers
 def test_pricing_defaults_and_known_models() -> None:
     assert pricing_for("claude-sonnet-4-6") == (3.00, 15.00)
     assert pricing_for("claude-haiku-4-5-20251001") == (1.00, 5.00)

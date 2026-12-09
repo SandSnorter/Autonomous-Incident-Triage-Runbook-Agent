@@ -1,7 +1,7 @@
-"""Chaos-lab target: a minimal shop API on Postgres with endpoints that break it on purpose.
+"""Fault-injection target service: a minimal Postgres-backed API with failure endpoints.
 
-Runs inside the `target-app` container (see `docker-compose.yml`). The triage agent, in
-`MCP_MODE=live`, reads this container's logs and stats and calls `GET /metrics`.
+Runs as the `target-app` container defined in `docker-compose.yml`. The live evidence
+provider reads this container's logs and stats and its `GET /metrics` endpoint.
 """
 
 from __future__ import annotations
@@ -25,8 +25,7 @@ logging.basicConfig(
 )
 logger = logging.getLogger("target_app")
 
-# Connection settings come from the environment (docker-compose.yml passes them in).
-# The password has no default on purpose: nothing credential-like lives in the code.
+# Connection settings are read from the environment. DB_PASSWORD has no default.
 DB_HOST = os.environ.get("DB_HOST", "postgres")
 DB_PORT = int(os.environ.get("DB_PORT", "5432"))
 DB_USER = os.environ.get("DB_USER", "postgres")
@@ -208,7 +207,7 @@ async def chaos_exhaust_pool() -> dict[str, Any]:
 
 @app.post("/chaos/bad-config")
 async def chaos_bad_config() -> dict[str, Any]:
-    """Simulate a bad config deploy: point the database port at one nobody listens on."""
+    """Simulate a bad config deploy by switching the database port to a closed one."""
     state.db_port = BAD_CONFIG_PORT
     await close_pool()
     logger.info("config reloaded: DATABASE_PORT=%d (was %d)", BAD_CONFIG_PORT, DB_PORT)

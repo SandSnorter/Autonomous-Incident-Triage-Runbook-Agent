@@ -1,1 +1,1 @@
-"""Autonomous incident triage & runbook agent."""
+"""Incident triage and runbook service."""

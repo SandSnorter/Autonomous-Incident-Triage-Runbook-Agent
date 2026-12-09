@@ -64,7 +64,7 @@ def load_scenario(scenario_id: str) -> tuple[AlertWebhook, dict[str, Any]]:
 
 
 async def run_triage(alert: AlertWebhook) -> TriageReport:
-    """Run the real agent: MCP server over stdio, compiled graph, Claude."""
+    """Run one triage end to end against the live model and the stdio MCP server."""
     async with mcp_tool_session() as session:
         graph = build_graph(await get_mcp_tools(session))
         final_state = await asyncio.wait_for(
@@ -76,7 +76,6 @@ async def run_triage(alert: AlertWebhook) -> TriageReport:
     return report
 
 
-# ------------------------------------------------------------------------- live evals
 @pytest.mark.eval
 @requires_api_key
 @pytest.mark.parametrize("scenario_id", SCENARIO_IDS)
@@ -117,7 +116,6 @@ def test_benchmark_gates() -> None:
     assert summary.root_cause_accuracy >= ROOT_CAUSE_ACCURACY_GATE
 
 
-# ------------------------------------------------------- offline grader/report tests
 EXPECTED: dict[str, Any] = {
     "scenario_id": "inc_001_oom_checkout",
     "expected_category": "oom_kill",

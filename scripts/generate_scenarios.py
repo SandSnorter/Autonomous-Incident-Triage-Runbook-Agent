@@ -351,7 +351,7 @@ def scenarios() -> list[Scenario]:
     )
 
     return [
-        # ------------------------------------------------------------- OOM kills
+        # OOM kills
         Scenario(
             scenario_id="inc_001_oom_checkout",
             service="checkout-api",
@@ -536,7 +536,7 @@ def scenarios() -> list[Scenario]:
             required_tools=OOM_TOOLS,
             max_tool_calls=5,
         ),
-        # ------------------------------------------------- DB connection pool
+        # DB connection pool
         Scenario(
             scenario_id="inc_004_db_pool_orders",
             service="orders-api",
@@ -738,7 +738,7 @@ def scenarios() -> list[Scenario]:
             required_tools=OOM_TOOLS,
             max_tool_calls=6,
         ),
-        # ----------------------------------------------------- Bad config deploys
+        # Bad config deploys
         Scenario(
             scenario_id="inc_007_bad_config_auth",
             service="auth-service",
@@ -925,7 +925,7 @@ def scenarios() -> list[Scenario]:
             required_tools=DEPLOY_TOOLS,
             max_tool_calls=5,
         ),
-        # ------------------------------------------------------ Upstream timeouts
+        # Upstream timeouts
         Scenario(
             scenario_id="inc_010_timeout_shipping",
             service="shipping-service",
@@ -1088,7 +1088,7 @@ def scenarios() -> list[Scenario]:
             required_tools=OOM_TOOLS,
             max_tool_calls=5,
         ),
-        # ----------------------------------------------------------- False alarms
+        # False alarms
         Scenario(
             scenario_id="inc_013_false_alarm_loadtest",
             service="cart-api",

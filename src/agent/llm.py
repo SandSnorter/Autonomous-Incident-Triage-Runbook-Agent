@@ -1,4 +1,4 @@
-"""Claude chat-model construction, structured-output binding and token/cost accounting."""
+"""Chat-model construction, structured-output binding and token/cost accounting."""
 
 from __future__ import annotations
 
@@ -49,7 +49,7 @@ _NO_FORCED_TOOL_CHOICE_PREFIXES = (
 
 
 class ChatModelLike(Protocol):
-    """What the graph needs from a chat model; lets tests inject an offline fake."""
+    """The chat-model interface the graph depends on."""
 
     def bind_tools(self, tools: Sequence[Any], **kwargs: Any) -> Runnable[Any, Any]: ...
 
@@ -67,7 +67,7 @@ def supports_forced_tool_choice(model: str) -> bool:
 
 
 def build_llm(model: str | None = None, *, max_tokens: int = DEFAULT_MAX_TOKENS) -> ChatAnthropic:
-    """Build the Claude chat model (defaults to `settings.claude_agent_model`)."""
+    """Build the chat model; `model` defaults to `settings.claude_agent_model`."""
     settings = get_settings()
     model_id = model or settings.claude_agent_model
     kwargs: dict[str, Any] = {

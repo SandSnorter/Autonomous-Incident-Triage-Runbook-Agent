@@ -38,8 +38,8 @@ NODE_HYPOTHESIZE = "hypothesize"
 NODE_DRAFT_RUNBOOK = "draft_runbook"
 NODE_NAMES = (NODE_PARSE_ALERT, NODE_PLAN_AND_GATHER, NODE_HYPOTHESIZE, NODE_DRAFT_RUNBOOK)
 
-# Evidence is stored (almost) whole but shown to the planner only as a short preview: the
-# planner needs to know what was already asked, the diagnosing steps need the content.
+# Tool output is stored up to MAX_STORED_EVIDENCE_CHARS. The planning step sees a short
+# preview of each item, enough to avoid repeating a call; the analysis steps see more.
 MAX_STORED_EVIDENCE_CHARS = 20_000
 PLANNER_EVIDENCE_CHARS = 1_500
 ANALYSIS_EVIDENCE_CHARS = 8_000
@@ -76,7 +76,7 @@ def _format_evidence(evidence: Sequence[EvidenceItem], max_chars: int) -> str:
 
 
 def _build_context(state: AgentState, *, evidence_chars: int, upcoming_iteration: int) -> str:
-    """The user message every LLM step sees: alert, evidence and the current hypothesis."""
+    """Build the user message shared by all model steps: alert, evidence, hypothesis."""
     settings = get_settings()
     max_iterations = settings.max_investigation_iterations
     sections = [
@@ -120,7 +120,6 @@ class TriageNodes:
         self._hypothesizer = bind_structured_output(llm, HypothesisOutput)
         self._drafter = bind_structured_output(llm, DraftReport)
 
-    # ------------------------------------------------------------- parse_alert
     def parse_alert(self, state: AgentState) -> dict[str, Any]:
         alert = AlertWebhook.model_validate(state["alert_payload"])
         if get_settings().mcp_mode == "fixture" and not alert.scenario_id:
@@ -138,7 +137,6 @@ class TriageNodes:
             "final_report": None,
         }
 
-    # --------------------------------------------------------- plan_and_gather
     async def plan_and_gather(self, state: AgentState, config: RunnableConfig) -> dict[str, Any]:
         iteration = state["iteration"] + 1
         messages = [
@@ -175,14 +173,14 @@ class TriageNodes:
                 f"Unknown tool '{name}'.", f"Available tools: {sorted(self._tools)}"
             )
         else:
-            # Claude sometimes omits scenario_id; fixture data cannot be found without it.
+            # Default scenario_id from the alert when the call omits it; fixture lookups need it.
             if state["scenario_id"] and "scenario_id" in tool.args and not args.get("scenario_id"):
                 args["scenario_id"] = state["scenario_id"]
             try:
                 output = tool_output_to_text(await tool.ainvoke(args, config))
             except (ToolException, ValidationError, ValueError, TypeError) as exc:
-                # Bad arguments are evidence for the next planning step. Transport failures
-                # (a dead MCP server) are not caught: the API reports those as 502.
+                # Argument errors are recorded as evidence so the next planning step can
+                # correct them. Transport failures propagate and surface as HTTP 502.
                 output = error_json(
                     f"{name} rejected the call: {type(exc).__name__}: {exc}",
                     "Fix the arguments and call the tool again.",
@@ -194,7 +192,6 @@ class TriageNodes:
             iteration=iteration,
         )
 
-    # ------------------------------------------------------------- hypothesize
     async def hypothesize(self, state: AgentState, config: RunnableConfig) -> dict[str, Any]:
         iteration = state["iteration"] + 1
         messages = [
@@ -223,7 +220,6 @@ class TriageNodes:
             "token_usage": extract_token_usage(result.get("raw"), state["token_usage"]),
         }
 
-    # ----------------------------------------------------------- draft_runbook
     async def draft_runbook(self, state: AgentState, config: RunnableConfig) -> dict[str, Any]:
         messages = [
             SystemMessage(content=load_prompt("draft_runbook")),
@@ -241,7 +237,7 @@ class TriageNodes:
             logger.warning("runbook draft could not be parsed: %s", result.get("parsing_error"))
             draft = self._fallback_draft(state)
 
-        # Everything below is metadata the model must not be able to invent.
+        # Run metadata comes from graph state, never from model output.
         report = TriageReport(
             **draft.model_dump(exclude={"is_false_alarm"}),
             is_false_alarm=draft.failure_category == "false_alarm",

@@ -1,6 +1,6 @@
 name: Evals
 
-# Manual only: this calls the Anthropic API for all 15 scenarios and costs money.
+# Manually triggered: runs the live evaluation suite, which calls the Anthropic API.
 on:
   workflow_dispatch:
     inputs:
@@ -22,7 +22,6 @@ jobs:
     timeout-minutes: 45
     env:
       ANTHROPIC_API_KEY: ${{ secrets.ANTHROPIC_API_KEY }}
-      # Passed through the environment rather than interpolated into the script.
       PROMPT_VERSION: ${{ inputs.prompt_version }}
     steps:
       - uses: actions/checkout@v4

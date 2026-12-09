@@ -1,16 +1,17 @@
-"""Break the lab's target app, then watch the agent triage it live.
+"""Fault-injection CLI for the local lab environment.
 
     uv run python lab/chaos.py --mode oom
     uv run python lab/chaos.py --mode pool-exhaust --agent-url http://localhost:8000
 
-Triggers the failure against `target-app`, waits 3 seconds, POSTs a realistic alert to the
-agent's `/v1/triage/stream` endpoint and pretty-prints the SSE events. The agent must be
-running with `MCP_MODE=live`.
+Triggers a failure in `target-app`, waits three seconds, posts the matching alert to the
+triage API's `/v1/triage/stream` endpoint and prints the SSE events as they arrive. The
+triage API must be running with `MCP_MODE=live`.
 """
 
 from __future__ import annotations
 
 import argparse
+import io
 import json
 import sys
 import time
@@ -128,6 +129,11 @@ def stream_triage(agent_url: str, alert: dict[str, Any]) -> bool:
 
 
 def main() -> int:
+    # Report text can contain characters the console encoding cannot represent.
+    for stream in (sys.stdout, sys.stderr):
+        if isinstance(stream, io.TextIOWrapper):
+            stream.reconfigure(errors="replace")
+
     parser = argparse.ArgumentParser(description=__doc__.split("\n\n")[0])
     parser.add_argument("--mode", required=True, choices=["oom", "pool-exhaust", "bad-config"])
     parser.add_argument("--agent-url", default="http://localhost:8000")

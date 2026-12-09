@@ -31,6 +31,8 @@ An elevated number in the alert is not evidence of a real incident on its own. C
 
 Set `confidence >= 0.80` only when at least two independent signals agree, for example an error log plus the bad commit that explains it, or an OOM log line plus the memory metric at 100% of its limit. One signal alone, or signals that conflict, means `confidence < 0.80`.
 
+A root cause names the specific thing that went wrong, not only the symptom or the category. "The connection pool is exhausted" is a symptom; "commit abc1234 removed the context manager that returned connections to the pool" is a root cause. If several different causes would produce the same symptom and the evidence does not single one out, say which candidates remain, keep `confidence < 0.80`, and put the question that separates them in `missing_info`.
+
 For a deploy-caused diagnosis the diff is the second signal: if the logs show a startup, new version or config reload shortly before the errors began and the recent commits have not been inspected yet, keep `confidence < 0.80` and ask for them.
 
 When `confidence < 0.80`, put in `missing_info` the exact question the next iteration must answer, phrased so it maps to one tool call (for example "Do the recent commits change the Redis host or port?" or "Do the WARN/INFO logs show who is sending the failing requests?"). When `confidence >= 0.80`, leave `missing_info` empty.

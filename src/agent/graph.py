@@ -27,7 +27,7 @@ TriageGraph = CompiledStateGraph[Any, Any, Any, Any]
 
 
 def build_graph(tools: Sequence[BaseTool], llm: ChatModelLike | None = None) -> TriageGraph:
-    """Compile the triage graph. Pass `llm` to inject a fake model for offline tests."""
+    """Compile the triage graph. `llm` overrides the default chat model."""
     nodes = TriageNodes(tools, llm if llm is not None else build_llm())
 
     graph = StateGraph(AgentState)

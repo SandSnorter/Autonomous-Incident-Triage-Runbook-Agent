@@ -41,7 +41,6 @@ class LiveProvider:
         self._runbooks_dir = runbooks_dir
         self._target_repo_path = target_repo_path
 
-    # ------------------------------------------------------------------ helpers
     @staticmethod
     def _docker_client() -> Any:
         # Imported lazily so fixture mode works without the Docker SDK talking to a daemon.
@@ -144,7 +143,6 @@ class LiveProvider:
             events.append(entry)
         return events
 
-    # -------------------------------------------------------------------- tools
     @returns_error_json
     def get_service_logs(
         self, service: str, lines: int, filter_level: FilterLevel, scenario_id: str | None
@@ -225,6 +223,9 @@ class LiveProvider:
             result = subprocess.run(
                 ["git", "log", "-n", str(clamp(limit, 1, MAX_COMMITS)), "-p", pretty],
                 cwd=repo,
+                # The server's stdin carries the MCP protocol; a child that inherits it
+                # can block, so git gets no stdin.
+                stdin=subprocess.DEVNULL,
                 capture_output=True,
                 text=True,
                 encoding="utf-8",

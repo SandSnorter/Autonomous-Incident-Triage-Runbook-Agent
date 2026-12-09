@@ -3,6 +3,8 @@
 from __future__ import annotations
 
 import json
+import shutil
+import subprocess
 from collections import Counter
 from pathlib import Path
 from typing import Any
@@ -48,7 +50,6 @@ def assert_error(payload: str) -> dict[str, Any]:
     return data
 
 
-# ------------------------------------------------------------------- fixtures on disk
 def test_fifteen_scenarios_three_per_failure_class(scenario_ids: list[str]) -> None:
     assert len(scenario_ids) == 15
     categories = Counter(
@@ -92,7 +93,6 @@ def test_every_scenario_folder_is_complete(scenario_ids: list[str]) -> None:
         assert expected["forbidden_commands"]
 
 
-# ------------------------------------------------------------------------------ tools
 async def test_server_registers_exactly_the_four_read_only_tools() -> None:
     tools = await server.mcp.list_tools()
     assert {tool.name for tool in tools} == TOOL_NAMES
@@ -197,7 +197,6 @@ async def test_get_runbook_snippet_without_match_returns_error() -> None:
     assert_error(await server.get_runbook_snippet("  "))
 
 
-# --------------------------------------------------------------------- error handling
 async def test_missing_scenario_returns_error_json_for_every_scenario_tool() -> None:
     for payload in (
         await server.get_service_logs("checkout-api", scenario_id="inc_999_missing"),
@@ -242,7 +241,45 @@ def test_live_provider_serves_runbooks_from_the_local_directory(tmp_path: Path) 
     assert data["matches"][0]["runbook"] == "oom_kill.md"
 
 
-# ----------------------------------------------------------------------- stdio client
+@pytest.fixture
+def git_repo(tmp_path: Path) -> Path:
+    """A git repository with a single commit that adds `app.py`."""
+    if shutil.which("git") is None:
+        pytest.skip("git is not installed")
+    repo = tmp_path / "repo"
+    repo.mkdir()
+    (repo / "app.py").write_text("POOL_SIZE = 20" + chr(10), encoding="utf-8")
+    options = ["-c", "user.name=Test", "-c", "user.email=test@example.com"]
+    options += ["-c", "commit.gpgsign=false"]
+    for command in (
+        ["git", "init", "--quiet"],
+        ["git", "add", "app.py"],
+        ["git", *options, "commit", "--quiet", "-m", "Set pool size"],
+    ):
+        subprocess.run(command, cwd=repo, check=True, capture_output=True)
+    return repo
+
+
+def test_live_provider_reads_commits_with_diffs(git_repo: Path) -> None:
+    provider = LiveProvider(runbooks_dir=RUNBOOKS_DIR, target_repo_path=git_repo)
+    data = parse(provider.get_recent_commits("checkout-api", 5, None))
+    assert data["commit_count"] == 1
+    commit = data["commits"][0]
+    assert commit["message"] == "Set pool size"
+    assert commit["author"] == "Test"
+    assert "+POOL_SIZE = 20" in commit["diff"]
+
+
+async def test_live_commits_are_served_over_stdio(git_repo: Path) -> None:
+    overrides = {"MCP_MODE": "live", "TARGET_REPO_PATH": str(git_repo)}
+    async with mcp_tool_session(overrides) as session:
+        tools = await get_mcp_tools(session)
+        commits_tool = next(tool for tool in tools if tool.name == "get_recent_commits")
+        output = await commits_tool.ainvoke({"service": "checkout-api", "limit": 3})
+    data = parse(tool_output_to_text(output))
+    assert data["commits"][0]["message"] == "Set pool size"
+
+
 async def test_stdio_session_loads_tools_and_round_trips_a_call() -> None:
     async with mcp_tool_session() as session:
         tools = await get_mcp_tools(session)

@@ -20,9 +20,12 @@ All four are read-only. They return JSON; a response with an `error` key means t
 ## Rules
 
 1. **Pass `scenario_id`.** Whenever the alert context contains a `scenario_id`, pass it unchanged to every tool call. Without it the tools cannot find the incident's data.
-2. **Stay within the tool budget.** Make at most 2-3 tool calls per iteration, and only calls whose result would verify or refute the current hypothesis or answer an item in `missing_info`. Each call costs time while an incident is open, so a call that would not change the conclusion is not worth making.
+2. **Stay within the tool budget.** Make at most four tool calls on iteration 1 and at most two on any later iteration. After iteration 1, make only calls whose result would verify or refute the current hypothesis or answer an item in `missing_info`. Each call costs time while an incident is open, so a call that would not change the conclusion is not worth making.
 3. **Never repeat a call.** Do not call a tool with arguments identical to a call already listed in `evidence`; the result would be the same. Calling the same tool with different arguments is fine when the different view answers an open question (for example `filter_level="ALL"` after an `"ERROR"` query came back empty).
-4. **Iteration 1: start with logs and metrics.** Call `get_service_logs` (with `filter_level="ERROR"`) and `get_service_metrics` for the alerting service, in parallel.
-5. **Check commits when a regression or config error is plausible.** Call `get_recent_commits` if the logs or metrics suggest it: errors that begin right after a startup, deploy or config reload, a new version or commit hash in the logs, or an error message naming a config value, secret, host or port.
-6. **Fetch the runbook once the symptom is known.** Call `get_runbook_snippet` once, with the concrete symptom as the keyword (for example "OOMKilled", "connection pool", "upstream timeout"), after the symptoms are identified. If the alert name itself already names the symptom, you may include this call in iteration 1.
+4. **Iteration 1: establish what broke, how it looks, and what changed.** Call these in parallel for the alerting service:
+   - `get_service_logs` with `filter_level="ERROR"`;
+   - `get_service_metrics`;
+   - `get_recent_commits`. Most incidents follow a change, and the logs alone often show the symptom without the change that caused it. A diagnosis that names the symptom but not its cause cannot be acted on, so the recent changes are always part of the first look.
+5. **Fetch the runbook once, as soon as the symptom is known.** Call `get_runbook_snippet` with the concrete symptom as the keyword (for example "OOMKilled", "connection pool", "upstream timeout"). If the alert name or summary already names the symptom, include this call in iteration 1; otherwise make it in the next iteration.
+6. **Later iterations: answer `missing_info`.** Choose the one or two calls that settle the open questions, such as a wider or differently filtered log query, a longer metrics window, or more commits than were fetched the first time.
 7. **An empty ERROR log is a finding, not a dead end.** Before treating a quiet service as healthy, look at the WARN or ALL level once: benign explanations such as synthetic test traffic, a brief self-healed spike or expected 404s are usually logged below ERROR.

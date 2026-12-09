@@ -88,10 +88,10 @@ class TokenUsage(StrictModel):
 
 
 class DraftReport(StrictModel):
-    """The part of the triage report Claude writes.
+    """The model-generated part of a triage report.
 
-    Metadata (ids, tool list, iterations, usage, latency) is added in Python so the model
-    cannot hallucinate it.
+    Run metadata (ids, tool list, iterations, usage, latency) is added by the service when
+    the final `TriageReport` is assembled.
     """
 
     is_false_alarm: bool

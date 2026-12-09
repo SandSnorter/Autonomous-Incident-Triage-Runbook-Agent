@@ -1,7 +1,7 @@
 [project]
 name = "incident-triage-agent"
 version = "0.1.0"
-description = "Autonomous incident triage & runbook agent built on LangGraph, MCP and Claude"
+description = "Incident triage service that returns root-cause diagnoses and remediation runbooks"
 readme = "README.md"
 requires-python = ">=3.11"
 dependencies = [
@@ -34,7 +34,7 @@ asyncio_default_fixture_loop_scope = "function"
 pythonpath = ["."]
 testpaths = ["tests"]
 markers = [
-    "eval: live LLM evaluation over the 15 scenarios (needs ANTHROPIC_API_KEY, costs money)",
+    "eval: live evaluation against the Anthropic API (requires ANTHROPIC_API_KEY)",
 ]
 
 [tool.ruff]

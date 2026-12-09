@@ -21,7 +21,7 @@ from src.api.schemas import (
     TokenUsage,
     TriageReport,
 )
-from tests.conftest import FakeClaudeLLM, in_process_tools
+from tests.conftest import FakeChatModel, in_process_tools
 
 TOOL_NAMES = [
     "get_service_logs",
@@ -172,7 +172,6 @@ def parse_sse(body: str) -> list[SSEEvent]:
     return events
 
 
-# ----------------------------------------------------------------------------- health
 async def test_health(client: httpx.AsyncClient) -> None:
     response = await client.get("/health")
     assert response.status_code == 200
@@ -184,7 +183,6 @@ async def test_health(client: httpx.AsyncClient) -> None:
     }
 
 
-# ----------------------------------------------------------------------------- triage
 async def test_triage_returns_the_report(
     client: httpx.AsyncClient, fake_graph: FakeGraph, sample_alert: dict[str, Any]
 ) -> None:
@@ -263,7 +261,6 @@ async def test_upstream_errors_map_to_502_with_sanitized_detail(
     assert "sk-ant-secret-value" not in response.text
 
 
-# ----------------------------------------------------------------------------- stream
 async def test_stream_frames_and_event_mapping(
     client: httpx.AsyncClient, fake_graph: FakeGraph, sample_alert: dict[str, Any]
 ) -> None:
@@ -329,8 +326,8 @@ async def test_stream_rejects_invalid_alerts(
 async def test_stream_over_the_real_graph(
     client: httpx.AsyncClient, sample_alert: dict[str, Any]
 ) -> None:
-    """End to end minus Claude: real LangGraph events, real fixture tools, fake model."""
-    app.state.graph = build_graph(in_process_tools(), llm=FakeClaudeLLM(confidences=[0.45, 0.88]))
+    """Stream a full run through the compiled graph with fixture tools and a fake model."""
+    app.state.graph = build_graph(in_process_tools(), llm=FakeChatModel(confidences=[0.45, 0.88]))
 
     response = await client.post("/v1/triage/stream", json=sample_alert)
     events = parse_sse(response.text)

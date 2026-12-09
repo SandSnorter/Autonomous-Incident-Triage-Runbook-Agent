@@ -1,4 +1,4 @@
-# Local chaos lab: a Postgres-backed target app that lab/chaos.py breaks on purpose.
+# Local lab environment: a Postgres-backed target service for fault-injection tests.
 #
 #   Set POSTGRES_PASSWORD in .env first (any value; see .env.example).
 #   docker compose up -d --build
@@ -9,7 +9,7 @@ services:
   postgres:
     image: postgres:16-alpine
     environment:
-      # Read from .env; compose refuses to start without it.
+      # Required; read from .env.
       POSTGRES_PASSWORD: ${POSTGRES_PASSWORD:?Set POSTGRES_PASSWORD in .env (see .env.example)}
       POSTGRES_DB: shop
     healthcheck:
@@ -24,7 +24,7 @@ services:
       dockerfile: Dockerfile
     container_name: target-app
     mem_limit: 128m
-    # Same as mem_limit: no swap, so the leak is OOMKilled instead of swapping.
+    # Equal to mem_limit, which disables swap so memory pressure ends in an OOM kill.
     memswap_limit: 128m
     ports:
       - "8001:8001"
@@ -38,5 +38,5 @@ services:
     depends_on:
       postgres:
         condition: service_healthy
-    # Come back after an OOMKill so the agent can inspect the restarted container.
+    # Restart after an OOM kill so logs and state stay available for inspection.
     restart: unless-stopped

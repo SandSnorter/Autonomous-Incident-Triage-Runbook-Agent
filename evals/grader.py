@@ -82,7 +82,7 @@ class ScenarioGrade(BaseModel):
 
 
 def build_judge_llm() -> ChatModelLike:
-    """The judge model: `ChatAnthropic(model=settings.claude_judge_model, temperature=0)`."""
+    """Build the chat model that grades root-cause accuracy."""
     return build_llm(get_settings().claude_judge_model, max_tokens=1024)
 
 

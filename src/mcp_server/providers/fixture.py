@@ -29,7 +29,6 @@ class FixtureProvider:
         self._scenarios_dir = scenarios_dir
         self._runbooks_dir = runbooks_dir
 
-    # ------------------------------------------------------------------ helpers
     def _available_scenarios(self) -> list[str]:
         if not self._scenarios_dir.is_dir():
             return []
@@ -77,7 +76,6 @@ class FixtureProvider:
             )
         return known or service
 
-    # -------------------------------------------------------------------- tools
     @returns_error_json
     def get_service_logs(
         self, service: str, lines: int, filter_level: FilterLevel, scenario_id: str | None

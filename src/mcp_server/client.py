@@ -34,8 +34,8 @@ _active_session: ClientSession | None = None
 
 
 def _server_connection(env_overrides: dict[str, str] | None = None) -> StdioConnection:
-    # The MCP SDK only forwards a minimal environment by default; the server needs the full
-    # one to see MCP_MODE, SCENARIOS_DIR and friends.
+    # The MCP SDK forwards a minimal environment by default. The server needs the full
+    # one to read MCP_MODE, SCENARIOS_DIR and the other settings.
     env = dict(os.environ)
     env["PYTHONUNBUFFERED"] = "1"
     if env_overrides:

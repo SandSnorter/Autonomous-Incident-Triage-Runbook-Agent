@@ -26,7 +26,7 @@ mcp = FastMCP("incident-triage-ops")
 
 @lru_cache
 def get_provider() -> EvidenceProvider:
-    """The provider for the configured MCP_MODE (cached; cleared in tests)."""
+    """Return the evidence provider for the configured MCP_MODE (cached)."""
     return build_provider(get_settings())
 
 

@@ -32,9 +32,8 @@ jobs:
       - name: Type check
         run: uv run mypy src/
 
-      # Offline: no API key, no Docker.
       - name: Unit tests
         run: uv run pytest tests/
 
-      - name: Grader and report tests (offline)
+      - name: Evaluation harness tests
         run: uv run pytest evals/ -m "not eval"

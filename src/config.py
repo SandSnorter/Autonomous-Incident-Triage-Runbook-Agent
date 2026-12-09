@@ -24,7 +24,7 @@ class Settings(BaseSettings):
     prompt_version: Literal["v1", "v2"] = "v2"
     max_investigation_iterations: int = Field(default=3, ge=1, le=5)
     confidence_threshold: float = Field(default=0.80, ge=0.0, le=1.0)
-    request_timeout_seconds: int = Field(default=60, ge=5, le=300)
+    request_timeout_seconds: int = Field(default=120, ge=5, le=300)
     target_repo_path: Path = Path(".")
     log_level: str = "INFO"
 
@@ -48,5 +48,5 @@ class Settings(BaseSettings):
 
 @lru_cache
 def get_settings() -> Settings:
-    """Cached settings. Tests call `get_settings.cache_clear()` after changing the environment."""
+    """Return the process-wide settings (cached)."""
     return Settings()

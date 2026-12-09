@@ -1,4 +1,4 @@
-"""Shared fixtures. The unit tests are fully offline: no Anthropic calls, no Docker."""
+"""Shared fixtures and test doubles. The unit tests make no network or Docker calls."""
 
 from __future__ import annotations
 
@@ -64,7 +64,6 @@ def load_scenario_file(scenario_id: str, filename: str) -> Any:
     return json.loads(path.read_text(encoding="utf-8"))
 
 
-# --------------------------------------------------------------------------- fakes
 def in_process_tools() -> list[BaseTool]:
     """The four MCP tool functions wrapped as LangChain tools, without a subprocess."""
     return [
@@ -87,7 +86,7 @@ def tool_call(name: str, call_id: str, **args: Any) -> dict[str, Any]:
 
 
 DEFAULT_TOOL_PLANS: list[list[dict[str, Any]]] = [
-    # Iteration 1 deliberately omits scenario_id: the node has to inject it.
+    # The first plan omits scenario_id to exercise the node's defaulting.
     [
         tool_call("get_service_logs", "call_logs", service="checkout-api"),
         tool_call("get_service_metrics", "call_metrics", service="checkout-api"),
@@ -101,8 +100,8 @@ DRAFT_USAGE = {"input_tokens": 3000, "output_tokens": 400, "total_tokens": 3400}
 MISSING_INFO_QUESTION = "Do the recent commits explain the memory growth?"
 
 
-class FakeClaudeLLM:
-    """Deterministic stand-in for ChatAnthropic.
+class FakeChatModel:
+    """Deterministic chat-model test double.
 
     `confidences[i]` is the confidence returned by the i-th hypothesis (the last value
     repeats), and `tool_plans[i]` the tool calls requested by the i-th planning step.
@@ -172,8 +171,8 @@ class FakeClaudeLLM:
         if self.unparseable_draft:
             return {"raw": raw, "parsed": None, "parsing_error": ValueError("bad json")}
         parsed = DraftReport(
-            # Deliberately inconsistent with the category for false alarms: the node
-            # derives is_false_alarm from failure_category.
+            # Always False, so tests can verify that the node derives is_false_alarm
+            # from failure_category.
             is_false_alarm=False,
             failure_category=self.category,
             root_cause="Unbounded price cache from commit a1b2c3d exhausted the 512MB limit.",

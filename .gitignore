@@ -1,4 +1,4 @@
-# ---------------------------------------------------------------- Secrets
+# Secrets
 # Real configuration lives in .env; only the template is committed.
 .env
 .env.*
@@ -31,7 +31,7 @@ secrets.toml
 .gcloud/
 .anthropic/
 
-# ----------------------------------------------------------------- Python
+# Python
 __pycache__/
 *.py[cod]
 *$py.class
@@ -49,7 +49,7 @@ wheels/
 pip-wheel-metadata/
 pip-log.txt
 
-# --------------------------------------------------------- Tooling caches
+# Tooling caches
 .pytest_cache/
 .mypy_cache/
 .ruff_cache/
@@ -67,7 +67,7 @@ htmlcov/
 junit*.xml
 .ipynb_checkpoints/
 
-# ------------------------------------------------- Logs, dumps, local data
+# Logs, dumps, local data
 *.log
 logs/
 *.pid
@@ -86,33 +86,14 @@ scratch/
 evals/results/*.jsonl
 evals/results/raw/
 
-# ----------------------------------------------------------------- Docker
+# Docker
 docker-compose.override.yml
 docker-compose.override.yaml
 .docker/
 pgdata/
 postgres-data/
 
-# ------------------------------------------------- Local reference material
-# Working notes kept on this machine only.
-implementation_specification.md
-
-# ------------------------------------------------------ AI assistant state
-# Machine-local settings, session data and worktrees; shared project config
-# (.claude/settings.json, CLAUDE.md) stays tracked.
-.claude/settings.local.json
-.claude/worktrees/
-.claude/todos/
-.claude/projects/
-.claude/*.local.*
-CLAUDE.local.md
-.cursor/
-.aider*
-.continue/
-.gemini/
-.antigravity/
-
-# ------------------------------------------------------------ Editors, OS
+# Editors, OS
 .idea/
 .vscode/
 *.code-workspace
